@@ -4,7 +4,7 @@
 * **[Global Settings](#global-settings)**
   * [Color Scheme](#color-scheme)
   * [UI Font](#ui-font)
-* [Border-Radius (Rounded Corners) for Menus](#border-radius-rounded-corners-for-menus)
+  * [Border-Radius (Rounded Corners) for Menus](#border-radius-rounded-corners-for-menus)
   * [Border-Radius (Rounded Corners) for Input Area](#border-radius-rounded-corners-for-input-area)
   * [Chat App Width](#chat-app-width)
     * Fullscreen Mode
@@ -103,7 +103,7 @@ Lorem ipsum
 Lorem ipsum
 #### Compact Mode Breakpoint
 Lorem ipsum
-#### Compact Mode On-Hover Delay
+#### Compact Mode On-hover Delay
 Lorem ipsum
 
 ### App Background Image
