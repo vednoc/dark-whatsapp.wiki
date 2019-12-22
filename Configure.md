@@ -40,7 +40,7 @@
   * [Primary](#primary)
     * Foreground
     * Background
-  * Secondary
+  * [Secondary](#secondary)
     * Foreground
     * Background
   * [Highlights](#highlights)
