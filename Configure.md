@@ -3,7 +3,7 @@
 * **[Userstyle Settings](#userstyle-settings)**
 * **[Global Settings](#global-settings)**
   * Color Scheme
-  * UI font
+  * UI Font
   * Border-Radius (Rounded Corners) for Menus
   * Border-Radius (Rounded Corners) for Input Area
   * Chat App Width
@@ -84,7 +84,7 @@ Global Settings
 ### Color Scheme
 Lorem ipsum
 
-### UI font
+### UI Font
 Lorem ipsum
 
 ### Border-Radius (Rounded Corners) for Menus
