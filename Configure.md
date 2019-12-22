@@ -54,15 +54,21 @@ Lorem ipsum
 #### Compact Mode On-Hover Delay
 Lorem ipsum
 
-### Background Image
+### App Background Image
 Lorem ipsum
-#### Background Image Link
+#### Link
 Lorem ipsum
-#### Background Image Opacity
+#### Opacity
 Lorem ipsum
-#### Background Image Blur Size
+#### Blur Size
+Lorem ipsum
+#### Hue
+Lorem ipsum
+#### Inverted Colors
 Lorem ipsum
 
+### Thin Scrollbars in Firefox
+Lorem ipsum
 
 ## Chats
 ### Blurred Contacts
@@ -77,10 +83,25 @@ Lorem ipsum
 ### Message Tails
 Lorem ipsum
 
-### Left Message Bubble Position
+### Left Message Bubble
+#### Position
+Lorem ipsum
+#### Background Color
 Lorem ipsum
 
-### Right Message Bubble Position
+### Right Message Bubble
+#### Position
+Lorem ipsum
+#### Background Color
+Lorem ipsum
+
+### Show Chat Background Image
+Lorem ipsum
+#### Link
+Lorem ipsum
+#### Opacity
+Lorem ipsum
+#### Inverted Colors
 Lorem ipsum
 
 
@@ -90,4 +111,58 @@ Lorem ipsum
 Lorem ipsum
 
 ### Default Opacity
+Lorem ipsum
+
+
+
+## Colors
+### Primary
+#### Foreground
+Lorem ipsum
+#### Background
+Lorem ipsum
+
+### Secondary
+#### Foreground
+Lorem ipsum
+#### Background
+Lorem ipsum
+
+### Highlights
+Lorem ipsum
+
+### Light Shadows
+Lorem ipsum
+
+### Heavy Shadows
+Lorem ipsum
+
+### Accent
+Lorem ipsum
+
+### Yellow
+Lorem ipsum
+
+### Orange
+Lorem ipsum
+
+### Red
+Lorem ipsum
+
+### Magenta
+Lorem ipsum
+
+### Violet
+Lorem ipsum
+
+### Blue
+Lorem ipsum
+
+### Cyan
+Lorem ipsum
+
+### Green
+Lorem ipsum
+
+### White
 Lorem ipsum
