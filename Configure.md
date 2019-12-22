@@ -2,8 +2,60 @@
 
 * **[Userstyle Settings](#userstyle-settings)**
 * **[Global Settings](#global-settings)**
-  * Lorem ipsum
-  * Lorem ipsum
+  * Color scheme
+  * UI font
+  * Border-Radius (Rounded Corners) for Menus
+  * Border-Radius (Rounded Corners) for Input Area
+  * Chat App Width
+    *  Fullscreen Mode
+  * Compact Mode
+    *  Compact Mode Breakpoint
+    *  Compact Mode On-Hover Delay
+  * App Background Image
+    *  Link
+    *  Opacity
+    *  Blur Size
+    *  Hue
+    *  Inverted Colors
+  * Thin Scrollbars in Firefox
+* **[Chats](#chats)**
+  * Blurred Contacts
+* **[A Chat](#a-chat)**
+  * Blurred Images/Videos
+  * Message Tails
+  * Left Message Bubble
+    *  Position
+    *  Background Color
+  * Right Message Bubble
+    *  Position
+    *  Background Color
+  * Show Chat Background Image
+    *  Link
+    *  Opacity
+    *  Inverted Colors
+* **[Emojis](#emojis)**
+  * Transparent Emojis
+  * Default Opacity
+* **[Colors](#colors)**
+  * Primary
+    *  Foreground
+    *  Background
+  * Secondary
+    *  Foreground
+    *  Background
+  * Highlights
+  * Light Shadows
+  * Heavy Shadows
+  * Accent
+  * Yellow
+  * Orange
+  * Red
+  * Magenta
+  * Violet
+  * Blue
+  * Cyan
+  * Green
+  * White
 
 ## Userstyle Settings
 
@@ -27,8 +79,8 @@ For further reading on the subject, please visit [Popup Interface](https://githu
 
 
 
-## Global Settings
-
+Global Settings
+======
 ### Color scheme
 Lorem ipsum
 
@@ -70,13 +122,17 @@ Lorem ipsum
 ### Thin Scrollbars in Firefox
 Lorem ipsum
 
-## Chats
+
+
+Chats
+======
 ### Blurred Contacts
 Lorem ipsum
 
 
 
-## A Chat
+A Chat
+======
 ### Blurred Images/Videos
 Lorem ipsum
 
@@ -106,7 +162,8 @@ Lorem ipsum
 
 
 
-## Emojis
+Emojis
+======
 ### Transparent Emojis
 Lorem ipsum
 
@@ -115,7 +172,8 @@ Lorem ipsum
 
 
 
-## Colors
+Colors
+======
 ### Primary
 #### Foreground
 Lorem ipsum
