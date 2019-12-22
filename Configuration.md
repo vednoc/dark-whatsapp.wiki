@@ -1,4 +1,5 @@
-## Contents
+Contents
+======
 
 * **[Userstyle Settings](#userstyle-settings)**
 * **[Global Settings](#global-settings)**
@@ -57,7 +58,8 @@
   * [Green](#green)
   * [White](#white)
 
-## Userstyle Settings
+Userstyle Settings
+======
 
 1. Click on the Stylus extension icon to open the popup on the current page.<br>
 **NOTE:** You can also go to the [Manager](https://github.com/openstyles/stylus/wiki/Manager) page.
