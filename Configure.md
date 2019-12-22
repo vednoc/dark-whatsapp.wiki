@@ -2,8 +2,8 @@
 
 * **[Userstyle Settings](#userstyle-settings)**
 * **[Global Settings](#global-settings)**
-  * Lorem ipsum dolor sit amet
-  * Lorem ipsum dolor sit amet
+  * Lorem ipsum
+  * Lorem ipsum
 
 ## Userstyle Settings
 
@@ -28,3 +28,25 @@ For further reading on the subject, please visit [Popup Interface](https://githu
 ## Global Settings
 
 ### Color scheme
+Lorem ipsum
+
+### UI font
+Lorem ipsum
+
+### Border-Radius (Rounded Corners) for Menus
+Lorem ipsum
+
+### Border-Radius (Rounded Corners) for Input Area
+Lorem ipsum
+
+### Chat App Width
+Lorem ipsum
+
+### Fullscreen Mode
+Lorem ipsum
+
+### Compact Mode
+Lorem ipsum
+
+### Compact Mode
+Lorem ipsum
