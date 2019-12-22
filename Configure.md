@@ -2,7 +2,7 @@
 
 * **[Userstyle Settings](#userstyle-settings)**
 * **[Global Settings](#global-settings)**
-  * Color scheme
+  * Color Scheme
   * UI font
   * Border-Radius (Rounded Corners) for Menus
   * Border-Radius (Rounded Corners) for Input Area
@@ -81,7 +81,7 @@ For further reading on the subject, please visit [Popup Interface](https://githu
 
 Global Settings
 ======
-### Color scheme
+### Color Scheme
 Lorem ipsum
 
 ### UI font
