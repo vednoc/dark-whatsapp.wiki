@@ -25,6 +25,8 @@
 
 For further reading on the subject, please visit [Popup Interface](https://github.com/openstyles/stylus/wiki/Popup#interface) and [How do I customize UserCSS?](https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss).
 
+
+
 ## Global Settings
 
 ### Color scheme
@@ -42,14 +44,50 @@ Lorem ipsum
 ### Chat App Width
 Lorem ipsum
 
-### Fullscreen Mode
+#### Fullscreen Mode
 Lorem ipsum
 
 ### Compact Mode
 Lorem ipsum
-
-### Compact Mode
+#### Compact Mode Breakpoint
+Lorem ipsum
+#### Compact Mode On-Hover Delay
 Lorem ipsum
 
-### Compact Mode
+### Background Image
+Lorem ipsum
+#### Background Image Link
+Lorem ipsum
+#### Background Image Opacity
+Lorem ipsum
+#### Background Image Blur Size
+Lorem ipsum
+
+
+## Chats
+### Blurred Contacts
+Lorem ipsum
+
+
+
+## A Chat
+### Blurred Images/Videos
+Lorem ipsum
+
+### Message Tails
+Lorem ipsum
+
+### Left Message Bubble Position
+Lorem ipsum
+
+### Right Message Bubble Position
+Lorem ipsum
+
+
+
+## Emojis
+### Transparent Emojis
+Lorem ipsum
+
+### Default Opacity
 Lorem ipsum
