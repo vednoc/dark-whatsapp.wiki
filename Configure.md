@@ -2,60 +2,60 @@
 
 * **[Userstyle Settings](#userstyle-settings)**
 * **[Global Settings](#global-settings)**
-  * Color Scheme
-  * UI Font
-  * Border-Radius (Rounded Corners) for Menus
-  * Border-Radius (Rounded Corners) for Input Area
-  * Chat App Width
-    *  Fullscreen Mode
-  * Compact Mode
-    *  Compact Mode Breakpoint
-    *  Compact Mode On-Hover Delay
-  * App Background Image
-    *  Link
-    *  Opacity
-    *  Blur Size
-    *  Hue
-    *  Inverted Colors
-  * Thin Scrollbars in Firefox
+  * [Color Scheme](#color-scheme)
+  * [UI Font](#ui-font)
+* [Border-Radius (Rounded Corners) for Menus](#border-radius-rounded-corners-for-menus)
+  * [Border-Radius (Rounded Corners) for Input Area](#border-radius-rounded-corners-for-input-area)
+  * [Chat App Width](#chat-app-width)
+    * Fullscreen Mode
+  * [Compact Mode](#compact-mode)
+    * Breakpoint
+    * On-hover Delay
+  * [App Background Image](#app-background-image)
+    * Link
+    * Opacity
+    * Blur Size
+    * Hue
+    * Inverted Colors
+  * [Thin Scrollbars in Firefox](#thin-scrollbars-in-firefox)
 * **[Chats](#chats)**
-  * Blurred Contacts
+  * [Blurred Contacts](#blurred-contacts)
 * **[A Chat](#a-chat)**
-  * Blurred Images/Videos
-  * Message Tails
-  * Left Message Bubble
-    *  Position
-    *  Background Color
-  * Right Message Bubble
-    *  Position
-    *  Background Color
-  * Show Chat Background Image
-    *  Link
-    *  Opacity
-    *  Inverted Colors
+  * [Blurred Images/Videos](#blurred-images/videos)
+  * [Message Tails](#message-tails)
+  * [Left Message Bubble](#left-message-bubble)
+    * Position
+    * Background Color
+  * [Right Message Bubble](#right-message-bubble)
+    * Position
+    * Background Color
+  * [Show Chat Background Image](#show-chat-background-image)
+    * Link
+    * Opacity
+    * Inverted Colors
 * **[Emojis](#emojis)**
-  * Transparent Emojis
-  * Default Opacity
+  * [Transparent Emojis](#transparent-emojis)
+  * [Default Opacity](#default-opacity)
 * **[Colors](#colors)**
-  * Primary
-    *  Foreground
-    *  Background
+  * [Primary](#primary)
+    * Foreground
+    * Background
   * Secondary
-    *  Foreground
-    *  Background
-  * Highlights
-  * Light Shadows
-  * Heavy Shadows
-  * Accent
-  * Yellow
-  * Orange
-  * Red
-  * Magenta
-  * Violet
-  * Blue
-  * Cyan
-  * Green
-  * White
+    * Foreground
+    * Background
+  * [Highlights](#highlights)
+  * [Light Shadows](#light-shadows)
+  * [Heavy Shadows](#heavy-shadows)
+  * [Accent](#accent)
+  * [Yellow](#yellow)
+  * [Orange](#orange)
+  * [Red](#red)
+  * [Magenta](#magenta)
+  * [Violet](#violet)
+  * [Blue](#blue)
+  * [Cyan](#cyan)
+  * [Green](#green)
+  * [White](#white)
 
 ## Userstyle Settings
 
