@@ -50,3 +50,6 @@ Lorem ipsum
 
 ### Compact Mode
 Lorem ipsum
+
+### Compact Mode
+Lorem ipsum
