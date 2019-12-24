@@ -89,7 +89,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-| Function | Lorem ipsum.
+| Function | When toggled off, Allows you to use the old 'Dark-Blue' or select custom colors.<br>When toggled on, it uses hard-coded colors from the new 'Blackish' color scheme.
 | Default | `Off`
 | Options | `On` `Off`
 | Preview | [image-placeholder]
