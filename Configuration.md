@@ -200,7 +200,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the blur size of the application background image.
+| Function | Designed for `Custom` option. Change the hue degrees of the application background image.
 | Default | `320deg`<br>**NOTE:** 'deg' = degrees.
 | Range | Between `0deg` to `360deg`
 | Preview | [image-placeholder]
