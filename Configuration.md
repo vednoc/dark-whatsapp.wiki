@@ -84,119 +84,134 @@ For further reading on the subject, please visit [Popup Interface](https://githu
 Global Settings
 ======
 ### Color Scheme
+| Setting | Description |
+|---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-|:-----|:-------------------------|
 | Function | Lorem ipsum.
 | Default | Off
 | Preview | [image-placeholder]
 
 ### UI Font
-
+| Setting | Description |
+|---------|-------------|
 | Type | Text Input |
-|:-----|:-----------|
 | Function | Change the default application font.
 | Default | `'font-name'`
 | Example | `Arial` `Monospace` `Roboto` `Times New Roman`
 | Preview | [image-placeholder]
 
 ### Border-radius (Rounded Corners) for Menus
+| Setting | Description |
+|---------|-------------|
 | Type | Text Input |
-|:-----|:-----------|
 | Default | `4px`
 | Function | Change the `border-radius` of the menus and the application screen (not in [Fullscreen Mode](#fullscreen-mode))
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
 
 ### Border-radius (Rounded Corners) for Input Area
+| Setting | Description |
+|---------|-------------|
 | Type | Text Input |
-|:-----|:-----------|
 | Function | Change the `border-radius` of the input area
 | Default | `4px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
 
 ### Chat App Width
+| Setting | Description |
+|---------|-------------|
 | Type | Text Input |
-|:-----|:-----------|
 | Function | Change the width of the application. Cannot be greater than the screen resolution (not in [Fullscreen Mode](#fullscreen-mode)).
 | Default | `1396px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
 
 #### Fullscreen Mode
+| Setting | Description |
+|---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-|:-----|:-------------------------|
 | Function | View the application in full screen, with no padding or [App Background Image](#app-background-image).
 | Default | Off
 | Preview | [image-placeholder]
 
 ### Compact Mode
+| Setting | Description |
+|---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-|:-----|:-------------------------|
 | Function | Compact view of the [Chats](#chats), showing the contact image only. A mouse hover on it will expand this side and shrink the other.
 | Default | On
 | Preview | [image-placeholder]
 #### Breakpoint
+| Setting | Description |
+|---------|-------------|
 | Type | Text Input |
-|:-----|:-----------|
 | Function | Change the maximum window size in which a [Compact Mode](#compact-mode) will function.
 | Default | `720px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
 #### On-hover Delay
+| Setting | Description |
+|---------|-------------|
 | Type | Text Input |
-|:-----|:-----------|
 | Function | Change the minimum mouse `on-hover` time for [Chats](#chats) until this side is expanded.
 | Default | `1s`<br>**NOTE:** 's' = seconds.
 | Example | `1s` `2s` `3s`
 | Preview | [image-placeholder]
 
 ### App Background Image
+| Setting | Description |
+|---------|-------------|
 | Type | Option Select (Dropdown) |
-|:-----|:-------------------------|
 | Function | Change the background image of the application (not in [Fullscreen Mode](#fullscreen-mode)).
 | Default | `Custom`
 | Options | `Custom` `Default` `None`
 | Preview | [image-placeholder]
 #### Link
+| Setting | Description |
+|---------|-------------|
 | Type | Text Input |
-|:-----|:-----------|
 | Function | Designed for `Custom` option. Change the background image URL of the application in the format of `url('[url]')`.<br>**NOTE:** For your convenience, you can use [imgix Documentation](https://docs.imgix.com/apis/url/size).
 | Default | `url('https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80')`
 | Example | `url('http://www.website.com/image.jpg?fit=crop&w=1280&h=720&q=100')`
 | Preview | [image-placeholder]
 #### Opacity
+| Setting | Description |
+|---------|-------------|
 | Type | Range Input (Slider) |
-|:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the opacity percentages of the application background image. The color beneath the image is [Primary](#primary).
 | Default | `0.4`
 | Example | Between `0` to `1`
 | Preview | [image-placeholder]
 #### Blur Size
+| Setting | Description |
+|---------|-------------|
 | Type | Range Input (Slider) |
-|:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the blur size of the application background image. The color beneath the image is [Primary](#primary).
 | Default | `12px`
 | Example | Between `0px` to `50px`
 | Preview | [image-placeholder]
 #### Hue
+| Setting | Description |
+|---------|-------------|
 | Type | Range Input (Slider) |
-|:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the blur size of the application background image.
 | Default | `320deg`<br>**NOTE:** 'deg' = degrees.
 | Example | Between `0deg` to `360deg`
 | Preview | [image-placeholder]
 #### Inverted Colors
+| Setting | Description |
+|---------|-------------|
 | Type | Range Input (Slider) |
-|:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the amount of color inversion of the application background image.
 | Default | `0`
 | Example | Between `0` to `1`
 | Preview | [image-placeholder]
 
 ### Thin Scrollbars in Firefox
+| Setting | Description |
+|---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-|:-----|:-------------------------|
 | Function | Affects Firefox browser only. Change the application sidebars to be thinner, similar to the ones in the Google Chrome browser.
 | Default | On
 | Preview | [image-placeholder]
@@ -206,8 +221,9 @@ Global Settings
 Chats
 ======
 ### Blurred Contacts
+| Setting | Description |
+|---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-|:-----|:-------------------------|
 | Function | View the contacts in [Chats](#chats) as blurred. A mouse hover on a contact name will undo the blur for the specific contact.
 | Default | Off
 | Preview | [image-placeholder]
