@@ -204,7 +204,7 @@ Chats
 ### Blurred Contacts
 | Type | Checkbox (Toggle Switch) |
 |:-----|:-------------------------|
-| Function | View the contacts in [Chats](#chats) as blurred. A mouse hover on a chat will undo the blur.
+| Function | View the contacts in [Chats](#chats) as blurred. A mouse hover on a contact name will undo the blur for the specific contact.
 | Default | Off
 | Preview | [image-placeholder]
 
