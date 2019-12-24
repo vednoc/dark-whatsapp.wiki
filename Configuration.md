@@ -22,7 +22,7 @@ Contents
 * **[Chats](#chats)**
   * [Blurred Contacts](#blurred-contacts)
 * **[A Chat](#a-chat)**
-  * [Blurred Images/Videos](#blurred-images/videos)
+  * [Blurred Images/Videos](#blurred-imagesvideos)
   * [Show Message's Tail](#show-messages-tail)
   * [Left Message Bubble](#left-message-bubble)
     * Position
