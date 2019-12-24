@@ -77,7 +77,8 @@ Userstyle Settings
 | 3. Style title | Click to toggle the style on or off.<br>Right-click or Wheel-click to open in editor.
 | 4. Config Usercss | Opens a usercss configuration modal within the popup.
 
-For further reading on the subject, please visit [Popup Interface](https://github.com/openstyles/stylus/wiki/Popup#interface) and [How do I customize UserCSS?](https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss).
+For further reading on the subject, please visit [Popup Interface](https://github.com/openstyles/stylus/wiki/Popup#interface) and [How do I customize UserCSS?](https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss).<br>
+For further reading on the subject of the `Color Swatch` type, please visit [Colorpicker popup](https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup).
 
 
 
@@ -89,7 +90,8 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
 | Function | Lorem ipsum.
-| Default | Off
+| Default | `Off`
+| Options | `On` `Off`
 | Preview | [image-placeholder]
 
 ### UI Font
@@ -133,7 +135,8 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
 | Function | View the application in full screen, with no padding or [App Background Image](#app-background-image).
-| Default | Off
+| Default | `Off`
+| Options | `On` `Off`
 | Preview | [image-placeholder]
 
 ### Compact Mode
@@ -141,7 +144,8 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
 | Function | Compact view of the [Chats](#chats), showing the contact image only. A mouse hover on it will expand this side and shrink the other.
-| Default | On
+| Default | `On`
+| Options | `On` `Off`
 | Preview | [image-placeholder]
 #### Breakpoint
 | Setting | Description |
@@ -182,7 +186,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Type | Range Input (Slider) |
 | Function | Designed for `Custom` option. Change the opacity percentages of the application background image. The color beneath the image is [Primary](#primary).
 | Default | `0.4`
-| Example | Between `0` to `1`
+| Range | Between `0` to `1`
 | Preview | [image-placeholder]
 #### Blur Size
 | Setting | Description |
@@ -190,7 +194,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Type | Range Input (Slider) |
 | Function | Designed for `Custom` option. Change the blur size of the application background image. The color beneath the image is [Primary](#primary).
 | Default | `12px`
-| Example | Between `0px` to `50px`
+| Range | Between `0px` to `50px`
 | Preview | [image-placeholder]
 #### Hue
 | Setting | Description |
@@ -198,7 +202,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Type | Range Input (Slider) |
 | Function | Designed for `Custom` option. Change the blur size of the application background image.
 | Default | `320deg`<br>**NOTE:** 'deg' = degrees.
-| Example | Between `0deg` to `360deg`
+| Range | Between `0deg` to `360deg`
 | Preview | [image-placeholder]
 #### Inverted Colors
 | Setting | Description |
@@ -206,7 +210,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Type | Range Input (Slider) |
 | Function | Designed for `Custom` option. Change the amount of color inversion of the application background image.
 | Default | `0`
-| Example | Between `0` to `1`
+| Range | Between `0` to `1`
 | Preview | [image-placeholder]
 
 ### Thin Scrollbars in Firefox
@@ -214,7 +218,8 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
 | Function | Affects Firefox browser only. Change the application sidebars to be thinner, similar to the ones in the Google Chrome browser.
-| Default | On
+| Default | `On`
+| Options | `On` `Off`
 | Preview | [image-placeholder]
 
 
@@ -226,8 +231,9 @@ This section refers to settings that affect conversations with contacts and grou
 | Setting | Description |
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-| Function | View the contacts in [Chats](#chats) as blurred. A mouse hover on a contact name will undo the blur for the specific contact.
-| Default | Off
+| Function | View the contacts in [Chats](#chats) as blurred. A mouse hover on a contact name will undo the blur for the selected contact.
+| Default | `Off`
+| Options | `On` `Off`
 | Preview | [image-placeholder]
 
 
@@ -236,31 +242,93 @@ A Chat
 ======
 This section refers to settings that affect a selected conversation. (right part of the app).
 ### Blurred Images/Videos
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Checkbox (Toggle Switch) |
+| Function | View the images and videos in [a chat](#a-chat) as blurred. A mouse hover on a image/video will undo the blur for the selected image/video.
+| Default | Off
+| Options | `On` `Off`
+| Preview | [image-placeholder]
 
 ### Show Message's Tail
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Checkbox (Toggle Switch) |
+| Function | Show/hide message's tail (little triangle at the top of a message).
+| Default | `On`
+| Options | `On` `Off`
+| Preview | [image-placeholder]
 
 ### Left Message Bubble
+This section refers to settings that affect the messages received from others.
 #### Position
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Option Select (Dropdown) |
+| Function | Defines the side where other people's messages appear.
+| Default | `Left`
+| Options | `Left` `Right`
+| Preview | [image-placeholder]
 #### Background Color
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Color Swatch |
+| Function | Defines the color of the messages received from others.
+| Default (HEX) | `#222730`
+| Example | `rgb(0,0,0,1.0)` `hsla(0,0%,0%,1.0)` `#000000`
+| Preview | [image-placeholder]
 
 ### Right Message Bubble
+This section refers to settings that affect the messages sent by you.
 #### Position
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Option Select (Dropdown) |
+| Function | Defines the side where your messages appear.
+| Default | `Right`
+| Options | `Left` `Right`
+| Preview | [image-placeholder]
 #### Background Color
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Color Swatch |
+| Function | Defines the color of the messages sent by you.
+| Default (HEX) | `#1F232A`
+| Example | `rgb(0,0,0,1.0)` `hsla(0,0%,0%,1.0)` `#000000`
+| Preview | [image-placeholder]
 
 ### Show Chat Background Image
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Checkbox (Toggle Switch) |
+| Function | Show/hide chat background image. The color beneath the image is [Primary](#primary).
+| Default | `On`
+| Options | `On` `Off`
+| Preview | [image-placeholder]
 #### Link
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Text Input |
+| Function | Change the background image URL of the chat in the format of `url('[url]')`.
+| Default | `url('/img/bg-chat-tile_8a055527b27b887521a9f084497d8879.png')`
+| Example | `url('http://www.website.com/image.png')`
+| Preview | [image-placeholder]
 #### Opacity
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Range Input (Slider) |
+| Function | Change the opacity percentages of the chat background image. The color beneath the image is [Primary](#primary).
+| Default | `0.1`
+| Range | Between `0` to `1`
+| Preview | [image-placeholder]
 #### Inverted Colors
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Range Input (Slider) |
+| Function | Designed for `Custom` option. Change the amount of color inversion of the application background image.
+| Default | `0.6`
+| Range | Between `0` to `1`
+| Preview | [image-placeholder]
 
 
 
@@ -268,10 +336,22 @@ Emojis
 ======
 This section refers to settings that affect the emojis in the text field of a selected conversation.
 ### Transparent Emojis
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Checkbox (Toggle Switch) |
+| Function | Defines the background color of the emojis.
+| Default | `On`
+| Options | `On` `Off`
+| Preview | [image-placeholder]
 
 ### Default Opacity
-Lorem ipsum
+| Setting | Description |
+|---------|-------------|
+| Type | Range Input (Slider) |
+| Function | Change the opacity percentages of the emojis as default (without effects). The color beneath the image is [Primary](#primary).
+| Default | `0.8`
+| Range | Between `0` to `1`
+| Preview | [image-placeholder]
 
 
 
