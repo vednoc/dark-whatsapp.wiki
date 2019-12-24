@@ -171,14 +171,14 @@ Lorem ipsum
 #### Blur Size
 | Type | Range Input (Slider) |
 |:-----|:---------------------|
-| Function | Designed for `Custom` option. Change the blur size of the application background image. The color below the image is [Primary](#primary).
+| Function | Designed for `Custom` option. Change the blur size of the application background image. The color beneath the image is [Primary](#primary).
 | Default | `12px`
 | Example | Between `0px` to `50px`
 | Preview | [image-placeholder]
 #### Hue
 | Type | Range Input (Slider) |
 |:-----|:---------------------|
-| Function | Designed for `Custom` option. Change the blur size of the application background image. The color below the image is [Primary](#primary).
+| Function | Designed for `Custom` option. Change the blur size of the application background image.
 | Default | `320deg`<br>**NOTE:** 'deg' = degrees.
 | Example | Between `0deg` to `360deg`
 | Preview | [image-placeholder]
