@@ -83,6 +83,7 @@ For further reading on the subject, please visit [Popup Interface](https://githu
 
 Global Settings
 ======
+This section refers to settings that have a general impact on the appearance of the application.
 ### Color Scheme
 | Setting | Description |
 |---------|-------------|
@@ -220,6 +221,7 @@ Global Settings
 
 Chats
 ======
+This section refers to settings that affect conversations with contacts and groups (left part of the app).
 ### Blurred Contacts
 | Setting | Description |
 |---------|-------------|
@@ -232,6 +234,7 @@ Chats
 
 A Chat
 ======
+This section refers to settings that affect a selected conversation. (right part of the app).
 ### Blurred Images/Videos
 Lorem ipsum
 
@@ -263,6 +266,7 @@ Lorem ipsum
 
 Emojis
 ======
+This section refers to settings that affect the emojis in the text field of a selected conversation.
 ### Transparent Emojis
 Lorem ipsum
 
@@ -273,6 +277,7 @@ Lorem ipsum
 
 Colors
 ======
+This section refers to settings that affect the appearance and colors of the application.
 ### Primary
 #### Foreground
 Lorem ipsum
