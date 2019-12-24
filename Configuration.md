@@ -164,7 +164,7 @@ Lorem ipsum
 #### Opacity
 | Type | Range Input (Slider) |
 |:-----|:---------------------|
-| Function | Designed for `Custom` option. Change the opacity percentages of the application background image. The color below the image is [Primary](#primary).
+| Function | Designed for `Custom` option. Change the opacity percentages of the application background image. The color beneath the image is [Primary](#primary).
 | Default | `0.4`
 | Example | Between `0` to `1`
 | Preview | [image-placeholder]
