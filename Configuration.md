@@ -23,7 +23,7 @@ Contents
   * [Blurred Contacts](#blurred-contacts)
 * **[A Chat](#a-chat)**
   * [Blurred Images/Videos](#blurred-images/videos)
-  * [Message Tails](#message-tails)
+  * [Show Message's Tail](#show-messages-tail)
   * [Left Message Bubble](#left-message-bubble)
     * Position
     * Background Color
@@ -219,7 +219,7 @@ A Chat
 ### Blurred Images/Videos
 Lorem ipsum
 
-### Message Tails
+### Show Message's Tail
 Lorem ipsum
 
 ### Left Message Bubble
