@@ -166,28 +166,28 @@ Lorem ipsum
 |:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the opacity percentages of the application background image. The color below the image is [Primary](#primary).
 | Default | `0.4`
-| Example | Between `0` and `1`
+| Example | Between `0` to `1`
 | Preview | [image-placeholder]
 #### Blur Size
 | Type | Range Input (Slider) |
 |:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the blur size of the application background image. The color below the image is [Primary](#primary).
 | Default | `12px`
-| Example | Between `0px` and `50px`
+| Example | Between `0px` to `50px`
 | Preview | [image-placeholder]
 #### Hue
 | Type | Range Input (Slider) |
 |:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the blur size of the application background image. The color below the image is [Primary](#primary).
 | Default | `320deg`<br>**NOTE:** 'deg' = degrees.
-| Example | Between `0deg` and `360deg`
+| Example | Between `0deg` to `360deg`
 | Preview | [image-placeholder]
 #### Inverted Colors
 | Type | Range Input (Slider) |
 |:-----|:---------------------|
 | Function | Designed for `Custom` option. Change the amount of color inversion of the application background image.
 | Default | `0`
-| Example | Between `0` and `1`
+| Example | Between `0` to `1`
 | Preview | [image-placeholder]
 
 ### Thin Scrollbars in Firefox
@@ -202,7 +202,11 @@ Lorem ipsum
 Chats
 ======
 ### Blurred Contacts
-Lorem ipsum
+| Type | Checkbox (Toggle Switch) |
+|:-----|:-------------------------|
+| Function | View the contacts in [Chats](#chats) as blurred. A mouse hover on a chat will undo the blur.
+| Default | Off
+| Preview | [image-placeholder]
 
 
 
