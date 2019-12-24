@@ -96,7 +96,7 @@ Global Settings
 |:-----|:-----------|
 | Function | Change the default application font.
 | Default | `'font-name'`
-| Example | `monospace`
+| Example | `Arial` `Monospace` `Roboto` `Times New Roman`
 | Preview | [image-placeholder]
 
 ### Border-radius (Rounded Corners) for Menus
