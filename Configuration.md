@@ -348,7 +348,7 @@ This section refers to settings that affect the emojis in the text field of a se
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Change the opacity percentages of the emojis as default (without effects). The color beneath the image is [Primary](#primary).
+| Function | Change the opacity percentages of the emojis as default (without effects). The color beneath the emojis is [Primary](#primary).
 | Default | `0.8`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
