@@ -1,3 +1,5 @@
+<p align="center">
+<img src="https://user-images.githubusercontent.com/20738487/71411679-0bc7b580-2653-11ea-99dd-f4c49a536132.png" />
 <h1 align="center">Dark-WhatsApp</h1>
 <p align="center">
   <a href="https://github.com/vednoc/dark-whatsapp/tags">
