@@ -84,7 +84,11 @@ For further reading on the subject, please visit [Popup Interface](https://githu
 Global Settings
 ======
 ### Color Scheme
-Lorem ipsum
+| Type | Checkbox (Toggle Switch) |
+|:-----|:-------------------------|
+| Function | Lorem ipsum.
+| Default | Off
+| Preview | [image-placeholder]
 
 ### UI Font
 
