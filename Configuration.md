@@ -151,9 +151,11 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Text Input |
 | Function | Change the minimum mouse `on-hover` time for [Chats](#chats) until this side is expanded.
-| Default | `1s`<br>**NOTE:** 's' = seconds.
+| Default | `1s`
 | Example | `1s` `2s` `3s`
 | Preview | [image-placeholder]
+
+**NOTE:** 's' = seconds.
 
 ### App Background Image
 | Setting | Description |
@@ -194,9 +196,11 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Range Input (Slider) |
 | Function | Designed for `Custom` option. Change the hue degrees of the application background image.
-| Default | `320deg`<br>**NOTE:** 'deg' = degrees.
+| Default | `320deg`
 | Range | Between `0deg` to `360deg`
 | Preview | [image-placeholder]
+
+**NOTE:** 'deg' = degrees.
 #### Inverted Colors
 | Setting | Description |
 |---------|-------------|
