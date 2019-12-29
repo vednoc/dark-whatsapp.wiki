@@ -3,7 +3,6 @@ Contents
 
 * **[Userstyle Settings](#userstyle-settings)**
 * **[Global Settings](#global-settings)**
-  * [Color Scheme](#color-scheme)
   * [UI Font](#ui-font)
   * [Border-radius (Rounded Corners) for Menus](#border-radius-rounded-corners-for-menus)
   * [Border-radius (Rounded Corners) for Input Area](#border-radius-rounded-corners-for-input-area)
@@ -38,6 +37,7 @@ Contents
   * [Transparent Emojis](#transparent-emojis)
   * [Default Opacity](#default-opacity)
 * **[Colors](#colors)**
+  * [Color Scheme](#color-scheme)
   * [Primary](#primary)
     * Foreground
     * Background
@@ -85,15 +85,6 @@ For further reading on the subject of the `Color Swatch` type, please visit [Col
 Global Settings
 ======
 This section refers to settings that have a general impact on the appearance of the application.
-### Color Scheme
-| Setting | Description |
-|---------|-------------|
-| Type | Checkbox (Toggle Switch) |
-| Function | When toggled off, Allows you to use the old 'Dark-Blue' or select custom colors.<br>When toggled on, it uses hard-coded colors from the new 'Blackish' color scheme.
-| Default | `Off`
-| Options | `On` `Off`
-| Preview | [image-placeholder]
-
 ### UI Font
 | Setting | Description |
 |---------|-------------|
@@ -108,7 +99,7 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Text Input |
 | Default | `4px`
-| Function | Change the `border-radius` of the menus and the application screen (not in [Fullscreen Mode](#fullscreen-mode))
+| Function | Change the `border-radius` of the menus and the application screen.<br>Does not work with [Fullscreen Mode](#fullscreen-mode).
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
 
@@ -125,7 +116,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the width of the application. Cannot be greater than the screen resolution (not in [Fullscreen Mode](#fullscreen-mode)).
+| Function | Change the width of the application. Cannot be greater than the screen resolution.<br>Does not work with [Fullscreen Mode](#fullscreen-mode).
 | Default | `1396px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
@@ -134,7 +125,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-| Function | View the application in full screen, with no padding or [App Background Image](#app-background-image).
+| Function | View the application in full screen, without padding or [App Background Image](#app-background-image).
 | Default | `Off`
 | Options | `On` `Off`
 | Preview | [image-placeholder]
@@ -151,7 +142,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the maximum window size in which a [Compact Mode](#compact-mode) will function.
+| Function | Change the maximum window size in which [Compact Mode](#compact-mode) will function.
 | Default | `720px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
@@ -168,7 +159,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Option Select (Dropdown) |
-| Function | Change the background image of the application (not in [Fullscreen Mode](#fullscreen-mode)).
+| Function | Allows you to use a 'Custom' background image, a hard-coded 'Default' ([Primary](#primary) and [Secondary](#secondary)) 2-colors background or 'None' ([Primary](#primary)) 1 color background.<br>Does not work with [Fullscreen Mode](#fullscreen-mode).
 | Default | `Custom`
 | Options | `Custom` `Default` `None`
 | Preview | [image-placeholder]
@@ -176,15 +167,17 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Designed for `Custom` option. Change the background image URL of the application in the format of `url('[url]')`.<br>**NOTE:** For your convenience, you can use [imgix Documentation](https://docs.imgix.com/apis/url/size).
+| Function | Designed for `Custom` option. Change the background image URL of the application in the format of `url('[URL]')`.
 | Default | `url('https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80')`
 | Example | `url('http://www.website.com/image.jpg?fit=crop&w=1280&h=720&q=100')`
 | Preview | [image-placeholder]
+
+**NOTE:** For your convenience, you can use [imgix Documentation](https://docs.imgix.com/apis/url/size).
 #### Opacity
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the opacity percentages of the application background image. The color beneath the image is [Primary](#primary).
+| Function | Designed for `Custom` option. Change the opacity percentages of the application background image.<br>The color beneath the image is [Primary](#primary).
 | Default | `0.4`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -192,7 +185,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the blur size of the application background image. The color beneath the image is [Primary](#primary).
+| Function | Designed for `Custom` option. Change the blur size of the application background image.<br>The color beneath the image is [Primary](#primary).
 | Default | `12px`
 | Range | Between `0px` to `50px`
 | Preview | [image-placeholder]
@@ -217,7 +210,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-| Function | Affects Firefox browser only. Change the application sidebars to be thinner, similar to the ones in the Google Chrome browser.
+| Function | Change the application sidebars to be thinner, similar to the ones in the Google Chrome browser.<br>Affects Firefox browser only.
 | Default | `On`
 | Options | `On` `Off`
 | Preview | [image-placeholder]
@@ -266,8 +259,8 @@ This section refers to settings that affect the messages received from others.
 |---------|-------------|
 | Type | Option Select (Dropdown) |
 | Function | Defines the side where other people's messages appear.
-| Default | `Left`
-| Options | `Left` `Right`
+| Default | `Left Side`
+| Options | `Left Side` `Right Side`
 | Preview | [image-placeholder]
 #### Background Color
 | Setting | Description |
@@ -285,8 +278,8 @@ This section refers to settings that affect the messages sent by you.
 |---------|-------------|
 | Type | Option Select (Dropdown) |
 | Function | Defines the side where your messages appear.
-| Default | `Right`
-| Options | `Left` `Right`
+| Default | `Right Side`
+| Options | `Left Side` `Right Side`
 | Preview | [image-placeholder]
 #### Background Color
 | Setting | Description |
@@ -301,7 +294,7 @@ This section refers to settings that affect the messages sent by you.
 | Setting | Description |
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-| Function | Show/hide chat background image. The color beneath the image is [Primary](#primary).
+| Function | Show/hide chat background image.<br>The color beneath the image is [Primary](#primary).
 | Default | `On`
 | Options | `On` `Off`
 | Preview | [image-placeholder]
@@ -309,7 +302,7 @@ This section refers to settings that affect the messages sent by you.
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the background image URL of the chat in the format of `url('[url]')`.
+| Function | Change the background image URL of the chat in the format of `url('[URL]')`.
 | Default | `url('/img/bg-chat-tile_8a055527b27b887521a9f084497d8879.png')`
 | Example | `url('http://www.website.com/image.png')`
 | Preview | [image-placeholder]
@@ -317,7 +310,7 @@ This section refers to settings that affect the messages sent by you.
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Change the opacity percentages of the chat background image. The color beneath the image is [Primary](#primary).
+| Function | Change the opacity percentages of the chat background image.<br>The color beneath the image is [Primary](#primary).
 | Default | `0.1`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -348,7 +341,7 @@ This section refers to settings that affect the emojis in the text field of a se
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Change the opacity percentages of the emojis as default (without effects). The color beneath the emojis is [Primary](#primary).
+| Function | Change the opacity percentages of the emojis as default (without effects).<br>The color beneath the emojis is [Primary](#primary).
 | Default | `0.8`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -358,6 +351,15 @@ This section refers to settings that affect the emojis in the text field of a se
 Colors
 ======
 This section refers to settings that affect the appearance and colors of the application.
+### Color Scheme
+| Setting | Description |
+|---------|-------------|
+| Type | Option Select (Dropdown) |
+| Function | Allows you to use  the hard-coded old 'Dark-Blue' color scheme, the new hard-coded 'Dark-Gray' color scheme or select custom colors.
+| Default | `Dark Blue (v1)`
+| Options | `Dark Blue (v1)` `Dark Gray (v2)` `Custom Colors`
+| Preview | [image-placeholder]
+
 ### Primary
 #### Foreground
 Lorem ipsum
