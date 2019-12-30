@@ -22,7 +22,7 @@ Contents
   * [Blurred Contacts](#blurred-contacts)
 * **[A Chat](#a-chat)**
   * [Blurred Images/Videos](#blurred-imagesvideos)
-  * [Show Message's Tail](#show-messages-tail)
+  * [Message's Tail](#messages-tail)
   * [Left Message Bubble](#left-message-bubble)
     * Position
     * Background Color
@@ -89,7 +89,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the default application font.
+| Function | Define the default application font.
 | Default | `'font-name'`
 | Example | `Arial` `Monospace` `Roboto` `Times New Roman`
 | Preview | [image-placeholder]
@@ -99,7 +99,7 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Text Input |
 | Default | `4px`
-| Function | Change the `border-radius` of the menus and the application screen.<br>Does not work with [Fullscreen Mode](#fullscreen-mode).
+| Function | Define the `border-radius` of the menus and the application screen (does not apply to [Fullscreen Mode](#fullscreen-mode)).
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
 
@@ -107,7 +107,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the `border-radius` of the input area
+| Function | Define the `border-radius` of the input areas.
 | Default | `4px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
@@ -116,7 +116,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the width of the application. Cannot be greater than the screen resolution.<br>Does not work with [Fullscreen Mode](#fullscreen-mode).
+| Function | Define the width of the application. Cannot be greater than the screen resolution.<br>Does not apply to [Fullscreen Mode](#fullscreen-mode).
 | Default | `1396px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
@@ -142,7 +142,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the maximum window size in which [Compact Mode](#compact-mode) will function.
+| Function | Define the maximum window size in which [Compact Mode](#compact-mode) will function.
 | Default | `720px`
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
@@ -150,7 +150,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the minimum mouse `on-hover` time for [Chats](#chats) until this side is expanded.
+| Function | Define the minimum mouse `on-hover` time for [Chats](#chats) until this side is expanded.
 | Default | `1s`
 | Example | `1s` `2s` `3s`
 | Preview | [image-placeholder]
@@ -161,7 +161,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Option Select (Dropdown) |
-| Function | Allows you to use a 'Custom' background image, a hard-coded 'Default' ([Primary](#primary) and [Secondary](#secondary)) 2-colors background or 'None' ([Primary](#primary)) 1 color background.<br>Does not work with [Fullscreen Mode](#fullscreen-mode).
+| Function | Allows you to choose between a 'Custom' background image, a hard-coded 'Default' 2-colors ([Primary](#primary) and [Secondary](#secondary)) background or 'None' 1 color ([Primary](#primary)) background.<br>Does not apply to [Fullscreen Mode](#fullscreen-mode).
 | Default | `Custom`
 | Options | `Custom` `Default` `None`
 | Preview | [image-placeholder]
@@ -169,7 +169,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Designed for `Custom` option. Change the background image URL of the application in the format of `url('[URL]')`.
+| Function | Define the background image URL of the application in the format of `url('[URL]')`.<br>Designed for `Custom` option.
 | Default | `url('https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80')`
 | Example | `url('http://www.website.com/image.jpg?fit=crop&w=1280&h=720&q=100')`
 | Preview | [image-placeholder]
@@ -179,7 +179,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the opacity percentages of the application background image.<br>The color beneath the image is [Primary](#primary).
+| Function | Define the opacity percentages of the application background image.<br>Designed for `Custom` option.<br>The color beneath the image is [Primary](#primary).
 | Default | `0.4`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -187,7 +187,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the blur size of the application background image.<br>The color beneath the image is [Primary](#primary).
+| Function | Define the blur size of the application background image.<br>Designed for `Custom` option.<br>The color beneath the image is [Primary](#primary).
 | Default | `12px`
 | Range | Between `0px` to `50px`
 | Preview | [image-placeholder]
@@ -195,7 +195,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the hue degrees of the application background image.
+| Function | Define the hue degrees of the application background image.<br>Designed for `Custom` option.
 | Default | `320deg`
 | Range | Between `0deg` to `360deg`
 | Preview | [image-placeholder]
@@ -205,7 +205,7 @@ This section refers to settings that have a general impact on the appearance of 
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the amount of color inversion of the application background image.
+| Function | Define the amount of color inversion of the application background image.<br>Designed for `Custom` option.
 | Default | `0`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -223,7 +223,7 @@ This section refers to settings that have a general impact on the appearance of 
 
 Chats
 ======
-This section refers to settings that affect conversations with contacts and groups (left part of the app).
+This section refers to settings that affect conversations with contacts and groups (left part of the application).
 ### Blurred Contacts
 | Setting | Description |
 |---------|-------------|
@@ -237,7 +237,7 @@ This section refers to settings that affect conversations with contacts and grou
 
 A Chat
 ======
-This section refers to settings that affect a selected conversation. (right part of the app).
+This section refers to settings that affect a selected conversation. (right part of the application).
 ### Blurred Images/Videos
 | Setting | Description |
 |---------|-------------|
@@ -247,13 +247,13 @@ This section refers to settings that affect a selected conversation. (right part
 | Options | `On` `Off`
 | Preview | [image-placeholder]
 
-### Show Message's Tail
+### Message's Tail
 | Setting | Description |
 |---------|-------------|
 | Type | Checkbox (Toggle Switch) |
-| Function | Show/hide message's tail (little triangle at the top of a message).
-| Default | `On`
-| Options | `On` `Off`
+| Function |  Allows you to choose between the 'Default' message's tail (little triangle at the top of a message), 'Minimal' sharp corner tail or 'Rounded' messages without a tail.
+| Default | `Default`
+| Options | `Default` `Minimal` `Rounded`
 | Preview | [image-placeholder]
 
 ### Left Message Bubble
@@ -306,7 +306,7 @@ This section refers to settings that affect the messages sent by you.
 | Setting | Description |
 |---------|-------------|
 | Type | Text Input |
-| Function | Change the background image URL of the chat in the format of `url('[URL]')`.
+| Function | Define the background image URL of the chat in the format of `url('[URL]')`.
 | Default | `url('/img/bg-chat-tile_8a055527b27b887521a9f084497d8879.png')`
 | Example | `url('http://www.website.com/image.png')`
 | Preview | [image-placeholder]
@@ -314,7 +314,7 @@ This section refers to settings that affect the messages sent by you.
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Change the opacity percentages of the chat background image.<br>The color beneath the image is [Primary](#primary).
+| Function | Define the opacity percentages of the chat background image.<br>The color beneath the image is [Primary](#primary).
 | Default | `0.1`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -322,7 +322,7 @@ This section refers to settings that affect the messages sent by you.
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Designed for `Custom` option. Change the amount of color inversion of the application background image.
+| Function | Define the amount of color inversion of the application background image.
 | Default | `0.6`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -345,7 +345,7 @@ This section refers to settings that affect the emojis in the text field of a se
 | Setting | Description |
 |---------|-------------|
 | Type | Range Input (Slider) |
-| Function | Change the opacity percentages of the emojis as default (without effects).<br>The color beneath the emojis is [Primary](#primary).
+| Function | Define the opacity percentages of the emojis as default (without effects).<br>The color beneath the emojis is [Primary](#primary).
 | Default | `0.8`
 | Range | Between `0` to `1`
 | Preview | [image-placeholder]
@@ -354,12 +354,13 @@ This section refers to settings that affect the emojis in the text field of a se
 
 Colors
 ======
-This section refers to settings that affect the appearance and colors of the application.
+This section refers to settings that affect the appearance and colors of the application.<br>
+**REMINDER:** For further reading on the subject of the `Color Swatch` type, please visit [Colorpicker popup](https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup).
 ### Color Scheme
 | Setting | Description |
 |---------|-------------|
 | Type | Option Select (Dropdown) |
-| Function | Allows you to use  the hard-coded old 'Dark-Blue' color scheme, the new hard-coded 'Dark-Gray' color scheme or select custom colors.
+| Function | Allows you to use the hard-coded old 'Dark-Blue' color scheme, the new hard-coded 'Dark-Gray' color scheme or select custom colors.
 | Default | `Dark Blue (v1)`
 | Options | `Dark Blue (v1)` `Dark Gray (v2)` `Custom Colors`
 | Preview | [image-placeholder]
