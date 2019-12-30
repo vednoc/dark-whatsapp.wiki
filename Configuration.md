@@ -237,7 +237,7 @@ This section refers to settings that affect conversations with contacts and grou
 
 A Chat
 ======
-This section refers to settings that affect a selected conversation. (right part of the application).
+This section refers to settings that affect a selected conversation (right part of the application).
 ### Blurred Images/Videos
 | Setting | Description |
 |---------|-------------|
