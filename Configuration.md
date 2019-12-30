@@ -99,7 +99,7 @@ This section refers to settings that have a general impact on the appearance of 
 |---------|-------------|
 | Type | Text Input |
 | Default | `4px`
-| Function | Define the `border-radius` of the menus and the application screen (does not apply to [Fullscreen Mode](#fullscreen-mode)).
+| Function | Define the `border-radius` of the application screen (does not apply to [Fullscreen Mode](#fullscreen-mode)) and the different menus.
 | Example | `12pt` `16px` `1em` `1rem` `1%`
 | Preview | [image-placeholder]
 
