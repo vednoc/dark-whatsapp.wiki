@@ -250,7 +250,7 @@ This section refers to settings that affect a selected conversation. (right part
 ### Message's Tail
 | Setting | Description |
 |---------|-------------|
-| Type | Checkbox (Toggle Switch) |
+| Type | Option Select (Dropdown) |
 | Function |  Allows you to choose between the 'Default' message's tail (little triangle at the top of a message), 'Minimal' sharp corner tail or 'Rounded' messages without a tail.
 | Default | `Default`
 | Options | `Default` `Minimal` `Rounded`
@@ -360,7 +360,7 @@ This section refers to settings that affect the appearance and colors of the app
 | Setting | Description |
 |---------|-------------|
 | Type | Option Select (Dropdown) |
-| Function | Allows you to use the hard-coded old 'Dark-Blue' color scheme, the new hard-coded 'Dark-Gray' color scheme or select custom colors.
+| Function | Allows you to choose between the hard-coded old 'Dark-Blue' color scheme, the new hard-coded 'Dark-Gray' color scheme or select custom colors.
 | Default | `Dark Blue (v1)`
 | Options | `Dark Blue (v1)` `Dark Gray (v2)` `Custom Colors`
 | Preview | [image-placeholder]
