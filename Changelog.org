@@ -1,0 +1,1 @@
+The changelog has been moved to [[https://github.com/vednoc/dark-whatsapp/blob/master/changelog.org][dark-whatsapp/changelog.org]]
