@@ -10,7 +10,7 @@
 
 Dark-WhatsApp is a custom UserCSS stylesheet made for the [[https://github.com/openstyles/stylus][Stylus]] web extension.
 It's designed to be a supplemental mode to the default light theme, allowing
-each individual to customize the appearances of the [[https://web.whatsapp.com][WhatsApp Web]] for their
+each individual to customize the appearance of the [[https://web.whatsapp.com][WhatsApp Web]] for their
 convenience.
 
 #+HTML: </div>
