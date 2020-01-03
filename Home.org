@@ -1,0 +1,16 @@
+#+HTML: <div align="center">
+#+HTML: <img src="https://user-images.githubusercontent.com/20738487/71411679-0bc7b580-2653-11ea-99dd-f4c49a536132.png" width="128" height="128"/>
+
+* Dark-WhatsApp
+
+[[https://github.com/vednoc/dark-whatsapp/tags][https://img.shields.io/github/tag/vednoc/dark-whatsapp.svg?label=version&style=flat]]
+[[https://github.com/vednoc/dark-whatsapp/stargazers][http://github-svg-buttons.herokuapp.com/star.svg?user=vednoc&repo=dark-whatsapp&style=flat&background=007ec6]]
+[[https://github.com/vednoc/dark-whatsapp/network][https://img.shields.io/github/forks/vednoc/dark-whatsapp.svg?style=flat]]
+[[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][https://img.shields.io/badge/Install%20directly%20with-Stylus-116b59.svg?longCache=true&style=flat]]
+
+Dark-WhatsApp is a custom UserCSS stylesheet made for the [[https://github.com/openstyles/stylus][Stylus]] web extension.
+It's designed to be a supplemental mode to the default light theme, allowing
+each individual to customize the appearances of the [[https://web.whatsapp.com][WhatsApp Web]] for their
+convenience.
+
+#+HTML: </div>
