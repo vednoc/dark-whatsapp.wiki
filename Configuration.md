@@ -425,4 +425,4 @@ Allows you to choose between various pre-defined colors:
 * **Accent**: used to show things of importance.
 * **Light shadows**: used in places where slight shadows make a difference.
 * **Heavy shadows**: used in places where clear distinction is needed.
-* **Rainbow colors**: (used for various small elements.
+* **Rainbow colors**: used for various small elements.
