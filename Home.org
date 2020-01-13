@@ -15,7 +15,7 @@ convenience.
 
 #+HTML: <hr></div>
 
-Do you have a basic question? Please check out the [[#][FAQ page]] /(COMING SOON)/ first.\\
+Do you have a basic question? Please check out the [[https://github.com/vednoc/dark-whatsapp/wiki/FAQ][FAQ page]] first.\\
 Furthermore, there is great useful information on this wiki. Check out the links at the right sidebar.
 
 If that doesn't help, contact me on [[https://discord.gg/NpT8PzA][Discord]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] or send me an [[mailto:vednoc@pm.me][e-mail]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]. I'll try to get to your question and/or comment as soon as possible.
