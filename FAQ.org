@@ -1,4 +1,4 @@
-#+TITLE: FAQ
+#+TITLE: Friendly Asked Questions
 #+AUTHOR: E-RELevant
 #+STARTUP: nofold
 
