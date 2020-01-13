@@ -24,9 +24,9 @@ For bug reports, feature requests, enhancements or pull requests please check th
 
 ** USo & Stylus web extension
 
-Dark-WhatsApp is not related or responsible for [[https://userstyles.org/styles/142096][userstyles.org]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (USo) nor the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][Stylus]] extension, but is available through both of these platforms. For more information about the subject, visit the [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation]] page.
+Dark-WhatsApp is not related or responsible for [[https://userstyles.org/styles/142096][userstyles.org]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (USo) nor the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][Stylus]] extension, but is available through both of these platforms. For more information about the subject, visit the [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation page]].
 
-- If your question pertains to userstyles.org (USO), please review:
+- If your question pertains to userstyles.org (USo), please review:
   - [[http://userstyles.org/help/][USo's help docs]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
   - [[https://forum.userstyles.org/][USo's forums]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 - If your question pertains to Stylus, please review:
