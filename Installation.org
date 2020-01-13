@@ -1,17 +1,17 @@
 * Installation
-To use this style you have to install [[https://add0n.com/stylus.html)][Stylus]] and then click on the button below.
+To use this style you have to install [[https://add0n.com/stylus.html][Stylus]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and then click on the button below.
 
 [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg]]
 
 Stylus will open a new tab in your browser that loads the UserCSS userstyle.
-Make sure to press the [[https://user-images.githubusercontent.com/20738487/71410419-dbc9e380-264d-11ea-92d9-bcf8eb3afa07.png)][install]] button, which will be followed by the text "Style
+Make sure to press the [[https://user-images.githubusercontent.com/20738487/71410419-dbc9e380-264d-11ea-92d9-bcf8eb3afa07.png][install]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] button, which will be followed by the text "Style
 Installed" if the installation is successful.
 
 ** Other ways to install this userstyle
-*** /Stylish/ is only supported through /[[https://userstyles.org/styles/142096][userstyles.org]]/
+*** /Stylish/ is only supported through /[[https://userstyles.org/styles/142096][userstyles.org]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
 - For further reading on the subject, please visit [[https://github.com/openstyles/stylus/wiki/FAQ#what-is-the-stylus-extension-and-how-does-it-work][What is the "Stylus"
-  extension and how does it work?]] on Stylus' own wiki.
+  extension and how does it work?]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] on Stylus' own wiki.
 - USo is still the largest repository for themes despite all the issues. Don't
   use this version unless you /absolutely/ have to.
-*** Installing in /[[https://meetfranz.com/][Franz]]/
-- A port of this theme is available in the [[https://github.com/dcferreira/franz-themes][dcferreira/franz-themes]] repository.
+*** Installing in /[[https://meetfranz.com/][Franz]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
+- A port of this theme is available in the [[https://github.com/dcferreira/franz-themes][dcferreira/franz-themes]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] repository.
