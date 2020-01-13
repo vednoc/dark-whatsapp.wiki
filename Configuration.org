@@ -1,13 +1,13 @@
 #+TITLE: Configuring Dark-WhatsApp
 #+STARTUP: nofold
 
-** Table of Content :TOC_5:
+** Table of Contents :TOC_5:
   - [[#userstyle-settings][Userstyle settings]]
   - [[#global-settings][Global settings]]
     - [[#ui-font][UI Font]]
     - [[#border-radius-rounded-corners-for-menus][Border-radius (rounded corners) for menus]]
-    - [[#border-radius-rounded-corners-for-inputfields][Border-radius (rounded corners) for inputfields]]
-    - [[#chat-window-width][Chat window width]]
+    - [[#border-radius-rounded-corners-for-input-fields][Border-radius (rounded corners) for input fields]]
+    - [[#chat-area-width][Chat area width]]
     - [[#fullscreen-mode][Fullscreen mode]]
     - [[#compact-mode][Compact mode]]
       - [[#compact-mode-breakpoint][Compact mode breakpoint]]
@@ -69,6 +69,7 @@ For further reading on the subject, please visit the following Stylus wiki pages
 
 ** Global settings
 This section refers to settings that have a general impact on the appearance.
+
 *** UI Font
 Defines the default font that the application uses.
 - *NOTE:* Wrap custom font name around single or double quotes.
@@ -80,8 +81,8 @@ Defines the default font that the application uses.
 | Example | ~Arial~ ~Monospace~ ~Roboto~ ~Times New Roman~ |
 | Preview | [image-placeholder]                            |
 *** Border-radius (rounded corners) for menus
-Defines the ~border-radius~ of the application window and context menus.
-  - Does not apply to full-screen and the inputfield.
+Defines the ~border-radius~ of the chat window and context menus.
+  - Does not apply to full-screen mode and the inputfield.
 
 | Setting | Description                     |
 |---------+---------------------------------|
@@ -90,18 +91,20 @@ Defines the ~border-radius~ of the application window and context menus.
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 | Preview | [image-placeholder]             |
 
-*** Border-radius (rounded corners) for inputfields
+*** Border-radius (rounded corners) for input fields
 Defines the ~border-radius~ of the input areas.
+
 | Setting | Description                     |
 |---------+---------------------------------|
 | Type    | Text Input                      |
 | Default | ~4px~                           |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 | Preview | [image-placeholder]             |
-*** Chat window width
-Defines the width of chat window.
-- Cannot be greater than the screen resolution.
-- Overriden by fullscreen mode.
+*** Chat area width
+Defines the width of chat area.
+- Cannot be greater than the window resolution.
+
+*NOTE:* Does not apply when [[#fullscreen-mode][fullscreen mode]] is enabled.
 
 | Setting | Description                     |
 |---------+---------------------------------|
@@ -111,7 +114,7 @@ Defines the width of chat window.
 | Preview | [image-placeholder]             |
 
 *** Fullscreen mode
-Maximize chat window by removing all the padding.
+Maximize chat area by removing all the whitespace.
 - Hides the background image.
 
 | Setting | Description              |
@@ -121,8 +124,8 @@ Maximize chat window by removing all the padding.
 | Options | ~On~ ~Off~               |
 | Preview | [image-placeholder]      |
 *** Compact mode
-Implements a hacky solution for responsive a.k.a compact mode.
-- *TIP:* Hover over the left pane for it to expand.
+Implements a hacky solution for responsive design a.k.a compact mode.
+- Hover over the left pane for it to expand.
 
 | Setting | Description              |
 |---------+--------------------------|
@@ -149,14 +152,14 @@ Defines the minimum mouse ~on-hover~ time for left pane to expand.
 | Example | ~1s~ ~600ms~ ~0s~   |
 | Preview | [image-placeholder] |
 
-*NOTE:* 's' = seconds; 'ms' = milliseconds; 0s = no delay
-
+*NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
 *** App background image
 Allows you to choose a custom app background between:
 - ~Custom~: Custom background image
 - ~Default~: Hard-coded two color background
 - ~None~: Single-color background
-- *NOTE:* Does not apply if full-screen mode is active.
+ 
+*NOTE:* Does not apply when [[#fullscreen-mode][fullscreen mode]] is enabled.
 
 | Setting | Description               |
 |---------+---------------------------|
@@ -168,7 +171,7 @@ Allows you to choose a custom app background between:
 **** App background image link
 Defines the background image URL of the app in the format of ~url('[URL]')~.
 - Designed for use with the ~Custom~ option.
-- Don't use high-resolution otherwise you might experience performance issues.
+- Do not use high-res images, otherwise you might experience performance issues.
 
 | Setting | Description                                                                                      |
 |---------+--------------------------------------------------------------------------------------------------|
@@ -193,12 +196,12 @@ Defines the opacity percentage of the application background image.
 Defines the blur size of the application background image.
 - Designed for use with ~Custom~ option.
 
-| Setting  | Description                                                                                                                                       |
-|----------+---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Type     | Range Input (Slider)                                                                                                                              |
-| Default  | ~12px~                                                                                                                                            |
-| Range    | Between ~0px~ to ~50px~                                                                                                                           |
-| Preview  | [image-placeholder]                                                                                                                               |
+| Setting | Description             |
+|---------+-------------------------|
+| Type    | Range Input (Slider)    |
+| Default | ~12px~                  |
+| Range   | Between ~0px~ to ~50px~ |
+| Preview | [image-placeholder]     |
 **** App background image hue
 Defines the hue degree of the application background image.
 - Designed for ~Custom~ option.
@@ -210,7 +213,7 @@ Defines the hue degree of the application background image.
 | Range   | Between ~0deg~ and ~360deg~ |
 | Preview | [image-placeholder]         |
 
-*NOTE:* 'deg' = degrees
+*NOTE:* ~deg~ = degrees
 **** App background image invert colors
 Defines the amount of color inversion of the application background image.
 - Designed for ~Custom~ option.
@@ -234,11 +237,11 @@ Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 | Preview | [image-placeholder]      |
 ** Chat settings
 This section refers to settings that affect conversations with contacts and
-groups (left pane of the app window).
+groups (left and right pane of the chat area).
 
 *** Blurred contacts
 Blur the contacts in the left pane by default.
-- A mouse hover over a contact will undo its blurred state.
+- Hovering your mouse over a contact will undo its blurred state.
 - Active chat contact/group will remain unblurred all the time.
 
 | Setting | Description              |
@@ -249,7 +252,7 @@ Blur the contacts in the left pane by default.
 | Preview | [image-placeholder]      |
 *** Blurred images/videos/gifs
 View the images/videos/gifs in the chat as blurred.
-- A mouse hover will undo its blurred state from the hovered element.
+- Hovering your mouse over a blurred element will undo its blurred state.
 
 | Setting | Description              |
 |---------+--------------------------|
@@ -259,9 +262,9 @@ View the images/videos/gifs in the chat as blurred.
 | Preview | [image-placeholder]      |
 *** Message tails
 Allows you to choose message tail style:
-- ~Default~: message's tail
-- ~Minimal~: sharp corner tail
-- ~Rounded~: messages without a tail
+- ~Default~: default message tails
+- ~Minimal~: sharp corner tails
+- ~Rounded~: no tails
 
 | Setting | Description                   |
 |---------+-------------------------------|
@@ -290,7 +293,6 @@ Defines the color of the messages received from others.
 | Default (HEX) | ~#222730~                                      |
 | Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~ |
 | Preview       | [image-placeholder]                            |
-
 *** Right message bubble
 This section refers to settings that affect the messages sent by you.
 
@@ -384,9 +386,9 @@ please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker
 *** Color-scheme
 Allows you to choose between various pre-defined colors:
 
-- ~Dark blue~: (hard-coded old color-scheme)
-- ~Dark gray~: (hard-coded new color-scheme)
-- ~Custom colors~: (allows you to choose your own colors)
+- ~Dark blue~: hard-coded old (v1) color-scheme
+- ~Dark gray~: hard-coded new (v2) color-scheme
+- ~Custom colors~: choose your own colors
 
 | Setting | Description                                       |
 |---------+---------------------------------------------------|
