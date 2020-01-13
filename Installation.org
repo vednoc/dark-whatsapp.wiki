@@ -13,5 +13,5 @@ Installed" if the installation is successful.
   extension and how does it work?]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] on Stylus' own wiki.
 - USo is still the largest repository for themes despite all the issues. Don't
   use this version unless you /absolutely/ have to.
-*** Installing in /[[https://meetfranz.com/][Franz]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
+*** Installing in /[[https://meetfranz.com/][Franz]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/ or /[[https://getferdi.com/][Ferdi]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
 - A port of this theme is available in the [[https://github.com/dcferreira/franz-themes][dcferreira/franz-themes]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] repository.
