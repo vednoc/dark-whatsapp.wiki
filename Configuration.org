@@ -44,7 +44,7 @@
 ** Userstyle settings
 
 1. Click on the Stylus extension icon to open the popup on the current page.
-   - *NOTE:* You can also go to the [[https://github.com/openstyles/stylus/wiki/Manager][Manager]] page.
+   - *NOTE:* You can also go to the [[https://github.com/openstyles/stylus/wiki/Manager][Manager]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] page.
 2. Click on the "Configure" icon
    ([[https://user-images.githubusercontent.com/136959/44560622-3f6c9580-a716-11e8-9bb0-bed76fcbed8f.png]])
    next to the style name to open the dialog.
@@ -63,9 +63,9 @@ installed from GitHub.
 | 4. Config Usercss        | Opens a usercss configuration modal within the popup.                              |
 
 For further reading on the subject, please visit the following Stylus wiki pages:
-- [[https://github.com/openstyles/stylus/wiki/Popup#interface][Popup interface]]
-- [[https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss][How do I customize UserCSS?]]
-- [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup)][Color-picker popup]]
+- [[https://github.com/openstyles/stylus/wiki/Popup#interface][Popup interface]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+- [[https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss][How do I customize UserCSS?]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+- [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup)][Color-picker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 
 ** Global settings
 This section refers to settings that have a general impact on the appearance.
@@ -82,7 +82,7 @@ Defines the default font that the application uses.
 | Preview | [image-placeholder]                            |
 *** Border-radius (rounded corners) for menus
 Defines the ~border-radius~ of the chat window and context menus.
-  - Does not apply to full-screen mode and the inputfield.
+  - Does not apply to [[#fullscreen-mode][fullscreen mode]] and the input fields.
 
 | Setting | Description                     |
 |---------+---------------------------------|
@@ -180,7 +180,7 @@ Defines the background image URL of the app in the format of ~url('[URL]')~.
 | Example | ~url('http://www.website.com/image.jpg')~                                                        |
 | Preview | [image-placeholder]                                                                              |
 
-*NOTE:* For your convenience, you can use [[https://docs.imgix.com/apis/url/size][imgix documentation]].
+*NOTE:* For your convenience, you can use [[https://docs.imgix.com/apis/url/size][imgix documentation]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
 
 **** App background image opacity
 Defines the opacity percentage of the application background image.
@@ -227,7 +227,7 @@ Defines the amount of color inversion of the application background image.
 *** Thin scrollbars in Firefox
 Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 - Only applies to Firefox-based browsers.
-- Works on [[https://caniuse.com/#feat=mdn-css_properties_scrollbar-width][Firefox 64 and up]].
+- Works on [[https://caniuse.com/#feat=mdn-css_properties_scrollbar-width][Firefox 64 and up]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
 
 | Setting | Description              |
 |---------+--------------------------|
@@ -357,7 +357,7 @@ Defines the amount of color inversion of the chat background image.
 This section refers to settings that affect the emojis in various menus.
 
 **** Transparent emojis
-Defines whether to use transparent emoji background images from [[https://github.com/vednoc/wae][vednoc/wae]]
+Defines whether to use transparent emoji background images from [[https://github.com/vednoc/wae][vednoc/wae]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 repository or stick to the default opaque images with white backgrounds.
 
 | Setting | Description              |
@@ -381,7 +381,7 @@ Defines the default opacity percentage of the emoji images.
 This section refers to settings that affect colors of the application.
 
 *REMINDER:* For further reading on the subject of the ~color swatch~ type,
-please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup][colorpicker popup]] page on Stylus wiki.
+please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup][colorpicker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] page on Stylus wiki.
 
 *** Color-scheme
 Allows you to choose between various pre-defined colors:
