@@ -8,9 +8,27 @@
 [[https://github.com/vednoc/dark-whatsapp/network][https://img.shields.io/github/forks/vednoc/dark-whatsapp.svg?style=flat]]
 [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][https://img.shields.io/badge/Install%20directly%20with-Stylus-116b59.svg?longCache=true&style=flat]]
 
-Dark-WhatsApp is a custom UserCSS stylesheet made for the [[https://github.com/openstyles/stylus][Stylus]] web extension.
+Dark-WhatsApp is a custom UserCSS stylesheet made for the [[https://github.com/openstyles/stylus][Stylus]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] web extension.
 It's designed to be a supplemental mode to the default light theme, allowing
-each individual to customize the appearance of the [[https://web.whatsapp.com][WhatsApp Web]] for their
+each individual to customize the appearance of the [[https://web.whatsapp.com][WhatsApp Web]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] for their
 convenience.
 
-#+HTML: </div>
+#+HTML: <hr></div>
+
+Do you have a basic question? Please check out the [[#][FAQ page]] /(COMING SOON)/ first.\\
+Furthermore, there is great useful information on this wiki. Check out the links at the right sidebar.
+
+If that doesn't help, contact me on [[https://discord.gg/NpT8PzA][Discord]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] or send me an [[mailto:vednoc@pm.me][e-mail]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]. I'll try to get to your question and/or comment as soon as possible.
+
+For bug reports, feature requests, enhancements or pull requests please check the [[https://github.com/vednoc/dark-whatsapp/blob/master/contributing.org][contribution guidelines]]. Participation in any form is encouraged!
+
+** USo & Stylus web extension
+
+Dark-WhatsApp is not related or responsible for [[https://userstyles.org/styles/142096][userstyles.org]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (USo) nor the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][Stylus]] extension, but is available through both of these platforms. For more information about the subject, visit the [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation]] page.
+
+- If your question pertains to userstyles.org (USO), please review:
+  - [[http://userstyles.org/help/][USo's help docs]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+  - [[https://forum.userstyles.org/][USo's forums]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+- If your question pertains to Stylus, please review:
+  - [[https://github.com/openstyles/stylus/wiki/FAQ][Stylus' FAQ page]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+  - [[https://add0n.com/stylus.html#reviews][Stylus' discussion section at add0n.com]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
