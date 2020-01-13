@@ -1,7 +1,7 @@
 #+HTML: <div align="center">
 #+HTML: <img src="https://user-images.githubusercontent.com/20738487/71411679-0bc7b580-2653-11ea-99dd-f4c49a536132.png" width="128" height="128"/>
 
-* Dark-WhatsApp
+* Dark-WhatsApp (né onyx)
 
 [[https://github.com/vednoc/dark-whatsapp/tags][https://img.shields.io/github/tag/vednoc/dark-whatsapp.svg?label=version&style=flat]]
 [[https://github.com/vednoc/dark-whatsapp/stargazers][http://github-svg-buttons.herokuapp.com/star.svg?user=vednoc&repo=dark-whatsapp&style=flat&background=007ec6]]
