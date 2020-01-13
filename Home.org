@@ -31,4 +31,4 @@ Dark-WhatsApp is not related or responsible for [[https://userstyles.org/styles/
   - [[https://forum.userstyles.org/][USo's forums]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 - If your question pertains to Stylus, please review:
   - [[https://github.com/openstyles/stylus/wiki/FAQ][Stylus' FAQ page]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
-  - [[https://add0n.com/stylus.html#reviews][Stylus' discussion section at add0n.com]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+  - [[https://add0n.com/stylus.html#help][Stylus' help section at add0n.com]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
