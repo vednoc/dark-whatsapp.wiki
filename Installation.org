@@ -8,7 +8,7 @@ Make sure to press the [[https://user-images.githubusercontent.com/20738487/7141
 Installed" if the installation is successful.
 
 ** Other ways to install this userstyle
-*** /Stylish/ is only supported through /[[https://userstyles.org/styles/142096][userstyles.org]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
+*** /[[https://userstyles.org/help/stylish][Stylish]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/ is only supported through /[[https://userstyles.org/styles/142096][userstyles.org]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
 - For further reading on the subject, please visit [[https://github.com/openstyles/stylus/wiki/FAQ#what-is-the-stylus-extension-and-how-does-it-work][What is the "Stylus"
   extension and how does it work?]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] on Stylus' own wiki.
 - USo is still the largest repository for themes despite all the issues. Don't
