@@ -67,6 +67,8 @@ For further reading on the subject, please visit the following Stylus wiki pages
 - [[https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss][How do I customize UserCSS?]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 - [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup)][Color-picker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 
+*[[#table-of-contents][⬆ back to top]]*
+
 ** Global settings
 This section refers to settings that have a general impact on the appearance.
 
@@ -235,6 +237,9 @@ Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 | Default | ~On~                     |
 | Options | ~On~ ~Off~               |
 | Preview | [image-placeholder]      |
+
+*[[#table-of-contents][⬆ back to top]]*
+
 ** Chat settings
 This section refers to settings that affect conversations with contacts and
 groups (left and right pane of the chat area).
@@ -376,6 +381,8 @@ Defines the default opacity percentage of the emoji images.
 | Default | ~0.8~                |
 | Range   | Between ~0~ to ~1~   |
 | Preview | [image-placeholder]  |
+
+*[[#table-of-contents][⬆ back to top]]*
 
 ** Color settings
 This section refers to settings that affect colors of the application.
