@@ -4,7 +4,7 @@
 
 ** Table of Contents :TOC:
   - *Introduction*
-    - [[#what-is-usercss?][What is UserCSS?]]
+    - [[#what-is-usercss][What is UserCSS?]]
     - [[#what-is-dark-whatsapp][What is Dark-WhatsApp?]]
     - [[#what-is-new-in-this-version][What is new in this version?]]
     - [[#contact-feedback-support][How to share some feedback/contact the author?]]
@@ -13,7 +13,7 @@
     - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
 
 ** What is UserCSS?
-As it is written at [[https://github.com/openstyles/stylus/wiki/UserCSS#what-is-usercss][Stylus' UserCSS wiki page]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]:
+As it is written at [[https://github.com/openstyles/stylus/wiki/UserCSS#what-is-usercss][Stylus' UserCSS wiki page]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 #+BEGIN_QUOTE
 UserCSS is essentially a CSS stylesheet with some extra data added to the beginning. We add a ~.user.css~ / ~.user.styl~ extension so you know it's different.
 
@@ -27,16 +27,16 @@ So what's all the *hype* about it?
 #+END_QUOTE
 
 ** What is Dark-WhatsApp?
-Dark-WhatsApp is a custom UserCSS stylesheet made for different styling extensions on web browsers, specifically tailored to the [[https://github.com/openstyles/stylus][Stylus]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] web extension. It's designed to be a supplemental mode to the default light theme, allowing
+Dark-WhatsApp is a custom [[#what-is-usercss][UserCSS]] stylesheet made for different styling extensions on web browsers, specifically tailored to the [[https://github.com/openstyles/stylus][Stylus]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] web extension. It's designed to be a supplemental mode to the default light theme, allowing
 each individual to customize the appearance of the [[https://web.whatsapp.com][WhatsApp Web]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] for their
 convenience.
 
 ** What is new in this version?
-  - Short [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changelog]] saved in wiki pages.
+  - Short [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][change log]] saved in wiki pages.
   - Full change log [[https://github.com/vednoc/dark-whatsapp/commits/master][in commit history]].
 
 ** Contact, feedback and support
-See [[https://github.com/vednoc/dark-whatsapp/wiki][Dark-WhatsApp Wiki Home]].
+See [[https://github.com/vednoc/dark-whatsapp/wiki][Dark-WhatsApp wiki home page]].
 
 ** How to install the UserCSS?
 See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation page]].
