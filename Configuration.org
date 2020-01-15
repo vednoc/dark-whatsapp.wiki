@@ -40,9 +40,7 @@
   - [[#color-settings][Color settings]]
     - [[#color-scheme][Color-scheme]]
     - [[#custom-colors][Custom colors]]
-
 ** Userstyle settings
-
 1. Click on the Stylus extension icon to open the popup on the current page.
    - *NOTE:* You can also go to the [[https://github.com/openstyles/stylus/wiki/Manager][Manager]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] page.
 2. Click on the "Configure" icon
@@ -68,10 +66,8 @@ For further reading on the subject, please visit the following Stylus wiki pages
 - [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup)][Color-picker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 
 *[[#table-of-contents][⬆ back to top]]*
-
 ** Global settings
 This section refers to settings that have a general impact on the appearance.
-
 *** UI Font
 Defines the default font that the application uses.
 - *NOTE:* Wrap custom font name around single or double quotes.
@@ -114,7 +110,6 @@ Defines the width of chat area.
 | Default | ~1396px~                        |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 | Preview | [image-placeholder]             |
-
 *** Fullscreen mode
 Maximize chat area by removing all the whitespace.
 - Hides the background image.
@@ -169,7 +164,6 @@ Allows you to choose a custom app background between:
 | Default | ~Custom~                  |
 | Options | ~Custom~ ~Default~ ~None~ |
 | Preview | [image-placeholder]       |
-
 **** App background image link
 Defines the background image URL of the app in the format of ~url('[URL]')~.
 - Designed for use with the ~Custom~ option.
@@ -239,11 +233,9 @@ Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 | Preview | [image-placeholder]      |
 
 *[[#table-of-contents][⬆ back to top]]*
-
 ** Chat settings
 This section refers to settings that affect conversations with contacts and
 groups (left and right pane of the chat area).
-
 *** Blurred contacts
 Blur the contacts in the left pane by default.
 - Hovering your mouse over a contact will undo its blurred state.
@@ -279,7 +271,6 @@ Allows you to choose message tail style:
 | Preview | [image-placeholder]           |
 *** Left message bubble
 This section refers to settings that affect the messages received from others.
-
 **** Left message bubble position
 Defines the side on which other people's messages appear.
 
@@ -320,6 +311,7 @@ Defines the color of the messages sent by you.
 | Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~ |
 | Preview       | [image-placeholder]                            |
 *** Chat background image
+Allows you to choose whether to show a custom chat background, and how it will look.
 **** Show chat background image
 Show/hide chat background image.
 - The color beneath the image is the primary color.
@@ -357,7 +349,6 @@ Defines the amount of color inversion of the chat background image.
 | Default | ~0.6~                |
 | Range   | Between ~0~ to ~1~   |
 | Preview | [image-placeholder]  |
-
 *** Emojis
 This section refers to settings that affect the emojis in various menus.
 
@@ -371,7 +362,6 @@ repository or stick to the default opaque images with white backgrounds.
 | Default | ~On~                     |
 | Options | ~On~ ~Off~               |
 | Preview | [image-placeholder]      |
-
 **** Default opacity
 Defines the default opacity percentage of the emoji images.
 
@@ -383,13 +373,11 @@ Defines the default opacity percentage of the emoji images.
 | Preview | [image-placeholder]  |
 
 *[[#table-of-contents][⬆ back to top]]*
-
 ** Color settings
 This section refers to settings that affect colors of the application.
 
 *REMINDER:* For further reading on the subject of the ~color swatch~ type,
 please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup][colorpicker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] page on Stylus wiki.
-
 *** Color-scheme
 Allows you to choose between various pre-defined colors:
 
@@ -403,7 +391,6 @@ Allows you to choose between various pre-defined colors:
 | Default | ~Dark Blue (v1)~                                  |
 | Options | ~Dark Blue (v1)~ ~Dark Gray (v2)~ ~Custom Colors~ |
 | Preview | [image-placeholder]                               |
-
 *** Custom colors
 - ~Primary background~: used as a base background color
 - ~Highlight background~: used to highlight menus, panes, etc
