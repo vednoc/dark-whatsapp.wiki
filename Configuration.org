@@ -7,7 +7,7 @@
     - [[#ui-font][UI Font]]
     - [[#border-radius-rounded-corners-for-menus][Border-radius (rounded corners) for menus]]
     - [[#border-radius-rounded-corners-for-input-fields][Border-radius (rounded corners) for input fields]]
-    - [[#chat-area-width][Chat area width]]
+    - [[#application-width][Application width]]
     - [[#fullscreen-mode][Fullscreen mode]]
     - [[#compact-mode][Compact mode]]
       - [[#compact-mode-breakpoint][Compact mode breakpoint]]
@@ -20,7 +20,7 @@
       - [[#app-background-image-invert-colors][App background image invert colors]]
     - [[#thin-scrollbars-in-firefox][Thin scrollbars in Firefox]]
   - [[#chat-settings][Chat settings]]
-    - [[#blurred-contacts][Blurred contacts]]
+    - [[#blurred-contactsgroups][Blurred contacts/groups]]
     - [[#blurred-imagesvideosgifs][Blurred images/videos/gifs]]
     - [[#message-tails][Message tails]]
     - [[#left-message-bubble][Left message bubble]]
@@ -98,9 +98,9 @@ Defines the ~border-radius~ of the input areas.
 | Default | ~4px~                           |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 | Preview | [image-placeholder]             |
-*** Chat area width
-Defines the width of chat area.
-- Cannot be greater than the window resolution.
+*** Application width
+Defines the width of application.
+- Cannot be greater than the browser's window resolution.
 
 *NOTE:* Does not apply when [[#fullscreen-mode][fullscreen mode]] is enabled.
 
@@ -236,10 +236,10 @@ Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 ** Chat settings
 This section refers to settings that affect conversations with contacts and
 groups (left and right pane of the chat area).
-*** Blurred contacts
+*** Blurred contacts/groups
 Blur the contacts in the left pane by default.
 - Hovering your mouse over a contact will undo its blurred state.
-- Active chat contact/group will remain unblurred all the time.
+- Active chat of a contact/group will remain unblurred all the time.
 
 | Setting | Description              |
 |---------+--------------------------|
