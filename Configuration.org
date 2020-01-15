@@ -286,7 +286,7 @@ Defines the color of the messages received from others.
 | Setting       | Description                                    |
 |---------------+------------------------------------------------|
 | Type          | Color Swatch                                   |
-| Default (HEX) | ~#222730~                                      |
+| Default (HEX) | ~#383d46~                                      |
 | Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~ |
 | Preview       | [image-placeholder]                            |
 *** Right message bubble
@@ -307,7 +307,7 @@ Defines the color of the messages sent by you.
 | Setting       | Description                                    |
 |---------------+------------------------------------------------|
 | Type          | Color Swatch                                   |
-| Default (HEX) | ~#1F232A~                                      |
+| Default (HEX) | ~#2f343d~                                      |
 | Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~ |
 | Preview       | [image-placeholder]                            |
 *** Chat background image
