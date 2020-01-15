@@ -11,6 +11,8 @@
   - *Usage*
     - [[#how-to-install-the-usercss][How to install the UserCSS?]]
     - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
+      - [[#is-it-only-used-for-dark-mode][Is it only used for 'Dark Mode'?]]
+      - [[#why-cant-i-customize-the-options][Why can't I customize the options?]]
 
 ** What is UserCSS?
 As it is written at [[https://github.com/openstyles/stylus/wiki/UserCSS#what-is-usercss][Stylus' UserCSS wiki page]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
@@ -43,3 +45,9 @@ See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation pa
 
 ** What are the different options for customization? How to use it?
 See [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
+
+*** Is it only used for dark mode?
+Although originally designed to fit to a 'dark mode', the customization options are extensive and allow the user to select the appropriate color palette for each part of the page: fonts, icons, backgrounds and more. For further reading on the subject, please visit [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
+
+*** Why can't I customize the options?
+As noted on the [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]], the option exists only for those who have installed the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][wa.user.styl]] UserCSS via GitHub.
