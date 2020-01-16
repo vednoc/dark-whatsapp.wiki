@@ -76,7 +76,7 @@ Defines the default font that the application uses.
 |---------+------------------------------------------------|
 | Type    | Text Input                                     |
 | Default | @@html:<tt>@@'font-name'@@html:</tt>@@         |
-| Example | ~Arial~ ~Monospace~ ~Roboto~ ~Times New Roman~ |
+| Example | @@html:<tt>@@'Arial'@@html:</tt>@@ @@html:<tt>@@'Monospace'@@html:</tt>@@ @@html:<tt>@@'Roboto'@@html:</tt>@@ @@html:<tt>@@'Times New Roman'@@html:</tt>@@               |
 | Preview | [image-placeholder]                            |
 *** Border-radius (rounded corners) for menus
 Defines the ~border-radius~ of the chat window and context menus.
