@@ -70,12 +70,12 @@ For further reading on the subject, please visit the following Stylus wiki pages
 This section refers to settings that have a general impact on the appearance.
 *** UI Font
 Defines the default font that the application uses.
-- *NOTE:* Wrap custom font name around single or double quotes.
+- *NOTE:* Wrap custom font name around single @@html:<tt>@@'@@html:</tt>@@ or double quotes @@html:<tt>@@"@@html:</tt>@@.
 
 | Setting | Description                                    |
 |---------+------------------------------------------------|
 | Type    | Text Input                                     |
-| Default | ~font-name~                                    |
+| Default | @@html:<tt>@@'font-name'@@html:</tt>@@         |
 | Example | ~Arial~ ~Monospace~ ~Roboto~ ~Times New Roman~ |
 | Preview | [image-placeholder]                            |
 *** Border-radius (rounded corners) for menus
