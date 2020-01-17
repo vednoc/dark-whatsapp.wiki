@@ -272,12 +272,12 @@ Allows you to choose message tail style:
 - ~Minimal~: sharp corner tails
 - ~Rounded~: no tails
 
-| Setting | Description                   |
-|---------+-------------------------------|
-| Type    | Option Select (Dropdown)      |
-| Default | ~Default~                     |
-| Options | ~Default~ ~Minimal~ ~Rounded~ |
-| Preview | [image-placeholder]           |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Option Select (Dropdown)                                                                                 |
+| Default | ~Default~                                                                                                |
+| Options | ~Default~ ~Minimal~ ~Rounded~                                                                            |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72620289-ae6c0f00-3947-11ea-88f1-f0b1df1b0c94.gif]] |
 
 *** Left message bubble
 This section refers to settings that affect the messages received from others.
@@ -285,22 +285,22 @@ This section refers to settings that affect the messages received from others.
 **** Left message bubble position
 Defines the side on which other people's messages appear.
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Option Select (Dropdown) |
-| Default | ~Left Side~              |
-| Options | ~Left Side~ ~Right Side~ |
-| Preview | [image-placeholder]      |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Option Select (Dropdown)                                                                                 |
+| Default | ~Left Side~                                                                                              |
+| Options | ~Left Side~ ~Right Side~                                                                                 |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72620378-d6f40900-3947-11ea-8109-649b50e6b620.gif]] |
 
 **** Left message bubble background color
 Defines the color of the messages received from others.
 
-| Setting       | Description                                    |
-|---------------+------------------------------------------------|
-| Type          | Color Swatch                                   |
-| Default (HEX) | ~#383d46~                                      |
-| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~ |
-| Preview       | [image-placeholder]                            |
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | ~#383d46~                                                                                                |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
+| Preview       | [[https://user-images.githubusercontent.com/20738487/72620379-d78c9f80-3947-11ea-8756-ed6fa938dc2b.gif]] |
 
 *** Right message bubble
 This section refers to settings that affect the messages sent by you.
@@ -308,22 +308,22 @@ This section refers to settings that affect the messages sent by you.
 **** Right message bubble position
 Defines the side on which your messages appear.
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Option Select (Dropdown) |
-| Default | ~Right Side~             |
-| Options | ~Left Side~ ~Right Side~ |
-| Preview | [image-placeholder]      |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Option Select (Dropdown)                                                                                 |
+| Default | ~Right Side~                                                                                             |
+| Options | ~Left Side~ ~Right Side~                                                                                 |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72620381-d78c9f80-3947-11ea-8a70-396d45ca0453.gif]] |
 
 **** Right message bubble background color
 Defines the color of the messages sent by you.
 
-| Setting       | Description                                    |
-|---------------+------------------------------------------------|
-| Type          | Color Swatch                                   |
-| Default (HEX) | ~#2f343d~                                      |
-| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~ |
-| Preview       | [image-placeholder]                            |
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | ~#2f343d~                                                                                                |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
+| Preview       | [[https://user-images.githubusercontent.com/20738487/72620382-d78c9f80-3947-11ea-94b3-1da83a167feb.gif]] |
 
 *** Chat background image
 Allows you to choose whether to show a custom chat background, and how it will look.
@@ -332,12 +332,12 @@ Allows you to choose whether to show a custom chat background, and how it will l
 Show/hide chat background image.
 - The color beneath the image is the primary color.
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Checkbox (Toggle Switch) |
-| Default | ~On~                     |
-| Options | ~On~ ~Off~               |
-| Preview | [image-placeholder]      |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~On~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72620383-d8253600-3947-11ea-8bc2-5b8c1068015e.gif]] |
 
 **** Chat background image link
 Defines the chat background image URL in the format of ~url('[URL]')~.
@@ -347,7 +347,6 @@ Defines the chat background image URL in the format of ~url('[URL]')~.
 | Type    | Text Input                                                      |
 | Default | ~url('/img/bg-chat-tile_8a055527b27b887521a9f084497d8879.png')~ |
 | Example | ~url('http://www.website.com/image.png')~                       |
-| Preview | [image-placeholder]                                             |
 
 **** Chat background image opacity
 Defines the opacity percentage of the chat background image.
@@ -357,7 +356,6 @@ Defines the opacity percentage of the chat background image.
 | Type    | Range Input (Slider) |
 | Default | ~0.1~                |
 | Range   | Between ~0~ to ~1~   |
-| Preview | [image-placeholder]  |
 
 **** Chat background image inverted colors
 Defines the amount of color inversion of the chat background image.
@@ -367,7 +365,6 @@ Defines the amount of color inversion of the chat background image.
 | Type    | Range Input (Slider) |
 | Default | ~0.6~                |
 | Range   | Between ~0~ to ~1~   |
-| Preview | [image-placeholder]  |
 
 *** Emojis
 This section refers to settings that affect the emojis in various menus.
@@ -391,7 +388,6 @@ Defines the default opacity percentage of the emoji images.
 | Type    | Range Input (Slider) |
 | Default | ~0.8~                |
 | Range   | Between ~0~ to ~1~   |
-| Preview | [image-placeholder]  |
 
 *[[#table-of-contents][⬆ back to top]]*
 
