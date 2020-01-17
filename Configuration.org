@@ -89,7 +89,7 @@ Defines the ~border-radius~ of the chat window and context menus.
 | Type    | Text Input                      |
 | Default | ~4px~                           |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614575-4b747b00-393b-11ea-8537-84bf42b75c98.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72614116-1c113e80-393a-11ea-8ccb-aed7f8549837.gif]] |
 
 *** Border-radius (rounded corners) for input fields
 Defines the ~border-radius~ of the input areas.
@@ -122,7 +122,7 @@ Maximize chat area by removing all the whitespace.
 | Type    | Checkbox (Toggle Switch) |
 | Default | ~Off~                    |
 | Options | ~On~ ~Off~               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614226-64c8f780-393a-11ea-8baa-222161449294.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72614882-10bf1280-393c-11ea-9938-641d5b3acbe6.gif]] |
 
 *** Compact mode
 Implements a hacky solution for responsive design a.k.a compact mode.
