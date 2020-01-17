@@ -300,7 +300,7 @@ Defines the color of the messages received from others.
 | Type          | Color Swatch                                                                                             |
 | Default (HEX) | ~#383d46~                                                                                                |
 | Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
-| Preview       | [[https://user-images.githubusercontent.com/20738487/72620379-d78c9f80-3947-11ea-8756-ed6fa938dc2b.gif]] |
+| Preview       | [[https://user-images.githubusercontent.com/20738487/72627415-24c33e00-3955-11ea-8a7c-a116ca7cf941.gif]] |
 
 *** Right message bubble
 This section refers to settings that affect the messages sent by you.
@@ -323,7 +323,7 @@ Defines the color of the messages sent by you.
 | Type          | Color Swatch                                                                                             |
 | Default (HEX) | ~#2f343d~                                                                                                |
 | Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
-| Preview       | [[https://user-images.githubusercontent.com/20738487/72620382-d78c9f80-3947-11ea-94b3-1da83a167feb.gif]] |
+| Preview       | [[https://user-images.githubusercontent.com/20738487/72627416-24c33e00-3955-11ea-8abf-a429e1135b02.gif]] |
 
 *** Chat background image
 Allows you to choose whether to show a custom chat background, and how it will look.
