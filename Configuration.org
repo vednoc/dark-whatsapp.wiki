@@ -248,23 +248,23 @@ Blur the contacts in the left pane by default.
 - Hovering your mouse over a contact will undo its blurred state.
 - Active chat of a contact/group will remain unblurred all the time.
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Checkbox (Toggle Switch) |
-| Default | ~Off~                    |
-| Options | ~On~ ~Off~               |
-| Preview | [image-placeholder]      |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                    |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72616106-dd31b780-393e-11ea-810f-9c0f8b42f207.gif]] |
 
 *** Blurred images/videos/gifs
 View the images/videos/gifs in the chat as blurred.
 - Hovering your mouse over a blurred element will undo its blurred state.
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Checkbox (Toggle Switch) |
-| Default | Off                      |
-| Options | ~On~ ~Off~               |
-| Preview | [image-placeholder]      |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | Off                                                                                                      |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72616224-1ec26280-393f-11ea-9325-e549fc8749eb.gif]] |
 
 *** Message tails
 Allows you to choose message tail style:
