@@ -73,32 +73,32 @@ This section refers to settings that have a general impact on the appearance.
 Defines the default font that the application uses.
 - *NOTE:* Wrap custom font name around single @@html:<tt>@@'@@html:</tt>@@ or double quotes @@html:<tt>@@"@@html:</tt>@@.
 
-| Setting | Description                                    |
-|---------+------------------------------------------------|
-| Type    | Text Input                                     |
-| Default | @@html:<tt>@@'font-name'@@html:</tt>@@         |
-| Example | @@html:<tt>@@'Arial'@@html:</tt>@@ @@html:<tt>@@'Monospace'@@html:</tt>@@ @@html:<tt>@@'Roboto'@@html:</tt>@@ @@html:<tt>@@'Times New Roman'@@html:</tt>@@               |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                                               |
+| Default | @@html:<tt>@@'font-name'@@html:</tt>@@                                                                   |
+| Example | @@html:<tt>@@'Arial'@@html:</tt>@@ @@html:<tt>@@'Monospace'@@html:</tt>@@ @@html:<tt>@@'Roboto'@@html:</tt>@@ @@html:<tt>@@'Times New Roman'@@html:</tt>@@                                                                         |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614076-03088d80-393a-11ea-9db0-911f56e0bfab.gif]] |
 
 *** Border-radius (rounded corners) for menus
 Defines the ~border-radius~ of the chat window and context menus.
   - Does not apply to [[#fullscreen-mode][fullscreen mode]] and the input fields.
 
-| Setting | Description                     |
-|---------+---------------------------------|
-| Type    | Text Input                      |
-| Default | ~4px~                           |
-| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                                               |
+| Default | ~4px~                                                                                                    |
+| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614116-1c113e80-393a-11ea-8ccb-aed7f8549837.gif]] |
 
 *** Border-radius (rounded corners) for input fields
 Defines the ~border-radius~ of the input areas.
 
-| Setting | Description                     |
-|---------+---------------------------------|
-| Type    | Text Input                      |
-| Default | ~4px~                           |
-| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                                               |
+| Default | ~4px~                                                                                                    |
+| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614193-4e22a080-393a-11ea-8514-3cc18694c945.gif]] |
 
 *** Application width
@@ -117,22 +117,22 @@ Defines the width of application.
 Maximize chat area by removing all the whitespace.
 - Hides the background image.
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Checkbox (Toggle Switch) |
-| Default | ~Off~                    |
-| Options | ~On~ ~Off~               |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                    |
+| Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614882-10bf1280-393c-11ea-9938-641d5b3acbe6.gif]] |
 
 *** Compact mode
 Implements a hacky solution for responsive design a.k.a compact mode.
 - Hover over the left pane for it to expand.
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Checkbox (Toggle Switch) |
-| Default | ~On~                     |
-| Options | ~On~ ~Off~               |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~On~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614359-c5f0cb00-393a-11ea-8f22-b4447d3a3978.gif]] |
 
 **** Compact mode breakpoint
@@ -163,11 +163,11 @@ Allows you to choose a custom app background between:
  
 *NOTE:* Does not apply when [[#fullscreen-mode][fullscreen mode]] is enabled.
 
-| Setting | Description               |
-|---------+---------------------------|
-| Type    | Option Select (Dropdown)  |
-| Default | ~Custom~                  |
-| Options | ~Custom~ ~Default~ ~None~ |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Option Select (Dropdown)                                                                                 |
+| Default | ~Custom~                                                                                                 |
+| Options | ~Custom~ ~Default~ ~None~                                                                                |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614409-e3be3000-393a-11ea-8fe4-58b5001a6191.gif]] |
 
 **** App background image link
@@ -180,7 +180,6 @@ Defines the background image URL of the app in the format of ~url('[URL]')~.
 | Type    | Text Input                                                                                       |
 | Default | ~url('https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80')~ |
 | Example | ~url('http://www.website.com/image.jpg')~                                                        |
-| Preview | [image-placeholder]                                                                              |
 
 *NOTE:* For your convenience, you can use [[https://docs.imgix.com/apis/url/size][imgix documentation]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
 
@@ -193,7 +192,6 @@ Defines the opacity percentage of the application background image.
 | Type    | Range Input (Slider) |
 | Default | ~0.4~                |
 | Range   | Between ~0~ to ~1~   |
-| Preview | [image-placeholder]  |
 
 **** App background image blur size
 Defines the blur size of the application background image.
@@ -204,7 +202,6 @@ Defines the blur size of the application background image.
 | Type    | Range Input (Slider)    |
 | Default | ~12px~                  |
 | Range   | Between ~0px~ to ~50px~ |
-| Preview | [image-placeholder]     |
 
 **** App background image hue
 Defines the hue degree of the application background image.
@@ -215,7 +212,6 @@ Defines the hue degree of the application background image.
 | Type    | Range Input (Slider)        |
 | Default | ~320deg~                    |
 | Range   | Between ~0deg~ and ~360deg~ |
-| Preview | [image-placeholder]         |
 
 *NOTE:* ~deg~ = degrees
 
@@ -228,7 +224,6 @@ Defines the amount of color inversion of the application background image.
 | Type    | Range Input (Slider) |
 | Default | ~0~                  |
 | Range   | Between ~0~ to ~1~   |
-| Preview | [image-placeholder]  |
 
 *** Thin scrollbars in Firefox
 Use thin scrollbars, similar to the ones in the Chromium-based browsers.
