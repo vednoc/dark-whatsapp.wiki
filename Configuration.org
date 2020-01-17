@@ -89,7 +89,7 @@ Defines the ~border-radius~ of the chat window and context menus.
 | Type    | Text Input                      |
 | Default | ~4px~                           |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614116-1c113e80-393a-11ea-8ccb-aed7f8549837.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72614521-27b13500-393b-11ea-8e3c-999d7ee2245a.gif]] |
 
 *** Border-radius (rounded corners) for input fields
 Defines the ~border-radius~ of the input areas.
