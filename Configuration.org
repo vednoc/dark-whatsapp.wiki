@@ -230,12 +230,12 @@ Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 - Only applies to Firefox-based browsers.
 - Works on [[https://caniuse.com/#feat=mdn-css_properties_scrollbar-width][Firefox 64 and up]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
 
-| Setting | Description              |
-|---------+--------------------------|
-| Type    | Checkbox (Toggle Switch) |
-| Default | ~On~                     |
-| Options | ~On~ ~Off~               |
-| Preview | [image-placeholder]      |
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~On~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72622370-bb8afd00-394b-11ea-9a28-16bfb13fa4d2.gif]] |
 
 *[[#table-of-contents][⬆ back to top]]*
 
