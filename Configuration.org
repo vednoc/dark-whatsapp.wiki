@@ -262,7 +262,7 @@ View the images/videos/gifs in the chat as blurred.
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Checkbox (Toggle Switch)                                                                                 |
-| Default | Off                                                                                                      |
+| Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72616224-1ec26280-393f-11ea-9325-e549fc8749eb.gif]] |
 
