@@ -58,4 +58,4 @@ The package that Stylus uses for linting the code doesn't support stylus-lang
 therefore everything ends up being an error even though it is valid code. Due to
 the amount of linting errors the editor will be fairly unresponsive.
 
-Set the `CSS Linter` to `Disabled` and all these issues will be resolved.
+Set the ~CSS Linter~ to ~Disabled~ and all these issues will be resolved.
