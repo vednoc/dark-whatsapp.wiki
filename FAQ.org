@@ -7,7 +7,7 @@
     - [[#what-is-usercss][What is UserCSS?]]
     - [[#what-is-dark-whatsapp][What is Dark-WhatsApp?]]
     - [[#what-is-new-in-this-version][What is new in this version?]]
-    - [[#contact-feedback-support][How to share some feedback/contact the author?]]
+    - [[#contact-feedback-and-support][How to share some feedback/contact the author?]]
   - *Usage*
     - [[#how-to-install-the-usercss][How to install the UserCSS?]]
     - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
