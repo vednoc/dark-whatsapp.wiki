@@ -73,11 +73,12 @@ This section refers to settings that have a general impact on the appearance.
 Defines the default font that the application uses.
 - *NOTE:* Wrap custom font name around single @@html:<tt>@@'@@html:</tt>@@ or double quotes @@html:<tt>@@"@@html:</tt>@@.
 
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                                               |
+| Default | @@html:<tt>@@'font-name'@@html:</tt>@@                                                                   |
 | Example | @@html:<tt>@@'Arial'@@html:</tt>@@ @@html:<tt>@@'Monospace'@@html:</tt>@@ @@html:<tt>@@'Roboto'@@html:</tt>@@ @@html:<tt>@@'Times New Roman'@@html:</tt>@@                                                                         |
-| Setting | Description                                                                                          |
-|---------+------------------------------------------------------------------------------------------------------|
-| Type    | Text Input                                                                                           |
-| Default | @@html:<tt>@@'font-name'@@html:</tt>@@                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614076-03088d80-393a-11ea-9db0-911f56e0bfab.gif]] |
 
 *** Border-radius (rounded corners) for menus
