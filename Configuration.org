@@ -71,15 +71,15 @@ For further reading on the subject, please visit the following Stylus wiki pages
 This section refers to settings that have a general impact on the appearance.
 *** UI Font
 Defines the default font that the application uses.
-- *NOTE:* Wrap custom font name around single @@html:<tt>@@`@@html:</tt>@@ or
-  double quotes @@html:<tt>@@`@@html:</tt>@@.
+- *NOTE:* Wrap custom font name around single @@html:<tt>@@'@@html:</tt>@@ or
+  double quotes @@html:<tt>@@"@@html:</tt>@@.
 
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Text Input                                                                                               |
-| Default | @@html:<tt>@@`font-name`@@html:</tt>@@                                                                   |
-| Example | @@html:<tt>@@`Arial`@@html:</tt>@@ @@html:<tt>@@`Monospace`@@html:</tt>@@ @@html:<tt>@@`Roboto`@@html:</tt>@@ @@html:<tt>@@`Times New Roman`@@html:</tt>@@                                                                         |
+| Default | @@html:<tt>@@'font-name'@@html:</tt>@@                                                                   |
+| Example | @@html:<tt>@@'Arial'@@html:</tt>@@ @@html:<tt>@@'Monospace'@@html:</tt>@@ @@html:<tt>@@'Roboto'@@html:</tt>@@ @@html:<tt>@@'Times New Roman'@@html:</tt>@@                                                                         |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614076-03088d80-393a-11ea-9db0-911f56e0bfab.gif]] |
 
 *** Border-radius (rounded corners) for menus
@@ -173,15 +173,15 @@ Allows you to choose a custom app background between:
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614409-e3be3000-393a-11ea-8fe4-58b5001a6191.gif]] |
 
 **** App background image link
-Defines the background image URL of the app in the format of ~url(`[URL]`)~.
+Defines the background image URL of the app in the format of ~url('[URL]')~.
 - Designed for use with the ~Custom~ option.
 - Do not use high-res images, otherwise you might experience performance issues.
 
 | Setting | Description                                                                                      |
 |---------+--------------------------------------------------------------------------------------------------|
 | Type    | Text Input                                                                                       |
-| Default | ~url(`https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80`)~ |
-| Example | ~url(`http://www.website.com/image.jpg`)~                                                        |
+| Default | ~url('https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80')~ |
+| Example | ~url('http://www.website.com/image.jpg')~                                                        |
 
 *NOTE:* For your convenience, you can use [[https://docs.imgix.com/apis/url/size][imgix documentation]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
 
@@ -342,13 +342,13 @@ Show/hide chat background image.
 | Preview | [[https://user-images.githubusercontent.com/20738487/72620383-d8253600-3947-11ea-8bc2-5b8c1068015e.gif]] |
 
 **** Chat background image link
-Defines the chat background image URL in the format of ~url(`[URL]`)~.
+Defines the chat background image URL in the format of ~url('[URL]')~.
 
 | Setting | Description                                                     |
 |---------+-----------------------------------------------------------------|
 | Type    | Text Input                                                      |
-| Default | ~url(`/img/bg-chat-tile_8a055527b27b887521a9f084497d8879.png`)~ |
-| Example | ~url(`http://www.website.com/image.png`)~                       |
+| Default | ~url('/img/bg-chat-tile_8a055527b27b887521a9f084497d8879.png')~ |
+| Example | ~url('http://www.website.com/image.png')~                       |
 
 **** Chat background image opacity
 Defines the opacity percentage of the chat background image.
