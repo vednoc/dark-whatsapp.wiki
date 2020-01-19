@@ -3,36 +3,45 @@
 #+STARTUP: nofold
 
 ** Table of Contents :TOC:
-  - *Introduction*
-    - [[#what-is-usercss][What is UserCSS?]]
-    - [[#what-is-dark-whatsapp][What is Dark-WhatsApp?]]
-    - [[#what-is-new-in-this-version][What is new in this version?]]
-    - [[#contact-feedback-and-support][How to share some feedback/contact the author?]]
-  - *Usage*
-    - [[#how-to-install-the-usercss][How to install the UserCSS?]]
-    - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
-      - [[#is-it-only-used-for-dark-mode][Is it only used for 'Dark Mode'?]]
-      - [[#why-cant-i-customize-the-options][Why can't I customize the options?]]
+  - [[#what-is-usercss][What is UserCSS?]]
+  - [[#what-is-dark-whatsapp][What is Dark-WhatsApp?]]
+  - [[#what-is-new-in-this-version][What is new in this version?]]
+  - [[#contact-feedback-and-support][Contact, feedback and support]]
+  - [[#how-to-install-the-usercss][How to install the UserCSS?]]
+  - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
   - [[#why-are-there-so-many-errors-on-style-edit-page][Why are there so many errors on style edit page?]]
 
 ** What is UserCSS?
-As it is written at [[https://github.com/openstyles/stylus/wiki/UserCSS#what-is-usercss][Stylus' UserCSS wiki page]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+As it is written at [[https://github.com/openstyles/stylus/wiki/UserCSS#what-is-usercss][Stylus' UserCSS wiki page]]
+[[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 #+BEGIN_QUOTE
-UserCSS is essentially a CSS stylesheet with some extra data added to the beginning. We add a ~.user.css~ / ~.user.styl~ extension so you know it's different.
+UserCSS is essentially a CSS stylesheet with some extra data added to the
+beginning. We add a ~.user.css~ / ~.user.styl~ extension so you know it's different.
 
 So what's all the *hype* about it?
 
-- *Self-hosting*: UserCSS styles help to *preserve your privacy*. A UserCSS style can be hosted and installed from anywhere, even your own drive. That way you can prevent userstyle repository web sites tracking you. We emphasize *can preserve* as it is dependent on where the UserCSS is hosted.
+- *Self-hosting*: UserCSS styles help to *preserve your privacy*. A UserCSS style
+  can be hosted and installed from anywhere, even your own drive. That way you
+  can prevent userstyle repository web sites tracking you. We emphasize *can
+  preserve* as it is dependent on where the UserCSS is hosted.
 
-- *User-customizable variables*: These style settings (including colorpicker) can be live-switched, are maintained during updates and can be set back to defaults separately.
+- *User-customizable variables*: These style settings (including colorpicker) can
+  be live-switched, are maintained during updates and can be set back to
+  defaults separately.
 
-- *Preprocessor*: Besides standard CSS, these preprocessors are supported: LESS, Stylus-lang and the USo-format. Furthermore you can utilize whatever you want by using *live-reload* and your own external editor.
+- *Preprocessor*: Besides standard CSS, these preprocessors are supported: LESS,
+  Stylus-lang and the USo-format. Furthermore you can utilize whatever you want
+  by using *live-reload* and your own external editor.
 #+END_QUOTE
 
 ** What is Dark-WhatsApp?
-Dark-WhatsApp is a custom [[#what-is-usercss][UserCSS]] stylesheet made for different styling extensions on web browsers, specifically tailored to the [[https://github.com/openstyles/stylus][Stylus]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] web extension. It's designed to be a supplemental mode to the default light theme, allowing
-each individual to customize the appearance of the [[https://web.whatsapp.com][WhatsApp Web]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] for their
-convenience.
+Dark-WhatsApp is a custom [[#what-is-usercss][UserCSS]] stylesheet made for different styling
+extensions on web browsers, specifically tailored to the [[https://github.com/openstyles/stylus][Stylus]]
+[[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+web extension. It's designed to be a supplemental mode to the default light
+theme, allowing each individual to customize the appearance of the [[https://web.whatsapp.com][WhatsApp Web]]
+[[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+for their convenience.
 
 ** What is new in this version?
   - Short [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][change log]] saved in wiki pages.
@@ -48,10 +57,14 @@ See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation pa
 See [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
 
 *** Is it only used for dark mode?
-Although originally designed to fit to a 'dark mode', the customization options are extensive and allow the user to select the appropriate color palette for each part of the page: fonts, icons, backgrounds and more. For further reading on the subject, please visit [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
+Although originally designed to fit to a 'dark mode', the customization options
+are extensive and allow the user to select the appropriate color palette for
+each part of the page: fonts, icons, backgrounds and more. For further reading
+on the subject, please visit [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
 
 *** Why can't I customize the options?
-As noted on the [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]], the option exists only for those who have installed the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][wa.user.styl]] UserCSS via GitHub.
+As noted on the [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]], the option exists only for those who have
+installed the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][wa.user.styl]] UserCSS via GitHub.
 
 ** Why are there so many errors on style edit page?
 The package that Stylus uses for linting the code doesn't support stylus-lang
