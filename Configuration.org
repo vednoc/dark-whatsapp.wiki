@@ -54,12 +54,12 @@ installed from GitHub.
 
 [[https://user-images.githubusercontent.com/20738487/71327152-ab7b2b80-250d-11ea-87e0-d20ce27f5551.png]]
 
-| Element                  | Function                                                                           |
-|--------------------------+------------------------------------------------------------------------------------|
-| 1. Stylus toolbar button | Opens popup and shows number of active styles on the current page                  |
-| 2. Activate style        | Click to toggle the style on or off                                                |
-| 3. Style title           | Click to toggle the style on or off. Right-click or Wheel-click to open in editor. |
-| 4. Config Usercss        | Opens a usercss configuration modal within the popup.                              |
+| Element                  | Function                                                                               |
+|--------------------------+----------------------------------------------------------------------------------------|
+| 1. Stylus toolbar button | Opens popup and shows the number of active styles on the current page                  |
+| 2. Activate style        | Click to toggle the style on or off                                                    |
+| 3. Style title           | Click to toggle the style on or off. Right-click or Wheel-click to open in the editor. |
+| 4. Config Usercss        | Opens a usercss configuration modal within the popup.                                  |
 
 For further reading on the subject, please visit the following Stylus wiki pages:
 - [[https://github.com/openstyles/stylus/wiki/Popup#interface][Popup interface]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
@@ -68,7 +68,7 @@ For further reading on the subject, please visit the following Stylus wiki pages
 
 *[[#table-of-contents][⬆ back to top]]*
 ** Global settings
-This section refers to settings that have a general impact on the appearance.
+This section refers to settings that have a general impact on appearance.
 
 *** UI Font
 Defines the default font that the application uses.
@@ -105,7 +105,7 @@ Defines the ~border-radius~ of the input areas.
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614193-4e22a080-393a-11ea-8514-3cc18694c945.gif]] |
 
 *** Application width
-Defines the width of application.
+Defines the width of the application.
 - Cannot be greater than the browser's window resolution.
 
 *NOTE:* Does not apply when [[#fullscreen-mode][fullscreen mode]] is enabled.
@@ -117,7 +117,7 @@ Defines the width of application.
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 
 *** Fullscreen mode
-Maximize chat area by removing all the whitespace.
+Maximize the chat area by removing all the whitespace.
 - Hides the background image.
 
 | Setting | Description                                                                                          |
@@ -148,7 +148,7 @@ Defines the maximum window width in which compact mode will be active.
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 
 **** Compact mode on-hover delay
-Defines the minimum mouse ~on-hover~ time for left pane to expand.
+Defines the minimum mouse ~on-hover~ time for the left pane to expand.
 
 | Setting | Description |
 |---------+-------------|
@@ -161,7 +161,7 @@ Defines the minimum mouse ~on-hover~ time for left pane to expand.
 *** App background image
 Allows you to choose a custom app background between:
 - ~Custom~: Custom background image
-- ~Default~: Hard-coded two color background
+- ~Default~: Hard-coded two-color background
 - ~None~: Single-color background
  
 *NOTE:* Does not apply when [[#fullscreen-mode][fullscreen mode]] is enabled.
@@ -176,7 +176,7 @@ Allows you to choose a custom app background between:
 **** App background image link
 Defines the background image URL of the app in the format of ~url('[URL]')~.
 - Designed for use with the ~Custom~ option.
-- Do not use high-res images, otherwise you might experience performance issues.
+- Do not use high-resolution images, otherwise you might experience performance issues.
 
 | Setting | Description                                                                                    |
 |---------+------------------------------------------------------------------------------------------------|
@@ -270,7 +270,7 @@ View the images/videos/gifs in the chat as blurred.
 | Preview | [[https://user-images.githubusercontent.com/20738487/72616224-1ec26280-393f-11ea-9325-e549fc8749eb.gif]] |
 
 *** Message tails
-Allows you to choose message tail style:
+Allows you to choose the message tail style:
 - ~Default~: default message tails
 - ~Minimal~: sharp corner tails
 - ~Rounded~: no tails
@@ -295,7 +295,7 @@ Defines the side on which other people's messages appear.
 | Options | ~Left Side~ ~Right Side~                                                                                 |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72620378-d6f40900-3947-11ea-8109-649b50e6b620.gif]] |
 
-**** Left message bubble background color
+**** Left message bubble background-color
 Defines the color of the messages received from others.
 
 | Setting       | Description                                                                                          |
@@ -318,7 +318,7 @@ Defines the side on which your messages appear.
 | Options | ~Left Side~ ~Right Side~                                                                                 |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72620381-d78c9f80-3947-11ea-8a70-396d45ca0453.gif]] |
 
-**** Right message bubble background color
+**** Right message bubble background-color
 Defines the color of the messages sent by you.
 
 | Setting       | Description                                                                                          |
@@ -329,10 +329,10 @@ Defines the color of the messages sent by you.
 | Preview       | [[https://user-images.githubusercontent.com/20738487/72627416-24c33e00-3955-11ea-8abf-a429e1135b02.gif]] |
 
 *** Chat background image
-Allows you to choose whether to show a custom chat background, and how it will look.
+Allows you to choose whether to show a custom chat background and how it will look.
 
 **** Show chat background image
-Show/hide chat background image.
+Show/hide the chat background image.
 - The color beneath the image is the primary color.
 
 | Setting | Description                                                                                          |
@@ -395,13 +395,13 @@ Defines the default opacity percentage of the emoji images.
 *[[#table-of-contents][⬆ back to top]]*
 
 ** Color settings
-This section refers to settings that affect colors of the application.
+This section refers to settings that affect the colors of the application.
 
 *REMINDER:* For further reading on the subject of the ~color swatch~ type,
 please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup][colorpicker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] page on Stylus wiki.
 
 *** Color-scheme
-Allows you to choose between various pre-defined colors:
+Allows you to choose between various predefined colors:
 
 - ~Dark blue~: hard-coded old (v1) color-scheme
 - ~Dark gray~: hard-coded new (v2) color-scheme
@@ -415,12 +415,12 @@ Allows you to choose between various pre-defined colors:
 | Preview | [[https://user-images.githubusercontent.com/20738487/72624621-f8f18980-394f-11ea-9d7e-ab16aa46720c.gif]] |
 
 *** Custom colors
-- ~Primary background~: used as a base background color
+- ~Primary background~: used as a base background-color
 - ~Highlight background~: used to highlight menus, panes, etc
 - ~Secondary background~: used to highlight active items, borders, etc
 - ~Primary foreground~: used as a base for text color
 - ~Secondary foreground~: used for muted text elements
 - ~Accent color~: used to show things of importance
 - ~Light shadows~: used in places where slight shadows make a difference
-- ~Heavy shadows~: used in places where clear distinction is needed
-- ~Rainbow colors~: used for various small elements
+- ~Heavy shadows~: used in places where a clear distinction is needed
+- ~Tertiary colors~: used for various small elements
