@@ -57,7 +57,7 @@ See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation pa
 See [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
 
 *** Is it only used for dark mode?
-Although originally designed to fit to a 'dark mode', the customization options
+Although originally designed to fit a 'dark mode', the customization options
 are extensive and allow the user to select the appropriate color palette for
 each part of the page: fonts, icons, backgrounds and more. For further reading
 on the subject, please visit [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
@@ -66,9 +66,9 @@ on the subject, please visit [[https://github.com/vednoc/dark-whatsapp/wiki/Conf
 As noted on the [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]], the option exists only for those who have
 installed the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][wa.user.styl]] UserCSS via GitHub.
 
-** Why are there so many errors on style edit page?
+** Why are there so many errors on the style edit page?
 The package that Stylus uses for linting the code doesn't support stylus-lang
 therefore everything ends up being an error even though it is valid code. Due to
 the amount of linting errors the editor will be fairly unresponsive.
 
-Set the ~CSS Linter~ to ~Disabled~ and all these issues will be resolved.
+[[https://user-images.githubusercontent.com/20738487/72794606-f4c1b680-3c44-11ea-9575-292a8aa945b0.png][Set the ~CSS Linter~ to ~Disabled~ ]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and all these issues will be resolved.
