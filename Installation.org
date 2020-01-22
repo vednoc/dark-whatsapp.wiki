@@ -15,3 +15,4 @@ Installed" if the installation is successful.
   use this version unless you /absolutely/ have to.
 *** Installing in /[[https://meetfranz.com/][Franz]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/ or /[[https://getferdi.com/][Ferdi]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
 - A port of this theme is available in the [[https://github.com/dcferreira/franz-themes][dcferreira/franz-themes]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] repository.
+  - If you want to install it manually, check [[https://github.com/dcferreira/franz-themes/issues/1][dcferreira/franz-themes/#1]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] for more info.
