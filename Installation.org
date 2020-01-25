@@ -15,7 +15,10 @@ Installed" if the installation is successful.
 *** Dark-WhatsApp Lite Version
 Similar to the full version, only with no
 [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration]] options.
-Using the ~.user.css~ extension.
+
+This is only meant to be used with extensions that don't have support for ~stylus-lang~
+and/or external projects. As such, its purpose is to provide you with the core
+functionality of Dark-WhatsApp without the need to compile it on your own.
 
 [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.css][https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg]]
 
