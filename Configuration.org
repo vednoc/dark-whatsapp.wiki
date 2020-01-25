@@ -8,7 +8,6 @@
     - [[#border-radius-rounded-corners-for-menus][Border-radius (rounded corners) for menus]]
     - [[#border-radius-rounded-corners-for-input-fields][Border-radius (rounded corners) for input fields]]
     - [[#application-width][Application width]]
-    - [[#application-width][Application width]]
     - [[#alerts][Alerts]]
     - [[#compact-mode][Compact mode]]
       - [[#compact-mode-breakpoint][Compact mode breakpoint]]
