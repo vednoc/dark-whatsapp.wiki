@@ -447,3 +447,5 @@ Allows you to choose between using the default colors of WhatsApp Web or the the
 - ~Light shadows~: used in places where slight shadows make a difference
 - ~Heavy shadows~: used in places where a clear distinction is needed
 - ~Tertiary colors~: used for various small elements
+
+*[[#table-of-contents][⬆ back to top]]*
