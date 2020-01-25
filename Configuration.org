@@ -40,6 +40,7 @@
       - [[#default-opacity][Default opacity]]
   - [[#color-settings][Color settings]]
     - [[#color-scheme][Color-scheme]]
+    - [[#group-colors][Group colors]]
     - [[#custom-colors][Custom colors]]
 
 ** Userstyle settings
@@ -426,6 +427,15 @@ Allows you to choose between various predefined colors:
 | Default | ~Dark Blue (v1)~                                                                                         |
 | Options | ~Dark Blue (v1)~ ~Dark Gray (v2)~ ~Custom Colors~                                                        |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72624621-f8f18980-394f-11ea-9d7e-ab16aa46720c.gif]] |
+
+*** Group colors
+Allows you to choose between using the default colors of WhatsApp Web or the theme's colors for the group contacts.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~On~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
 
 *** Custom colors
 - ~Primary background~: used as a base background-color
