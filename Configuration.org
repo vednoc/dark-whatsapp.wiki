@@ -7,6 +7,7 @@
     - [[#ui-font][UI Font]]
     - [[#border-radius-rounded-corners-for-menus][Border-radius (rounded corners) for menus]]
     - [[#border-radius-rounded-corners-for-input-fields][Border-radius (rounded corners) for input fields]]
+    - [[#border-radius-rounded-corners-for-avatars][Border-radius (rounded corners) for avatars]]
     - [[#application-width][Application width]]
     - [[#alerts][Alerts]]
     - [[#compact-mode][Compact mode]]
@@ -104,6 +105,16 @@ Defines the ~border-radius~ of the input areas.
 | Default | ~4px~                                                                                                    |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614193-4e22a080-393a-11ea-8514-3cc18694c945.gif]] |
+
+*** Border-radius (rounded corners) for avatars
+Defines the ~border-radius~ of the avatars.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Range Input (Slider)                                                                                     |
+| Default | ~50%~                                                                                                    |
+| Range   | Between ~0%~ to ~50%~                                                                                    |
+| Preview | [[https://user-images.githubusercontent.com/20738487/74605188-623ef680-50ce-11ea-8122-86ea667085ed.gif]] |
 
 *** Application width
 Defines the width of the application.
@@ -261,7 +272,7 @@ groups (left and right pane of the chat area).
 
 *** Blurred contacts/groups
 Blur the contacts in the left pane by default.
-- Hovering your mouse over a contact will undo its blurred state.
+- Hovering your mouse over a contact/group will undo its blurred state.
 - Active chat of a contact/group will remain unblurred all the time.
 
 | Setting | Description                                                                                              |
@@ -285,6 +296,7 @@ View the images/videos/gifs in the chat as blurred.
 *** Message tails
 Allows you to choose the message tail style:
 - ~Default~: default message tails
+- ~Facebook~: facebook chat-style unified rounded messages
 - ~Minimal~: sharp corner tails
 - ~Rounded~: no tails
 
