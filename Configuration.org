@@ -305,7 +305,7 @@ Allows you to choose the message tail style:
 | Type    | Option Select (Dropdown)                                                                                 |
 | Default | ~Default~                                                                                                |
 | Options | ~Default~ ~Facebook~ ~Minimal~ ~Rounded~                                                                 |
-| Preview | [[https://user-images.githubusercontent.com/20738487/75668689-5f253800-5c82-11ea-9388-9b73d01254de.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/75668861-a6132d80-5c82-11ea-83a6-0e555b023e5f.gif]] |
 
 *** Left message bubble
 This section refers to settings that affect the messages received from others.
@@ -450,8 +450,8 @@ Allows you to choose between using the default colors of WhatsApp Web or the the
 
 *** Custom colors
 - ~Primary background~: used as a base background-color
-- ~Highlight background~: used to highlight menus, panes, etc
-- ~Secondary background~: used to highlight active items, borders, etc
+- ~Highlight background~: used to highlight menus, panes, et cetera
+- ~Secondary background~: used to highlight active items, borders, et cetera
 - ~Primary foreground~: used as a base for text color
 - ~Secondary foreground~: used for muted text elements
 - ~Accent color~: used to show things of importance
