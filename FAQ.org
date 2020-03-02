@@ -9,7 +9,9 @@
   - [[#contact-feedback-and-support][Contact, feedback and support]]
   - [[#how-to-install-the-usercss][How to install the UserCSS?]]
   - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
-  - [[#why-are-there-so-many-errors-on-style-edit-page][Why are there so many errors on style edit page?]]
+    - [[#is-it-only-used-for-dark-mode][Is it only used for dark mode?]]
+    - [[#why-cant-i-customize-the-options][Why can't I customize the options?]]
+  - [[#why-are-there-so-many-errors-on-the-style-edit-page][Why are there so many errors on style edit page?]]
 
 ** What is UserCSS?
 As it is written at [[https://github.com/openstyles/stylus/wiki/UserCSS#what-is-usercss][Stylus' UserCSS wiki page]]
@@ -64,7 +66,7 @@ on the subject, please visit [[https://github.com/vednoc/dark-whatsapp/wiki/Conf
 
 *** Why can't I customize the options?
 As noted on the [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]], the option exists only for those who have
-installed the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][wa.user.styl]] UserCSS via GitHub.
+installed the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][ ~wa.user.styl~ ]] UserCSS via GitHub.
 
 ** Why are there so many errors on the style edit page?
 The package that Stylus uses for linting the code doesn't support stylus-lang
