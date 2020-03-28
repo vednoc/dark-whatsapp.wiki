@@ -12,7 +12,8 @@
     - [[#alerts][Alerts]]
     - [[#compact-mode][Compact mode]]
       - [[#compact-mode-breakpoint][Compact mode breakpoint]]
-      - [[#compact-mode-on-hover-delay][Compact mode on-hover delay]]
+      - [[#compact-mode-hover-on-delay][Compact mode hover-on delay]]
+      - [[#compact-mode-hover-off-delay][Compact mode hover-off delay]]
     - [[#app-background-image][App background image]]
       - [[#app-background-image-link][App background image link]]
       - [[#app-background-image-opacity][App background image opacity]]
@@ -165,20 +166,31 @@ Implement a hacky solution for responsive design a.k.a compact mode.
 **** Compact mode breakpoint
 Defines the maximum window width in which compact mode will be active.
 
-| Setting | Description           |
-|---------+-----------------------|
-| Type    | Text Input            |
-| Default | ~720px~                 |
+| Setting | Description                     |
+|---------+---------------------------------|
+| Type    | Text Input                      |
+| Default | ~720px~                         |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 
-**** Compact mode on-hover delay
-Defines the minimum mouse ~on-hover~ time for the left pane to expand.
+**** Compact mode hover-on delay
+Defines the minimum ~mouseenter~ time for the left pane to expand.
 
-| Setting | Description |
-|---------+-------------|
-| Type    | Text Input  |
-| Default | ~1s~          |
-| Example | ~1s~ ~600ms~ ~0s~ |
+| Setting | Description       |
+|---------+-------------------|
+| Type    | Text Input        |
+| Default | ~0.6s~            |
+| Example | ~1s~ ~500ms~ ~0s~ |
+
+*NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
+
+**** Compact mode hover-off delay
+Defines the minimum ~mouseleave~ time for the left pane to shrink.
+
+| Setting | Description       |
+|---------+-------------------|
+| Type    | Text Input        |
+| Default | ~1.2s~            |
+| Example | ~1s~ ~500ms~ ~0s~ |
 
 *NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
 
@@ -193,8 +205,8 @@ Allows you to choose a custom app background between:
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Option Select (Dropdown)                                                                                 |
-| Default | ~Custom~                                                                                                 |
-| Options | ~Custom~ ~Default~ ~None~                                                                                |
+| Default | ~Theme 12px blur~                                                                                        |
+| Options | ~Theme 12px blur~ ~Theme 6px blur~ ~Theme without blur~ ~Custom~ ~Default~ ~None~                        |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614409-e3be3000-393a-11ea-8fe4-58b5001a6191.gif]] |
 
 **** App background image link
@@ -232,7 +244,7 @@ Defines the blur size of the application background image.
 
 **** App background image hue
 Defines the hue degree of the application background image.
-- Designed for ~Custom~ option.
+- Designed for use with ~Custom~ option.
 
 | Setting | Description                 |
 |---------+-----------------------------|
@@ -244,7 +256,7 @@ Defines the hue degree of the application background image.
 
 **** App background image invert colors
 Defines the amount of color inversion of the application background image.
-- Designed for ~Custom~ option.
+- Designed for use with ~Custom~ option.
 
 | Setting | Description          |
 |---------+----------------------|
