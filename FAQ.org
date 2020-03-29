@@ -3,15 +3,29 @@
 #+STARTUP: nofold
 
 ** Table of Contents :TOC:
-  - [[#what-is-usercss][What is UserCSS?]]
-  - [[#what-is-dark-whatsapp][What is Dark-WhatsApp?]]
-  - [[#what-is-new-in-this-version][What is new in this version?]]
-  - [[#contact-feedback-and-support][Contact, feedback and support]]
-  - [[#how-to-install-the-usercss][How to install the UserCSS?]]
-  - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
-    - [[#is-it-only-used-for-dark-mode][Is it only used for dark mode?]]
+  - *Intro*
+    - [[#contact-feedback-and-support][Contact, feedback and support]]
+    - [[#what-is-new-in-this-version][What is new in this version?]]
+  - *New Users*
+    - [[#what-is-usercss][What is UserCSS?]]
+    - [[#what-is-dark-whatsapp][What is Dark-WhatsApp?]]
+    - [[#what-is-the-difference-between-the-versions][What is the difference between the versions?]]
+    - [[#what-are-the-different-options-for-customization-how-to-use-it][What are the different options for customization? How to use it?]]
+      - [[#is-it-only-used-for-dark-mode][Is it only used for dark mode?]]
+  - *Issues*
     - [[#why-cant-i-customize-the-options][Why can't I customize the options?]]
-  - [[#why-are-there-so-many-errors-on-the-style-edit-page][Why are there so many errors on style edit page?]]
+    - [[#why-cant-i-click-on-the-link-under-keep-your-phone-connected][Why can't I click on the link under "Keep your phone connected"?]]
+    - [[#why-are-there-so-many-errors-on-the-style-edit-page][Why are there so many errors on style edit page?]]
+  - *How to*
+    - [[#how-to-install-the-usercss][How to install the UserCSS?]]
+    - [[#how-to-convert-stylus-lang-to-css][How to convert stylus-lang to CSS?]]
+
+** Contact, feedback and support
+See [[https://github.com/vednoc/dark-whatsapp/wiki][Dark-WhatsApp wiki home page]].
+
+** What is new in this version?
+  - Short [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][change log]] saved in wiki pages.
+  - Full change log [[https://github.com/vednoc/dark-whatsapp/commits/master][in commit history]].
 
 ** What is UserCSS?
 As it is written at [[https://github.com/openstyles/stylus/wiki/UserCSS#what-is-usercss][Stylus' UserCSS wiki page]]
@@ -45,15 +59,11 @@ theme, allowing each individual to customize the appearance of the [[https://web
 [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 for their convenience.
 
-** What is new in this version?
-  - Short [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][change log]] saved in wiki pages.
-  - Full change log [[https://github.com/vednoc/dark-whatsapp/commits/master][in commit history]].
+** What is the difference between the versions?
 
-** Contact, feedback and support
-See [[https://github.com/vednoc/dark-whatsapp/wiki][Dark-WhatsApp wiki home page]].
+The lite version created to be used with extensions that don’t have support for stylus-lang and/or external projects. As such, its purpose is to provide you with the core functionality of Dark-WhatsApp, with no configuration options nor the need to compile it on your own.
 
-** How to install the UserCSS?
-See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation page]].
+If you are not using another third-party extension or want to use the theme for your own project, use the full version.
 
 ** What are the different options for customization? How to use it?
 See [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
@@ -64,9 +74,14 @@ are extensive and allow the user to select the appropriate color palette for
 each part of the page: fonts, icons, backgrounds and more. For further reading
 on the subject, please visit [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
 
-*** Why can't I customize the options?
+** Why can't I customize the options?
 As noted on the [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]], the option exists only for those who have
 installed the [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][ ~wa.user.styl~ ]] UserCSS via GitHub.
+
+** Why can't I click on the link under "Keep your phone connected"?
+With the first launch of Whatsapp Web application, the description under "Keep your phone connected" has been adjusted and includes a link with the latest updates. Right now, this is the way we reach the largest audience with the latest updates. Unfortunately, the theme only contains CSS code and cannot affect HTML code. Moreover, it's a ~pseudo-element~ that doesn't allow text markup.
+
+This is far from optimal and we are still exploring options to improve the user experience. If you have a suggestion on the subject, we would love [[https://github.com/vednoc/dark-whatsapp/issues/new?assignees=&labels=enhancement&template=feature_request.md][to hear about it]].
 
 ** Why are there so many errors on the style edit page?
 The package that Stylus uses for linting the code doesn't support stylus-lang
@@ -74,3 +89,102 @@ therefore everything ends up being an error even though it is valid code. Due to
 the amount of linting errors the editor will be fairly unresponsive.
 
 [[https://user-images.githubusercontent.com/20738487/72794606-f4c1b680-3c44-11ea-9575-292a8aa945b0.png][Set the ~CSS Linter~ to ~Disabled~ ]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and all these issues will be resolved.
+
+** How to convert stylus-lang to CSS?
+1. You need to have [[https://nodejs.org/][Node.js]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and [[https://www.npmjs.com/][NPM]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (or [[https://yarnpkg.com/][Yarn]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]) installed in order to get the [[https://github.com/stylus/stylus][stylus-lang]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] package.
+2. Clone this repository and replace the entire ~UserStyle~ metadata block in ~wa.user.styl~ like so:
+   @@html:<details>@@
+   @@html:<summary>@@Show code@@html:</summary>@@
+   ``` stylus
+   /* ==UserStyle==
+   @name         Dark-WhatsApp Lite
+   @description  Non-customizable version of Dark-WhatsApp.
+   @namespace    github.com/vednoc/dark-whatsapp
+   @homepageURL  https://github.com/vednoc/dark-whatsapp
+   @supportURL   https://github.com/vednoc/dark-whatsapp/issues
+   @updateURL    https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.css
+   @author       vednoc <vednoc@pm.me> (https://github.com/vednoc)
+   @version      2.3.3
+   @license      MIT
+   ==/UserStyle== */
+
+   ui_font    = 'custom font'
+   radius-g   = 4px
+   radius-i   = 4px
+   radius-a   = 50%
+   app_width  = 1396px
+   fullscreen = 0
+   app_c_m    = 1
+   app_c_m_w  = 720px
+   app_c_m_h  = 0.6s
+   app_c_m_d  = 1.2s
+
+   chat_b_c   = 0
+   chat_b_img = 0
+
+   alerts     = show
+
+   chat_m_t   = default
+
+   chat_left  = start
+   chat_b_l   = 0
+   b_l_bg     = #3c434f
+   chat_right = end
+   chat_b_r   = 0
+   b_r_bg     = #333a47
+
+   emoji_t    = 1
+   emoji_o    = 0.8
+
+   app_image  = bg-high
+   image_url  =  url('https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80')
+   bg_opacity = 0.4
+   bg_blur    = 0px
+   bg_hue     = 320deg
+   bg_invert  = 0
+
+   chat_bg    = 1
+   chat_image = url('https://web.whatsapp.com/img/bg-chat-tile_9e8a2898faedb7db9bf5638405cf81ae.png')
+   chat_bg_o  = 0.1
+   chat_bg_i  = 0.6
+
+   ff_scroll  = 1
+
+   c_g_c      = 1
+
+   theme      = old
+
+   dark       = #1f232a
+   darken     = #252A33
+   darker     = #333943
+   light      = #e9e9e9
+   lighter    = #a1a1a1
+   accent     = #7289da
+   yellow     = #e5c512
+   orange     = #df4b16
+   red        = #dc322f
+   magenta    = #f33682
+   violet     = #6c71c4
+   blue       = #268bd2
+   cyan       = #2aa198
+   green      = #859900
+   white      = #ffffff
+   sh         = #00000025
+   sh-h       = #00000035
+   ```
+   @@html:</details>@@
+   This converts [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][UserCSS settings]] to stylus-lang variables.
+3. navigate to ~dark-whatsapp~ directory in your shell and run ~stylus~ command to compile stylus-lang to CSS. The following is the output of Bash shell:
+   ```shell
+   $ pwd
+   /path/to/dark-whatsapp
+   $ stylus wa.user.styl -o wa.user.css
+   compiled wa.user.css
+   # The next two lines convert `wa.user.css` to `darkmode.css`.
+   $ chmod +x whatsapp.sh
+   $ ./whatsapp.sh
+   ```
+That's it! This way you can customize the stylus-lang vars and produce a customized build of Dark-WhatsApp. If you don't want to install Node.js, you can skip to the last two lines to just convert the ~wa.user.css~ file that is provided in all updates.
+
+** How to install the UserCSS?
+See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation page]].
