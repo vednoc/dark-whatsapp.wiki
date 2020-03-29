@@ -4,7 +4,7 @@ To use this style you have to install
 [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] 
 and then click on the button below.
 
-[[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][https://img.shields.io/badge/Install%20directly%20with-Stylus-238b8b.svg]]
+[[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][https://img.shields.io/badge/Install%20directly%20with-Stylus-116b59.svg]]
 
 Stylus will open a new tab in your browser that loads the UserCSS userstyle.
 Make sure to press the [[https://user-images.githubusercontent.com/20738487/71410419-dbc9e380-264d-11ea-92d9-bcf8eb3afa07.png]] button, which will be followed by the text "Style
