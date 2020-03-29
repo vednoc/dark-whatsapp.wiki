@@ -196,6 +196,8 @@ Defines the minimum ~mouseleave~ time for the left pane to shrink.
 
 *** App background image
 Allows you to choose a custom app background between:
+- ~Theme image~: Theme background image with fixed blur values (12px/6px/0px)
+  - Improves performance and loading times instead of using [[#app-background-image-blur-size][background image blur size]]
 - ~Custom~: Custom background image
 - ~Default~: Hard-coded two-color background
 - ~None~: Single-color background
@@ -394,7 +396,7 @@ Defines the opacity percentage of the chat background image.
 | Setting | Description          |
 |---------+----------------------|
 | Type    | Range Input (Slider) |
-| Default | ~0.1~                |
+| Default | ~0.15~               |
 | Range   | Between ~0~ to ~1~   |
 
 **** Chat background image inverted colors
