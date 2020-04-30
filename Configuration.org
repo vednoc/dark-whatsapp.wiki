@@ -24,6 +24,8 @@
   - [[#chat-settings][Chat settings]]
     - [[#blurred-contactsgroups][Blurred contacts/groups]]
     - [[#blurred-imagesvideosgifs][Blurred images/videos/gifs]]
+      - [[#blurred-imagesvideosgifs-hover-on-delay][Blurred images/videos/gifs hover-on delay]]
+      - [[#blurred-imagesvideosgifs-hover-off-delay][Blurred images/videos/gifs hover-off delay]]
     - [[#message-tails][Message tails]]
     - [[#left-message-bubble][Left message bubble]]
       - [[#left-message-bubble-position][Left message bubble position]]
@@ -306,6 +308,28 @@ View the images/videos/gifs in the chat as blurred.
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72616224-1ec26280-393f-11ea-9325-e549fc8749eb.gif]] |
+
+**** Blurred images/videos/gifs hover-on delay
+Defines the minimum ~mouseenter~ time to undo its blurred state.
+
+| Setting | Description       |
+|---------+-------------------|
+| Type    | Text Input        |
+| Default | ~0.4s~            |
+| Example | ~1s~ ~500ms~ ~0s~ |
+
+*NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
+
+**** Blurred images/videos/gifs hover-off delay
+Defines the minimum ~mouseleave~ time for the blurred state to come back.
+
+| Setting | Description       |
+|---------+-------------------|
+| Type    | Text Input        |
+| Default | ~0.2s~            |
+| Example | ~1s~ ~500ms~ ~0s~ |
+
+*NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
 
 *** Message tails
 Allows you to choose the message tail style:
