@@ -1,6 +1,7 @@
 #+TITLE: Configuring Dark-WhatsApp
 #+STARTUP: nofold
-
+*NOTE:* This page is updated only when [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changes]] are applied to the configuration settings.
+- Last update: Dark-WhatsApp ~v2.6.1~.
 ** Table of Contents :TOC_5:
   - [[#userstyle-settings][Userstyle settings]]
   - [[#global-settings][Global settings]]
