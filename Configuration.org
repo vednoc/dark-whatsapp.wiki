@@ -11,35 +11,38 @@
     - [[#application-width][Application width]]
     - [[#alerts][Alerts]]
     - [[#compact-mode][Compact mode]]
-      - [[#compact-mode-breakpoint][Compact mode breakpoint]]
-      - [[#compact-mode-hover-on-delay][Compact mode hover-on delay]]
-      - [[#compact-mode-hover-off-delay][Compact mode hover-off delay]]
+      - [[#compact-mode-breakpoint][Breakpoint]]
+      - [[#compact-mode-hover-on-delay][Hover-on delay]]
+      - [[#compact-mode-hover-off-delay][Hover-off delay]]
     - [[#app-background-image][App background image]]
-      - [[#app-background-image-link][App background image link]]
-      - [[#app-background-image-opacity][App background image opacity]]
-      - [[#app-background-image-blur-size][App background image blur size]]
-      - [[#app-background-image-hue][App background image hue]]
-      - [[#app-background-image-invert-colors][App background image invert colors]]
+      - [[#app-background-image-link][Link]]
+      - [[#app-background-image-opacity][Opacity]]
+      - [[#app-background-image-blur-size][Blur size]]
+      - [[#app-background-image-hue][Hue]]
+      - [[#app-background-image-invert-colors][Inverted colors]]
     - [[#thin-scrollbars-in-firefox][Thin scrollbars in Firefox]]
   - [[#chat-settings][Chat settings]]
     - [[#blurred-contactsgroups][Blurred contacts/groups]]
     - [[#blurred-imagesvideosgifs][Blurred images/videos/gifs]]
-      - [[#blurred-imagesvideosgifs-hover-on-delay][Blurred images/videos/gifs hover-on delay]]
-      - [[#blurred-imagesvideosgifs-hover-off-delay][Blurred images/videos/gifs hover-off delay]]
+      - [[#blurred-imagesvideosgifs-hover-on-delay][Hover-on delay]]
+      - [[#blurred-imagesvideosgifs-hover-off-delay][Hover-off delay]]
     - [[#message-tails][Message tails]]
     - [[#left-message-bubble][Left message bubble]]
-      - [[#left-message-bubble-position][Left message bubble position]]
-      - [[#left-message-bubble-background-color][Left message bubble background color]]
+      - [[#left-message-bubble-position][Position]]
+      - [[#left-message-bubble-background-color][Background color]]
     - [[#right-message-bubble][Right message bubble]]
-      - [[#right-message-bubble-position][Right message bubble position]]
-      - [[#right-message-bubble-background-color][Right message bubble background color]]
+      - [[#right-message-bubble-position][Position]]
+      - [[#right-message-bubble-background-color][Background color]]
     - [[#chat-background-image][Chat background image]]
       - [[#show-chat-background-image][Show chat background image]]
-      - [[#chat-background-image-link][Chat background image link]]
-      - [[#chat-background-image-opacity][Chat background image opacity]]
-      - [[#chat-background-image-inverted-colors][Chat background image inverted colors]]
+      - [[#chat-background-image-link][Link]]
+      - [[#chat-background-image-opacity][Opacity]]
+      - [[#chat-background-image-inverted-colors][Inverted colors]]
     - [[#emojis][Emojis]]
+      #+BEGIN_COMMENT
+      // Embedded from version 2.2013.7
       - [[#transparent-emojis][Transparent emojis]]
+      #+END_COMMENT
       - [[#default-opacity][Default opacity]]
   - [[#color-settings][Color settings]]
     - [[#color-scheme][Color-scheme]]
@@ -435,6 +438,7 @@ Defines the amount of color inversion of the chat background image.
 *** Emojis
 This section refers to settings that affect the emojis in various menus.
 
+#+BEGIN_COMMENT
 **** Transparent emojis
 Defines whether to use transparent emoji background images from [[https://github.com/vednoc/wae][vednoc/wae]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 repository or stick to the default opaque images with white backgrounds.
@@ -445,6 +449,7 @@ repository or stick to the default opaque images with white backgrounds.
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72624620-f858f300-394f-11ea-89c7-1a6a4be28279.gif]] |
+#+END_COMMENT
 
 **** Default opacity
 Defines the default opacity percentage of the emoji images.
