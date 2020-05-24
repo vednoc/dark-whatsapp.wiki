@@ -486,7 +486,6 @@ Defines the amount of color inversion of the chat background image.
 
 **** Chat background image size
 Defines the size of the chat background image.
-- Designed for use with ~Custom~ option.
 
 | Setting | Description                                                    |
 |---------+----------------------------------------------------------------|
@@ -496,7 +495,6 @@ Defines the size of the chat background image.
 
 **** Chat background image position
 Defines the position of the chat background image.
-- Designed for use with ~Custom~ option.
 
 | Setting | Description                                                                         |
 |---------+-------------------------------------------------------------------------------------|
@@ -506,7 +504,6 @@ Defines the position of the chat background image.
 
 **** Chat background image repeat
 Defines if/how the chat background image will be repeated.
-- Designed for use with ~Custom~ option.
 
 | Setting | Description                                                                    |
 |---------+--------------------------------------------------------------------------------|
