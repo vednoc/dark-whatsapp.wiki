@@ -1,7 +1,7 @@
 #+TITLE: Configuring Dark-WhatsApp
 #+STARTUP: nofold
 *NOTE:* This page is updated only when [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changes]] are applied to the configuration settings.
-- Last update: Dark-WhatsApp ~v2.6.1~.
+- Last update: Dark-WhatsApp ~v2.7.0~.
 ** Table of Contents :TOC_5:
   - [[#userstyle-settings][Userstyle settings]]
   - [[#global-settings][Global settings]]
@@ -20,8 +20,12 @@
       - [[#app-background-image-opacity][Opacity]]
       - [[#app-background-image-blur-size][Blur size]]
       - [[#app-background-image-hue][Hue]]
-      - [[#app-background-image-invert-colors][Inverted colors]]
+      - [[#app-background-image-inverted-colors][Inverted colors]]
+      - [[#app-background-image-size][Size]]
+      - [[#app-background-image-position][Position]]
+      - [[#app-background-image-repeat][Repeat]]
     - [[#thin-scrollbars-in-firefox][Thin scrollbars in Firefox]]
+    - [[#screenshot-mode][Screenshot Mode]]
   - [[#chat-settings][Chat settings]]
     - [[#blurred-contactsgroups][Blurred contacts/groups]]
     - [[#blurred-imagesvideosgifs][Blurred images/videos/gifs]]
@@ -35,10 +39,13 @@
       - [[#right-message-bubble-position][Position]]
       - [[#right-message-bubble-background-color][Background color]]
     - [[#chat-background-image][Chat background image]]
-      - [[#show-chat-background-image][Show chat background image]]
+      - [[#show-chat-background-image][Show/Hide]]
       - [[#chat-background-image-link][Link]]
       - [[#chat-background-image-opacity][Opacity]]
       - [[#chat-background-image-inverted-colors][Inverted colors]]
+      - [[#chat-background-image-size][Size]]
+      - [[#chat-background-image-position][Position]]
+      - [[#chat-background-image-repeat][Repeat]]
     - [[#emojis][Emojis]]
       #+BEGIN_COMMENT
       // Embedded from version 2.2013.7
@@ -262,7 +269,7 @@ Defines the hue degree of the application background image.
 
 *NOTE:* ~deg~ = degrees
 
-**** App background image invert colors
+**** App background image inverted colors
 Defines the amount of color inversion of the application background image.
 - Designed for use with ~Custom~ option.
 
@@ -271,6 +278,36 @@ Defines the amount of color inversion of the application background image.
 | Type    | Range Input (Slider) |
 | Default | ~0~                  |
 | Range   | Between ~0~ to ~1~   |
+
+**** App background image size
+Defines the size of the application background image.
+- Designed for use with ~Custom~ option.
+
+| Setting | Description                                                    |
+|---------+----------------------------------------------------------------|
+| Type    | Text Input                                                     |
+| Default | ~cover~                                                        |
+| Example | ~10px 10px~ ~10%~ ~auto~ ~cover~ ~contain~ ~initial~ ~inherit~ |
+
+**** App background image position
+Defines the position of the application background image.
+- Designed for use with ~Custom~ option.
+
+| Setting | Description                                                                         |
+|---------+-------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                          |
+| Default | ~center~                                                                            |
+| Example | ~left top~ ~center center~ ~right bottom~ ~10px 10px~ ~10% 10%~ ~initial~ ~inherit~ |
+
+**** App background image repeat
+Defines if/how the application background image will be repeated.
+- Designed for use with ~Custom~ option.
+
+| Setting | Description                                                                    |
+|---------+--------------------------------------------------------------------------------|
+| Type    | Text Input                                                                     |
+| Default | ~no-repeat~                                                                    |
+| Example | ~repeat~ ~repeat-x~ ~repeat-y~ ~no-repeat~ ~space~ ~round~ ~initial~ ~inherit~ |
 
 *** Thin scrollbars in Firefox
 Use thin scrollbars, similar to the ones in the Chromium-based browsers.
@@ -283,6 +320,17 @@ Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72622519-0a389700-394c-11ea-84c1-ae843838d722.gif]] |
+
+*** Screenshot mode
+Shows a skeleton screen which is a version of the UI that mimics the page’s layout by showing its elements in a shape similar to the actual content (same as the preview image).
+- Recommended for bug-reports and for user-submitted previews
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/82749952-69545f80-9db5-11ea-80b1-530e72fbaac9.jpg]] |
 
 *[[#table-of-contents][⬆ back to top]]*
 
@@ -338,7 +386,7 @@ Defines the minimum ~mouseleave~ time for the blurred state to come back.
 *** Message tails
 Allows you to choose the message tail style:
 - ~Default~: default message tails
-- ~Facebook~: facebook chat-style unified rounded messages
+- ~Facebook~: Facebook chat-style unified rounded messages
 - ~Minimal~: sharp corner tails
 - ~Rounded~: no tails
 
@@ -347,7 +395,7 @@ Allows you to choose the message tail style:
 | Type    | Option Select (Dropdown)                                                                                 |
 | Default | ~Default~                                                                                                |
 | Options | ~Default~ ~Facebook~ ~Minimal~ ~Rounded~                                                                 |
-| Preview | [[https://user-images.githubusercontent.com/20738487/75668861-a6132d80-5c82-11ea-83a6-0e555b023e5f.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/82749987-c51ee880-9db5-11ea-9ea0-66a984c9895d.gif]] |
 
 *** Left message bubble
 This section refers to settings that affect the messages received from others.
@@ -435,6 +483,36 @@ Defines the amount of color inversion of the chat background image.
 | Type    | Range Input (Slider) |
 | Default | ~0.6~                |
 | Range   | Between ~0~ to ~1~   |
+
+**** Chat background image size
+Defines the size of the chat background image.
+- Designed for use with ~Custom~ option.
+
+| Setting | Description                                                    |
+|---------+----------------------------------------------------------------|
+| Type    | Text Input                                                     |
+| Default | ~cover~                                                        |
+| Example | ~10px 10px~ ~10%~ ~auto~ ~cover~ ~contain~ ~initial~ ~inherit~ |
+
+**** Chat background image position
+Defines the position of the chat background image.
+- Designed for use with ~Custom~ option.
+
+| Setting | Description                                                                         |
+|---------+-------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                          |
+| Default | ~center~                                                                            |
+| Example | ~left top~ ~center center~ ~right bottom~ ~10px 10px~ ~10% 10%~ ~initial~ ~inherit~ |
+
+**** Chat background image repeat
+Defines if/how the chat background image will be repeated.
+- Designed for use with ~Custom~ option.
+
+| Setting | Description                                                                    |
+|---------+--------------------------------------------------------------------------------|
+| Type    | Text Input                                                                     |
+| Default | ~no-repeat~                                                                    |
+| Example | ~repeat~ ~repeat-x~ ~repeat-y~ ~no-repeat~ ~space~ ~round~ ~initial~ ~inherit~ |
 
 *** Emojis
 This section refers to settings that affect the emojis in various menus.
