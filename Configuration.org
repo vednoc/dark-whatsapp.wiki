@@ -323,7 +323,7 @@ Use thin scrollbars, similar to the ones in the Chromium-based browsers.
 
 *** Screenshot mode
 Shows a skeleton screen which is a version of the UI that mimics the page’s layout by showing its elements in a shape similar to the actual content (same as the preview image).
-- Recommended for bug-reports and for user-submitted previews
+- Recommended for bug-reports and for user-submitted previews.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
@@ -491,7 +491,7 @@ Defines the size of the chat background image.
 | Setting | Description                                                    |
 |---------+----------------------------------------------------------------|
 | Type    | Text Input                                                     |
-| Default | ~cover~                                                        |
+| Default | ~initial~                                                      |
 | Example | ~10px 10px~ ~10%~ ~auto~ ~cover~ ~contain~ ~initial~ ~inherit~ |
 
 **** Chat background image position
@@ -501,7 +501,7 @@ Defines the position of the chat background image.
 | Setting | Description                                                                         |
 |---------+-------------------------------------------------------------------------------------|
 | Type    | Text Input                                                                          |
-| Default | ~center~                                                                            |
+| Default | ~top left~                                                                          |
 | Example | ~left top~ ~center center~ ~right bottom~ ~10px 10px~ ~10% 10%~ ~initial~ ~inherit~ |
 
 **** Chat background image repeat
@@ -511,7 +511,7 @@ Defines if/how the chat background image will be repeated.
 | Setting | Description                                                                    |
 |---------+--------------------------------------------------------------------------------|
 | Type    | Text Input                                                                     |
-| Default | ~no-repeat~                                                                    |
+| Default | ~repeat~                                                                       |
 | Example | ~repeat~ ~repeat-x~ ~repeat-y~ ~no-repeat~ ~space~ ~round~ ~initial~ ~inherit~ |
 
 *** Emojis
