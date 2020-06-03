@@ -88,7 +88,9 @@ The package that Stylus uses for linting the code doesn't support stylus-lang
 therefore everything ends up being an error even though it is valid code. Due to
 the amount of linting errors the editor will be fairly unresponsive.
 
-[[https://user-images.githubusercontent.com/20738487/72794606-f4c1b680-3c44-11ea-9575-292a8aa945b0.png][Set the ~CSS Linter~ to ~Disabled~ ]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and all these issues will be resolved.
+Set the ~CSS Linter~ to ~Disabled~ and all these warnings will be resolved.
+
+[[https://user-images.githubusercontent.com/20738487/72794606-f4c1b680-3c44-11ea-9575-292a8aa945b0.png]]
 
 ** How to convert stylus-lang to CSS?
 1. You need to have [[https://nodejs.org/][Node.js]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and [[https://www.npmjs.com/][NPM]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (or [[https://yarnpkg.com/][Yarn]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]) installed in order to get the [[https://github.com/stylus/stylus][stylus-lang]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] package.
