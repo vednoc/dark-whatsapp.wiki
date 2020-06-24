@@ -4,9 +4,10 @@
 * Dark-WhatsApp (né onyx)
 
 [[https://github.com/vednoc/dark-whatsapp/tags][https://img.shields.io/github/tag/vednoc/dark-whatsapp.svg?label=version&style=flat]]
-[[https://github.com/vednoc/dark-whatsapp/stargazers][http://github-svg-buttons.herokuapp.com/star.svg?user=vednoc&repo=dark-whatsapp&style=flat&background=007ec6]]
-[[https://github.com/vednoc/dark-whatsapp/network][https://img.shields.io/github/forks/vednoc/dark-whatsapp.svg?style=flat]]
+[[https://github.com/vednoc/dark-whatsapp/stargazers][https://img.shields.io/github/stars/vednoc/dark-whatsapp.svg?style=flat]]
+[[https://github.com/vednoc/dark-whatsapp/network][https://img.shields.io/github/forks/vednoc/dark-whatsapp.svg?color=007ec6&style=flat]]
 [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][https://img.shields.io/badge/Install%20directly%20with-Stylus-116b59.svg?longCache=true&style=flat]]
+[[https://discord.gg/NpT8PzA][https://img.shields.io/discord/272011641694978048.svg?longCache=true&colorB=7289da&logo=discord&style=flat]]
 
 Dark-WhatsApp is a custom UserCSS stylesheet made for the [[https://github.com/openstyles/stylus][Stylus]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] web extension.
 It's designed to be a supplemental mode to the default light theme, allowing
@@ -15,16 +16,16 @@ convenience.
 
 #+HTML: <hr></div>
 
-Do you have a basic question? Please check out the [[https://github.com/vednoc/dark-whatsapp/wiki/FAQ][FAQ page]] first.\\
-Furthermore, there is great useful information on this wiki. Check out the links at the right sidebar.
+❔ Do you have a basic question? Please check out the [[https://github.com/vednoc/dark-whatsapp/wiki/FAQ][FAQ page]] first.\\
+📚 Furthermore, there is great useful information on this wiki. Check out the links at the right sidebar.
 
-If that doesn't help, contact me on [[https://discord.gg/NpT8PzA][Discord]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] or send me an [[mailto:vednoc@pm.me?subject=Question%20about%20Dark-WhatsApp&body=-%20Browser:%20%0A-%20Dark-WhatsApp%20version:%20%0A-%20Additional%20context:%20%0A-%20Screenshot:%20][e-mail]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]. I'll try to get to your question and/or comment as soon as possible.
+💬 If that doesn't help, contact me on [[https://discord.gg/NpT8PzA][Discord]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] or send me an [[mailto:vednoc@pm.me?subject=Question%20about%20Dark-WhatsApp&body=-%20Browser:%20%0A-%20Dark-WhatsApp%20version:%20%0A-%20Additional%20context:%20%0A-%20Screenshot:%20][e-mail]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]. I'll try to get to your question and/or comment as soon as possible.
 
-For bug reports, feature requests, enhancements or pull requests please check the [[https://github.com/vednoc/dark-whatsapp/blob/master/contributing.org][contribution guidelines]]. Participation in any form is encouraged!
+ℹ️ For bug reports, feature requests, enhancements or pull requests please check the [[https://github.com/vednoc/dark-whatsapp/blob/master/contributing.org][contribution guidelines]]. Participation in any form is encouraged!
 
 ** USo & Stylus web extension
 
-Dark-WhatsApp is not related or responsible for userstyles.org (USo) nor the Stylus web extension but is available through both of these platforms. For more information about the subject visit the [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation page]].
+🚨 Dark-WhatsApp is not related or responsible for userstyles.org (USo) nor the Stylus web extension but is available through both of these platforms. For more information about the subject visit the [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation page]].
 
 - If your question pertains to userstyles.org (USo), please review:
   - [[http://userstyles.org/help/][USo's help docs]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
