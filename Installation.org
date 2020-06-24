@@ -1,18 +1,27 @@
 * Installation
-To use this style you have to install
-[[https://add0n.com/stylus.html][Stylus]] 
-[[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] 
-and then click on the button below.
-
+First, you need a UserStyle manager that supports installing UserCSS/UserStyle.
+  * Stylus for [[https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne][Google Chrome]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]],
+    [[https://addons.mozilla.org/en-US/firefox/addon/styl-us/][Mozilla Firefox]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] or [[https://addons.opera.com/en/extensions/details/stylus/][Opera]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (recommended).
+Then, to install the Dark-WhatsApp UserStyle, click on the button below:\\
 [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.styl][https://img.shields.io/badge/Install%20directly%20with-Stylus-116b59.svg]]
 
-Stylus will open a new tab in your browser that loads the UserCSS userstyle.
-Make sure to press the [[https://user-images.githubusercontent.com/20738487/71410419-dbc9e380-264d-11ea-92d9-bcf8eb3afa07.png]] button, which will be followed by the text "Style
-Installed" if the installation is successful.
+Once the raw ~wa.user.styl~ file is open in the browser, Stylus will open a new tab showing some basic information & options:
+[[https://user-images.githubusercontent.com/20738487/85624397-84dfae00-b672-11ea-8aa5-cb27021349a8.png]]
+  * Click on:
+    * "Install style" to initially install the style.
+      * The button will be labeled "Reinstall style" if the style is already installed.
+      * Or, it'll be labeled as "Update style" if the style is already installed,
+        and it needs to be updated.
+    * The "Check for updates" checkbox.
+      * Check this box if you want the style to automatically update.
+  * Review the remaining information as desired.
 
-** Other ways to install this userstyle
+if the installation is successful, it will be followed by the text “Style Installed”.
+Once installed, you will be redirected to Stylus' editor page with the newly
+installed/updated UserStyle loaded. Close this if you don't want or need to
+modify the style.
 
-*** Dark-WhatsApp Lite Version
+** Dark-WhatsApp Lite Version
 Similar to the full version, only with no
 [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration]] options.
 
@@ -21,6 +30,8 @@ and/or external projects. As such, its purpose is to provide you with the core
 functionality of Dark-WhatsApp without the need to compile it on your own.
 
 [[https://raw.githubusercontent.com/vednoc/dark-whatsapp/master/wa.user.css][https://img.shields.io/badge/Install%20directly%20with-Stylus-00adad.svg]]
+
+** Other ways to install this userstyle
 
 *** /[[https://userstyles.org/help/stylish][Stylish]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/ is only supported through /[[https://userstyles.org/styles/142096][userstyles.org]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
 - USo is still the largest repository for themes despite all the issues.
@@ -33,4 +44,5 @@ functionality of Dark-WhatsApp without the need to compile it on your own.
   - If you want to install it manually, check [[https://github.com/dcferreira/franz-themes/issues/1][dcferreira/franz-themes/#1]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] for more info.
 
 * What now?
-You're done, unless you want to customize colors and/or other features of Dark-WhatsApp. If that is the case, visit [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]] for more information.
+You're done, unless you want to customize colors and/or other features of Dark-WhatsApp.
+If that is the case, visit [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]] for more information.
