@@ -3,7 +3,7 @@
 *NOTE:* This page is updated only when [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changes]] are applied to the configuration settings.
 - Last update: Dark-WhatsApp ~v2.7.0~.
 ** Table of Contents :TOC_5:
-  - [[#userstyle-settings][Userstyle settings]]
+  - [[#how-do-i-customize-userstyle][How do I customize UserStyle?]]
   - [[#global-settings][Global settings]]
     - [[#ui-font][UI Font]]
     - [[#border-radius-rounded-corners-for-menus][Border-radius (rounded corners) for menus]]
@@ -57,15 +57,15 @@
     - [[#group-colors][Group colors]]
     - [[#custom-colors][Custom colors]]
 
-** Userstyle settings
+** How do I customize UserStyle?
 1. Click on the Stylus extension icon to open the popup on the current page.
    - *NOTE:* You can also go to the [[https://github.com/openstyles/stylus/wiki/Manager][Manager]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] page.
 2. Click on the "Configure" icon
-   ([[https://user-images.githubusercontent.com/136959/44560622-3f6c9580-a716-11e8-9bb0-bed76fcbed8f.png]])
+   ([[https://user-images.githubusercontent.com/20738487/85626943-7b584500-b676-11ea-8042-ab8256704c62.png]])
    next to the style name to open the dialog.
 3. The dialog will show all the available customizable options.
 
-*NOTE:* Customizing is available through the UserCSS version of /[[https://github.com/vednoc/dark-whatsapp/blob/master/wa.user.styl][wa.user.styl]]/
+*NOTE:* Customizing is available through the UserStyle version of [[https://github.com/vednoc/dark-whatsapp/blob/master/wa.user.styl][ ~wa.user.styl~ ]]
 installed from GitHub.
 
 [[https://user-images.githubusercontent.com/20738487/71327152-ab7b2b80-250d-11ea-87e0-d20ce27f5551.png]]
