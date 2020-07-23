@@ -2,7 +2,7 @@
 - [[FAQ]]
 - [[Installation]]
 - [[Configuration]]
-  - [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration#userstyle-settings][Userstyle settings]]
+  - [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration#how-do-i-customize-userstyle][How do I customize UserStyle?]]
   - [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration#global-settings][Global settings]]
   - [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration#chat-settings][Chat settings]]
   - [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration#color-settings][Color settings]]
