@@ -1,20 +1,23 @@
 #+TITLE: Configuring Dark-WhatsApp
 #+STARTUP: nofold
 *NOTE:* This page is updated only when [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changes]] are applied to the configuration settings.
-- Last update: Dark-WhatsApp ~v2.7.0~.
+- Last update: Dark-WhatsApp ~v3.0.0-rc.2~.
 ** Table of Contents :TOC_5:
   - [[#how-do-i-customize-userstyle][How do I customize UserStyle?]]
   - [[#global-settings][Global settings]]
     - [[#ui-font][UI Font]]
-    - [[#border-radius-rounded-corners-for-menus][Border-radius (rounded corners) for menus]]
-    - [[#border-radius-rounded-corners-for-input-fields][Border-radius (rounded corners) for input fields]]
-    - [[#border-radius-rounded-corners-for-avatars][Border-radius (rounded corners) for avatars]]
-    - [[#application-width][Application width]]
-    - [[#alerts][Alerts]]
+    - [[#app-width][App width]]
+    - [[#fullscreen-mode][Fullscreen mode]]
     - [[#compact-mode][Compact mode]]
       - [[#compact-mode-breakpoint][Breakpoint]]
       - [[#compact-mode-hover-on-delay][Hover-on delay]]
       - [[#compact-mode-hover-off-delay][Hover-off delay]]
+    - [[#alerts][Alerts]]
+    - [[#consistent-drawer-headers][Consistent drawer headers]]
+    - [[#thin-scrollbars-in-firefox][Thin scrollbars in Firefox]]
+    - [[#rounded-corners-for-menus][Rounded corners for menus]]
+    - [[#rounded-corners-for-input-fields][Rounded corners for input fields]]
+    - [[#rounded-corners-for-avatars][Rounded corners for avatars]]
     - [[#app-background-image][App background image]]
       - [[#app-background-image-link][Link]]
       - [[#app-background-image-opacity][Opacity]]
@@ -24,20 +27,26 @@
       - [[#app-background-image-size][Size]]
       - [[#app-background-image-position][Position]]
       - [[#app-background-image-repeat][Repeat]]
-    - [[#thin-scrollbars-in-firefox][Thin scrollbars in Firefox]]
-    - [[#screenshot-mode][Screenshot Mode]]
   - [[#chat-settings][Chat settings]]
+    - [[#message-tails][Message tails]]
+      - [[#facebook-tail-style][Facebook tail style]]
+        - [[#collapse-messages-for-facebook-tail-style][Collapse messages]]
+        - [[#decrease-height-of-big-emojis-for-facebook-tail-style][Decrease height of big emojis]]
+    - [[#incoming-message-bubble][Incoming message bubble]]
+      - [[#override-incoming-message-bubble-color][Override deafult color]]
+      - [[#incoming-message-bubble-color][Color]]
+      - [[#swap-sides-for-incoming-message-bubbles][Position]]
+    - [[#outgoing-message-bubbles][Outgoing message bubbles]]
+      - [[#override-outgoing-message-bubble-color][Override deafult color]]
+      - [[#outgoing-message-bubble-color][Color]]
+      - [[#swap-sides-for-outgoing-message-bubbles][Position]]
     - [[#blurred-contactsgroups][Blurred contacts/groups]]
     - [[#blurred-imagesvideosgifs][Blurred images/videos/gifs]]
       - [[#blurred-imagesvideosgifs-hover-on-delay][Hover-on delay]]
       - [[#blurred-imagesvideosgifs-hover-off-delay][Hover-off delay]]
-    - [[#message-tails][Message tails]]
-    - [[#left-message-bubble][Left message bubble]]
-      - [[#left-message-bubble-position][Position]]
-      - [[#left-message-bubble-background-color][Background color]]
-    - [[#right-message-bubble][Right message bubble]]
-      - [[#right-message-bubble-position][Position]]
-      - [[#right-message-bubble-background-color][Background color]]
+    - [[#right-to-left-syntax][Right-to-left syntax]]
+      - [[#remove-empty-message-header][Remove empty message header]]
+      - [[#fix-formatting-for-message-content][Fix formatting for message content]]
     - [[#chat-background-image][Chat background image]]
       - [[#show-chat-background-image][Show/Hide]]
       - [[#chat-background-image-link][Link]]
@@ -47,10 +56,6 @@
       - [[#chat-background-image-position][Position]]
       - [[#chat-background-image-repeat][Repeat]]
     - [[#emojis][Emojis]]
-      #+BEGIN_COMMENT
-      // Embedded from version 2.2013.7
-      - [[#transparent-emojis][Transparent emojis]]
-      #+END_COMMENT
       - [[#default-opacity][Default opacity]]
   - [[#color-settings][Color settings]]
     - [[#color-scheme][Color-scheme]]
@@ -78,9 +83,12 @@ installed from GitHub.
 | 4. Config Usercss        | Opens a usercss configuration modal within the popup.                                  |
 
 For further reading on the subject, please visit the following Stylus wiki pages:
-- [[https://github.com/openstyles/stylus/wiki/Popup#interface][Popup interface]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
-- [[https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss][How do I customize UserCSS?]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
-- [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup)][Color-picker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+- [[https://github.com/openstyles/stylus/wiki/Popup#interface][Popup interface]] 
+  [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+- [[https://github.com/openstyles/stylus/wiki/UserCSS#how-do-i-customize-usercss][How do I customize UserCSS?]]
+  [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+- [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup)][Color-picker popup]]
+  [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 
 *[[#table-of-contents][⬆ back to top]]*
 ** Global settings
@@ -91,55 +99,23 @@ Defines the default font that the application uses.
 - *NOTE:* Wrap custom font name around single @@html:<code>@@'@@html:</code>@@ or
   double quotes @@html:<code>@@"@@html:</code>@@.
 
-
-| Setting | Description                                                                                                                                                |
+| Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Text Input                                                                                               |
 | Default | @@html:<code>@@'font-name'@@html:</code>@@                                                               |
-| Example | @@html:<code>@@'Arial'@@html:</code>@@ @@html:<code>@@'Monospace'@@html:</code>@@ @@html:<code>@@'Roboto'@@html:</code>@@ @@html:<code>@@'Times New Roman'@@html:</code>@@                                                           |
+| Example | @@html:<code>@@'Arial'@@html:</code>@@ @@html:<code>@@'Monospace'@@html:</code>@@ @@html:<code>@@'Roboto'@@html:</code>@@ @@html:<code>@@'Times New Roman'@@html:</code>@@                                                                            |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614076-03088d80-393a-11ea-9db0-911f56e0bfab.gif]] |
 
-*** Border-radius (rounded corners) for menus
-Defines the ~border-radius~ of the chat window and context menus.
-  - Does not apply to [[#fullscreen-mode][fullscreen mode]] and the input fields.
-
-| Setting | Description                                                                                              |
-|---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Text Input                                                                                               |
-| Default | ~4px~                                                                                                    |
-| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614116-1c113e80-393a-11ea-8ccb-aed7f8549837.gif]] |
-
-*** Border-radius (rounded corners) for input fields
-Defines the ~border-radius~ of the input areas.
-
-| Setting | Description                                                                                              |
-|---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Text Input                                                                                               |
-| Default | ~4px~                                                                                                    |
-| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614193-4e22a080-393a-11ea-8514-3cc18694c945.gif]] |
-
-*** Border-radius (rounded corners) for avatars
-Defines the ~border-radius~ of the avatars.
-
-| Setting | Description                                                                                              |
-|---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Range Input (Slider)                                                                                     |
-| Default | ~50%~                                                                                                    |
-| Range   | Between ~0%~ to ~50%~                                                                                    |
-| Preview | [[https://user-images.githubusercontent.com/20738487/74605188-623ef680-50ce-11ea-8122-86ea667085ed.gif]] |
-
-*** Application width
+*** App width
 Defines the width of the application.
 - Cannot be greater than the browser's window resolution.
 
 *NOTE:* Does not apply when [[#fullscreen-mode][fullscreen mode]] is enabled.
 
-| Setting | Description           |
-|---------+-----------------------|
-| Type    | Text Input            |
-| Default | ~1396px~                |
+| Setting | Description                     |
+|---------+---------------------------------|
+| Type    | Text Input                      |
+| Default | ~1396px~                        |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 
 *** Fullscreen mode
@@ -153,21 +129,9 @@ Maximize the chat area by removing all the whitespace.
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614882-10bf1280-393c-11ea-9938-641d5b3acbe6.gif]] |
 
-*** Alerts
-Allows you to choose the notifications that will appear at the top of the app on the right pane:
-- ~Show all~: Show all types of alerts.
-- @@html:<code>@@Hide "Allow notifications"@@html:</code>@@: Hide "Turn on desktop notifications" alert while showing others.
-- ~Hide all~: Hide all types of alerts.
-
-| Setting | Description                                                                                              |
-|---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Option Select (Dropdown)                                                                                 |
-| Default | ~Show all~                                                                                               |
-| Options | ~Show all~ @@html:<code>@@Hide "Allow notifications"@@html:</code>@@ ~Hide all~                          |
-
 *** Compact mode
 Implement a hacky solution for responsive design a.k.a compact mode.
-- Hover over the left pane for it to expand.
+- Hover over the left drawer for it to expand.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
@@ -186,7 +150,7 @@ Defines the maximum window width in which compact mode will be active.
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~ |
 
 **** Compact mode hover-on delay
-Defines the minimum ~mouseenter~ time for the left pane to expand.
+Defines the minimum ~mouseenter~ time for the left drawer to expand.
 
 | Setting | Description       |
 |---------+-------------------|
@@ -197,7 +161,7 @@ Defines the minimum ~mouseenter~ time for the left pane to expand.
 *NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
 
 **** Compact mode hover-off delay
-Defines the minimum ~mouseleave~ time for the left pane to shrink.
+Defines the minimum ~mouseleave~ time for the left drawer to shrink.
 
 | Setting | Description       |
 |---------+-------------------|
@@ -206,6 +170,73 @@ Defines the minimum ~mouseleave~ time for the left pane to shrink.
 | Example | ~1s~ ~500ms~ ~0s~ |
 
 *NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
+
+*** Alerts
+Allows you to choose the notifications that will appear at the top of the app
+on the right drawer:
+- ~Show all~: Show all types of alerts.
+- @@html:<code>@@Hide "Allow notifications"@@html:</code>@@: Hide "Turn on
+  desktop notifications" alert while showing others.
+- ~Hide all~: Hide all types of alerts.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Option Select (Dropdown)                                                                                 |
+| Default | ~Show all~                                                                                               |
+| Options | ~Show all~ @@html:<code>@@Hide "Allow notifications"@@html:</code>@@ ~Hide all~                          |
+
+*** Consistent drawer headers
+Shows a thinner, unified height header in all drawers.
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~On~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | under maintenance |
+
+*** Thin scrollbars in Firefox
+Displays thin scrollbars, similar to the ones in the Chromium-based browsers.
+- Only applies to Firefox-based browsers.
+- Works on [[https://caniuse.com/#feat=mdn-css_properties_scrollbar-width][Firefox 64 and up]]
+  [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~On~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72622519-0a389700-394c-11ea-84c1-ae843838d722.gif]] |
+
+*** Rounded corners for menus
+Defines the ~border-radius~ of the chat window and context menus.
+  - Does not apply to [[#fullscreen-mode][fullscreen mode]] and the input fields.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                                               |
+| Default | ~4px~                                                                                                    |
+| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72614116-1c113e80-393a-11ea-8ccb-aed7f8549837.gif]] |
+
+*** Rounded corners for input fields
+Defines the ~border-radius~ of the input areas.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Text Input                                                                                               |
+| Default | ~4px~                                                                                                    |
+| Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72614193-4e22a080-393a-11ea-8514-3cc18694c945.gif]] |
+
+*** Rounded corners for avatars
+Defines the ~border-radius~ of the avatars.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Range Input (Slider)                                                                                     |
+| Default | ~50%~                                                                                                    |
+| Range   | Between ~0%~ to ~50%~                                                                                    |
+| Preview | [[https://user-images.githubusercontent.com/20738487/74605188-623ef680-50ce-11ea-8122-86ea667085ed.gif]] |
 
 *** App background image
 Allows you to choose a custom app background between:
@@ -227,7 +258,8 @@ Allows you to choose a custom app background between:
 **** App background image link
 Defines the background image URL of the app in the format of ~url('[URL]')~.
 - Designed for use with the ~Custom~ option.
-- Do not use high-resolution images, otherwise you might experience performance issues.
+- Do not use high-resolution images, otherwise you might experience performance
+  issues.
 
 | Setting | Description                                                                                      |
 |---------+--------------------------------------------------------------------------------------------------|
@@ -235,7 +267,8 @@ Defines the background image URL of the app in the format of ~url('[URL]')~.
 | Default | ~url('https://images.unsplash.com/photo-1434569117012-ce134ee1a088?fit=crop&w=1280&h=720&q=80')~ |
 | Example | ~url('http://www.website.com/image.jpg')~                                                        |
 
-*NOTE:* For your convenience, you can use [[https://docs.imgix.com/apis/url/size][imgix documentation]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
+*NOTE:* For your convenience, you can use [[https://docs.imgix.com/apis/url/size][imgix documentation]]
+        [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
 
 **** App background image opacity
 Defines the opacity percentage of the application background image.
@@ -309,37 +342,139 @@ Defines if/how the application background image will be repeated.
 | Default | ~no-repeat~                                                                    |
 | Example | ~repeat~ ~repeat-x~ ~repeat-y~ ~no-repeat~ ~space~ ~round~ ~initial~ ~inherit~ |
 
-*** Thin scrollbars in Firefox
-Use thin scrollbars, similar to the ones in the Chromium-based browsers.
-- Only applies to Firefox-based browsers.
-- Works on [[https://caniuse.com/#feat=mdn-css_properties_scrollbar-width][Firefox 64 and up]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]].
+#+BEGIN_COMMENT
+// Currently not maintained
+
+*** Screenshot mode
+Shows a skeleton screen which is a version of the UI that mimics the page’s
+layout by showing its elements in a shape
+similar to the actual content (same as the preview image).
+- Recommended for bug-reports and for user-submitted previews.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                    |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/82749952-69545f80-9db5-11ea-80b1-530e72fbaac9.jpg]] |
+#+END_COMMENT
+
+*[[#table-of-contents][⬆ back to top]]*
+
+** Chat settings
+This section refers to settings that affect conversations with contacts and groups.
+
+*** Message tails
+Allows you to choose the message tail style:
+- ~Default~: default message tails
+- ~Facebook~: Facebook chat-style unified rounded messages
+- ~Minimal~: sharp corner tails
+- ~Rounded~: no tails
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Option Select (Dropdown)                                                                                 |
+| Default | ~Default~                                                                                                |
+| Options | ~Default~ ~Facebook~ ~Minimal~ ~Rounded~                                                                 |
+| Preview | [[https://user-images.githubusercontent.com/20738487/82749987-c51ee880-9db5-11ea-9ea0-66a984c9895d.gif]] |
+
+**** Facebook tail style
+This section refers to settings related to the Facebook chat-style unified
+rounded messages.
+- These settings work only when both the style chosen for
+  [[#message-tails][message tails]] is ~Facebook~ and RTL options are enabled.
+
+***** Collapse messages for Facebook tail style
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72622519-0a389700-394c-11ea-84c1-ae843838d722.gif]] |
+| Preview | under maintenance |
 
-*** Screenshot mode
-Shows a skeleton screen which is a version of the UI that mimics the page’s layout by showing its elements in a shape similar to the actual content (same as the preview image).
-- Recommended for bug-reports and for user-submitted previews.
+***** Decrease height of big emojis for Facebook tail style
+Hides timestamps for all messages except the very last one in each message group.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Checkbox (Toggle Switch)                                                                                 |
-| Default | ~Off~                                                                                                     |
+| Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/82749952-69545f80-9db5-11ea-80b1-530e72fbaac9.jpg]] |
+| Preview | under maintenance |
 
-*[[#table-of-contents][⬆ back to top]]*
+*** Incoming message bubble
+This section refers to settings that affect the messages received from others.
 
-** Chat settings
-This section refers to settings that affect conversations with contacts and
-groups (left and right pane of the chat area).
+**** Override incoming message bubble color
+Overrides the default color generator, which enables the option
+[[#incoming-message-bubble-color][to use a custom bubble color]].
+
+| Setting | Description              |
+|---------+--------------------------|
+| Type    | Checkbox (Toggle Switch) |
+| Default | ~Off~                    |
+| Options | ~On~ ~Off~               |
+
+**** Incoming message bubble color
+Defines the color of the messages received from others.
+- Enabled by the
+  [[#override-incoming-message-bubble-color][override incoming message bubble color]] option.
+
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | ~#383d46~                                                                                                |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
+| Preview       | [[https://user-images.githubusercontent.com/20738487/72627415-24c33e00-3955-11ea-8a7c-a116ca7cf941.gif]] |
+
+**** Swap sides for incoming message bubbles
+Defines the side on which other people's messages appear.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                    |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72620378-d6f40900-3947-11ea-8109-649b50e6b620.gif]] |
+
+*** Outgoing message bubbles
+This section refers to settings that affect the messages sent by you.
+
+**** Override outgoing message bubble color
+Overrides the default color generator, which enables the option
+[[#outgoing-message-bubble-color][to use a custom bubble color]].
+
+| Setting | Description              |
+|---------+--------------------------|
+| Type    | Checkbox (Toggle Switch) |
+| Default | ~Off~                    |
+| Options | ~On~ ~Off~               |
+
+**** Outgoing message bubble color
+Defines the color of the messages sent by you.
+- Enabled by the
+  [[#override-outgoing-message-bubble-color][override outgoing message bubble color]] option.
+
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | ~#2f343d~                                                                                                |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
+| Preview       | [[https://user-images.githubusercontent.com/20738487/72627416-24c33e00-3955-11ea-8abf-a429e1135b02.gif]] |
+
+**** Swap sides for outgoing message bubbles
+Defines the side on which your messages appear.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                    |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/72620381-d78c9f80-3947-11ea-8a70-396d45ca0453.gif]] |
 
 *** Blurred contacts/groups
-Blur the contacts in the left pane by default.
+Blur the contacts/groups in the left drawer by default.
 - Hovering your mouse over a contact/group will undo its blurred state.
 - Active chat of a contact/group will remain unblurred all the time.
 
@@ -383,72 +518,38 @@ Defines the minimum ~mouseleave~ time for the blurred state to come back.
 
 *NOTE:* ~s~ = seconds; ~ms~ = milliseconds; ~0s~ = no delay
 
-*** Message tails
-Allows you to choose the message tail style:
-- ~Default~: default message tails
-- ~Facebook~: Facebook chat-style unified rounded messages
-- ~Minimal~: sharp corner tails
-- ~Rounded~: no tails
+*** Right-to-left syntax
+This section refers to settings that affect and fix the visuals of messages
+containing right-to-left, top-to-bottom languages.
+
+**** Remove empty message header
+Removes the ~invisible-space~ class from messages containing RTL content.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Option Select (Dropdown)                                                                                 |
-| Default | ~Default~                                                                                                |
-| Options | ~Default~ ~Facebook~ ~Minimal~ ~Rounded~                                                                 |
-| Preview | [[https://user-images.githubusercontent.com/20738487/82749987-c51ee880-9db5-11ea-9ea0-66a984c9895d.gif]] |
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                    |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | under maintenance |
 
-*** Left message bubble
-This section refers to settings that affect the messages received from others.
-
-**** Left message bubble position
-Defines the side on which other people's messages appear.
-
-| Setting | Description                                                                                              |
-|---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Option Select (Dropdown)                                                                                 |
-| Default | ~Left Side~                                                                                              |
-| Options | ~Left Side~ ~Right Side~                                                                                 |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72620378-d6f40900-3947-11ea-8109-649b50e6b620.gif]] |
-
-**** Left message bubble background-color
-Defines the color of the messages received from others.
-
-| Setting       | Description                                                                                              |
-|---------------+----------------------------------------------------------------------------------------------------------|
-| Type          | Color Swatch                                                                                             |
-| Default (HEX) | ~#383d46~                                                                                                |
-| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
-| Preview       | [[https://user-images.githubusercontent.com/20738487/72627415-24c33e00-3955-11ea-8a7c-a116ca7cf941.gif]] |
-
-*** Right message bubble
-This section refers to settings that affect the messages sent by you.
-
-**** Right message bubble position
-Defines the side on which your messages appear.
+**** Fix formatting for message content
+Fixes [[https://faq.whatsapp.com/general/chats/how-to-format-your-messages][text formatting]]
+[[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+from messages containing RTL content.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Option Select (Dropdown)                                                                                 |
-| Default | ~Right Side~                                                                                             |
-| Options | ~Left Side~ ~Right Side~                                                                                 |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72620381-d78c9f80-3947-11ea-8a70-396d45ca0453.gif]] |
-
-**** Right message bubble background-color
-Defines the color of the messages sent by you.
-
-| Setting       | Description                                                                                              |
-|---------------+----------------------------------------------------------------------------------------------------------|
-| Type          | Color Swatch                                                                                             |
-| Default (HEX) | ~#2f343d~                                                                                                |
-| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
-| Preview       | [[https://user-images.githubusercontent.com/20738487/72627416-24c33e00-3955-11ea-8abf-a429e1135b02.gif]] |
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~Off~                                                                                                    |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | under maintenance |
 
 *** Chat background image
-Allows you to choose whether to show a custom chat background and how it will look.
+Allows you to choose whether to show a custom chat background and how
+it will look.
 
 **** Show chat background image
-Show/hide the chat background image.
-- The color beneath the image is the primary color.
+Shows the chat background image.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
@@ -516,7 +617,8 @@ This section refers to settings that affect the emojis in various menus.
 
 #+BEGIN_COMMENT
 **** Transparent emojis
-Defines whether to use transparent emoji background images from [[https://github.com/vednoc/wae][vednoc/wae]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+Defines whether to use transparent emoji background images from
+[[https://github.com/vednoc/wae][vednoc/wae]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
 repository or stick to the default opaque images with white backgrounds.
 
 | Setting | Description                                                                                              |
@@ -542,14 +644,19 @@ Defines the default opacity percentage of the emoji images.
 This section refers to settings that affect the colors of the application.
 
 *REMINDER:* For further reading on the subject of the ~color swatch~ type,
-please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup][colorpicker popup]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] page on Stylus wiki.
+please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker-popup][colorpicker popup]]
+[[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
+page on Stylus wiki.
 
 *** Color-scheme
 Allows you to choose between various predefined colors:
 
 - ~Dark blue~: hard-coded old (v1) color-scheme
 - ~Dark gray~: hard-coded new (v2) color-scheme
-- ~Custom colors~: choose your own colors
+- ~Custom colors~: choose your own colors, using an automated color shades generator
+  using 3 base colors: [[#base-background-color][Background]], [[#base-foreground-color][Foreground]],
+  and [[#base-accent-color][Accent]] colors.
+ - The default base colors fits the original ~Dark blue~ theme.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
@@ -558,24 +665,17 @@ Allows you to choose between various predefined colors:
 | Options | ~Dark Blue (v1)~ ~Dark Gray (v2)~ ~Custom Colors~                                                        |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72624621-f8f18980-394f-11ea-9d7e-ab16aa46720c.gif]] |
 
-*** Group colors
-Allows you to choose between using the default colors of WhatsApp Web or the theme's colors for the group contacts.
+**** Base background color
+Used as a base background-color for the entire application windows, including menus, drawers,
+active items, borders et cetera.
 
-| Setting | Description                                                                                              |
-|---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Checkbox (Toggle Switch)                                                                                 |
-| Default | ~On~                                                                                                     |
-| Options | ~On~ ~Off~                                                                                               |
+**** Base foreground color
+Used as a base for text colors.
 
-*** Custom colors
-- ~Primary background~: used as a base background-color
-- ~Highlight background~: used to highlight menus, panes, et cetera
-- ~Secondary background~: used to highlight active items, borders, et cetera
-- ~Primary foreground~: used as a base for text color
-- ~Secondary foreground~: used for muted text elements
-- ~Accent color~: used to show things of importance
-- ~Light shadows~: used in places where slight shadows make a difference
-- ~Heavy shadows~: used in places where a clear distinction is needed
-- ~Tertiary colors~: used for various small elements
+**** Base accent color
+Used to show things of importance.
+
+**** Tertiary colors
+Used for various small elements.
 
 *[[#table-of-contents][⬆ back to top]]*
