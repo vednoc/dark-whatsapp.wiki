@@ -59,8 +59,7 @@
       - [[#default-opacity][Default opacity]]
   - [[#color-settings][Color settings]]
     - [[#color-scheme][Color-scheme]]
-    - [[#group-colors][Group colors]]
-    - [[#custom-colors][Custom colors]]
+    - [[#tertiary-colors][Tertiary colors]]
 
 ** How do I customize UserStyle?
 1. Click on the Stylus extension icon to open the popup on the current page.
@@ -130,7 +129,7 @@ Maximize the chat area by removing all the whitespace.
 | Preview | [[https://user-images.githubusercontent.com/20738487/72614882-10bf1280-393c-11ea-9938-641d5b3acbe6.gif]] |
 
 *** Compact mode
-Implement a hacky solution for responsive design a.k.a compact mode.
+Implement a /hacky/ solution for responsive design, a.k.a 'compact mode'.
 - Hover over the left drawer for it to expand.
 
 | Setting | Description                                                                                              |
@@ -184,6 +183,7 @@ on the right drawer:
 | Type    | Option Select (Dropdown)                                                                                 |
 | Default | ~Show all~                                                                                               |
 | Options | ~Show all~ @@html:<code>@@Hide "Allow notifications"@@html:</code>@@ ~Hide all~                          |
+| Preview | [[https://user-images.githubusercontent.com/20738487/89737775-80355480-da7c-11ea-818b-7593f94c305d.png]] |
 
 *** Consistent drawer headers
 Shows a thinner, unified height header in all drawers.
@@ -192,7 +192,7 @@ Shows a thinner, unified height header in all drawers.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | under maintenance |
+| Preview | 🚧 under maintenance |
 
 *** Thin scrollbars in Firefox
 Displays thin scrollbars, similar to the ones in the Chromium-based browsers.
@@ -239,8 +239,8 @@ Defines the ~border-radius~ of the avatars.
 | Preview | [[https://user-images.githubusercontent.com/20738487/74605188-623ef680-50ce-11ea-8122-86ea667085ed.gif]] |
 
 *** App background image
-Allows you to choose a custom app background between:
-- ~Theme image~: Theme background image with fixed blur values (12px/6px/0px)
+Allows you to choose an app background between:
+- ~Theme image~: Theme background image with fixed blur values (0px/6px/12px)
   - Improves performance and loading times instead of using [[#app-background-image-blur-size][background image blur size]]
 - ~Custom~: Custom background image
 - ~Default~: Hard-coded two-color background
@@ -367,7 +367,7 @@ This section refers to settings that affect conversations with contacts and grou
 *** Message tails
 Allows you to choose the message tail style:
 - ~Default~: default message tails
-- ~Facebook~: Facebook chat-style unified rounded messages
+- ~Facebook~: Facebook chat-style unified rounded message tails
 - ~Minimal~: sharp corner tails
 - ~Rounded~: no tails
 
@@ -385,23 +385,24 @@ rounded messages.
   [[#message-tails][message tails]] is ~Facebook~ and RTL options are enabled.
 
 ***** Collapse messages for Facebook tail style
+Hides timestamps for all messages except the very last one in each message group.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | under maintenance |
+| Preview | 🚧 under maintenance |
 
 ***** Decrease height of big emojis for Facebook tail style
-Hides timestamps for all messages except the very last one in each message group.
+Shows a unified size of emojis so that they appear the same in all cases.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | under maintenance |
+| Preview | 🚧 under maintenance |
 
 *** Incoming message bubble
 This section refers to settings that affect the messages received from others.
@@ -530,7 +531,7 @@ Removes the ~invisible-space~ class from messages containing RTL content.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | under maintenance |
+| Preview | 🚧 under maintenance |
 
 **** Fix formatting for message content
 Fixes [[https://faq.whatsapp.com/general/chats/how-to-format-your-messages][text formatting]]
@@ -542,7 +543,7 @@ from messages containing RTL content.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | under maintenance |
+| Preview | 🚧 under maintenance |
 
 *** Chat background image
 Allows you to choose whether to show a custom chat background and how
@@ -651,11 +652,13 @@ page on Stylus wiki.
 *** Color-scheme
 Allows you to choose between various predefined colors:
 
-- ~Dark blue~: hard-coded old (v1) color-scheme
-- ~Dark gray~: hard-coded new (v2) color-scheme
+- ~Dark blue~: hard-coded (v1) color-scheme
+- ~Dark gray~: hard-coded (v2) color-scheme
 - ~Custom colors~: choose your own colors, using an automated color shades generator
   using 3 base colors: [[#base-background-color][Background]], [[#base-foreground-color][Foreground]],
   and [[#base-accent-color][Accent]] colors.
+ - This option uses the base color to create a 5-tones palette of the base color
+   for use in different areas of the application.
  - The default base colors fits the original ~Dark blue~ theme.
 
 | Setting | Description                                                                                              |
@@ -668,14 +671,34 @@ Allows you to choose between various predefined colors:
 **** Base background color
 Used as a base background-color for the entire application windows, including menus, drawers,
 active items, borders et cetera.
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | ~#1f232a~                                                                                                |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
 
 **** Base foreground color
 Used as a base for text colors.
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | ~#eeeeee~                                                                                                |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
 
 **** Base accent color
 Used to show things of importance.
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | ~#7289da~                                                                                                |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
 
-**** Tertiary colors
+*** Tertiary colors
 Used for various small elements.
+| Setting       | Description                                                                                              |
+|---------------+----------------------------------------------------------------------------------------------------------|
+| Type          | Color Swatch                                                                                             |
+| Default (HEX) | Variant                                                                                                  |
+| Example       | ~rgb(0,0,0,1.0)~ ~hsla(0,0%,0%,1.0)~ ~#000000~                                                           |
 
 *[[#table-of-contents][⬆ back to top]]*
