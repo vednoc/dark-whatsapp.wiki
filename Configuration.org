@@ -1,7 +1,7 @@
 #+TITLE: Configuring Dark-WhatsApp
 #+STARTUP: nofold
 *NOTE:* This page is updated only when [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changes]] are applied to the configuration settings.
-- Last update: Dark-WhatsApp ~v3.0.0-rc.2~.
+- Last update: Dark-WhatsApp ~v3.0.0-rc.5~.
 ** Table of Contents :TOC_5:
   - [[#how-do-i-customize-userstyle][How do I customize UserStyle?]]
   - [[#global-settings][Global settings]]
@@ -29,9 +29,7 @@
       - [[#app-background-image-repeat][Repeat]]
   - [[#chat-settings][Chat settings]]
     - [[#message-tails][Message tails]]
-      - [[#facebook-tail-style][Facebook tail style]]
-        - [[#collapse-messages-for-facebook-tail-style][Collapse messages]]
-        - [[#decrease-height-of-big-emojis-for-facebook-tail-style][Decrease height of big emojis]]
+      - [[#collapse-messages-for-facebook-tail-style][Collapse messages for Facebook tail style]]
     - [[#incoming-message-bubble][Incoming message bubble]]
       - [[#override-incoming-message-bubble-color][Override deafult color]]
       - [[#incoming-message-bubble-color][Color]]
@@ -57,6 +55,7 @@
       - [[#chat-background-image-repeat][Repeat]]
     - [[#emojis][Emojis]]
       - [[#default-opacity][Default opacity]]
+      - [[#Reduce-big-emoji-size][Reduce big emoji size]]
   - [[#color-settings][Color settings]]
     - [[#color-scheme][Color-scheme]]
     - [[#tertiary-colors][Tertiary colors]]
@@ -378,29 +377,15 @@ Allows you to choose the message tail style:
 | Options | ~Default~ ~Facebook~ ~Minimal~ ~Rounded~                                                                 |
 | Preview | [[https://user-images.githubusercontent.com/20738487/82749987-c51ee880-9db5-11ea-9ea0-66a984c9895d.gif]] |
 
-**** Facebook tail style
-This section refers to settings related to the Facebook chat-style unified
-rounded messages.
-- These settings work only when both the style chosen for
-  [[#message-tails][message tails]] is ~Facebook~ and RTL options are enabled.
-
-***** Collapse messages for Facebook tail style
+**** Collapse messages for Facebook tail style
 Hides timestamps for all messages except the very last one in each message group.
+- Works only when both the style chosen for
+  [[#message-tails][message tails]] is ~Facebook~ and RTL options are enabled.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
-| Options | ~On~ ~Off~                                                                                               |
-| Preview | 🚧 under maintenance |
-
-***** Decrease height of big emojis for Facebook tail style
-Shows a unified size of emojis so that they appear the same in all cases.
-
-| Setting | Description                                                                                              |
-|---------+----------------------------------------------------------------------------------------------------------|
-| Type    | Checkbox (Toggle Switch)                                                                                 |
-| Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | 🚧 under maintenance |
 
@@ -614,7 +599,7 @@ Defines if/how the chat background image will be repeated.
 | Example | ~repeat~ ~repeat-x~ ~repeat-y~ ~no-repeat~ ~space~ ~round~ ~initial~ ~inherit~ |
 
 *** Emojis
-This section refers to settings that affect the emojis in various menus.
+This section refers to settings that affect the emojis in various places.
 
 #+BEGIN_COMMENT
 **** Transparent emojis
@@ -639,6 +624,16 @@ Defines the default opacity percentage of the emoji images.
 | Default | ~0.8~                |
 | Range   | Between ~0~ to ~1~   |
 
+**** Reduce big emoji size
+Shows a unified size of emojis so that they appear the same in all cases.
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Option Select (Dropdown)                                                                                 |
+| Default | ~Default~                                                                                                |
+| Options | ~Default~ ~Medium~ ~Normal~ ~Small~                                                                      |
+| Preview | 🚧 under maintenance |
+
 *[[#table-of-contents][⬆ back to top]]*
 
 ** Color settings
@@ -655,7 +650,7 @@ Allows you to choose between various predefined colors:
 - ~Dark blue~: hard-coded (v1) color-scheme
 - ~Dark gray~: hard-coded (v2) color-scheme
 - ~Custom colors~: choose your own colors, using an automated color shades generator
-  using 3 base colors: [[#base-background-color][Background]], [[#base-foreground-color][Foreground]],
+  consisting of 3 base colors: [[#base-background-color][Background]], [[#base-foreground-color][Foreground]],
   and [[#base-accent-color][Accent]] colors.
  - This option uses the base color to create a 5-tones palette of the base color
    for use in different areas of the application.
