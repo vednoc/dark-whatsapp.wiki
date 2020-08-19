@@ -1,7 +1,7 @@
 #+TITLE: Configuring Dark-WhatsApp
 #+STARTUP: nofold
 *NOTE:* This page is updated only when [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changes]] are applied to the configuration settings.
-- Last update: Dark-WhatsApp ~v3.0.0-rc.5~.
+- Last update: Dark-WhatsApp ~v3.0.0-rc.6~.
 ** Table of Contents :TOC_5:
   - [[#how-do-i-customize-userstyle][How do I customize UserStyle?]]
   - [[#global-settings][Global settings]]
@@ -14,7 +14,6 @@
       - [[#compact-mode-hover-off-delay][Hover-off delay]]
     - [[#alerts][Alerts]]
     - [[#consistent-drawer-headers][Consistent drawer headers]]
-    - [[#thin-scrollbars-in-firefox][Thin scrollbars in Firefox]]
     - [[#rounded-corners-for-menus][Rounded corners for menus]]
     - [[#rounded-corners-for-input-fields][Rounded corners for input fields]]
     - [[#rounded-corners-for-avatars][Rounded corners for avatars]]
@@ -125,7 +124,7 @@ Maximize the chat area by removing all the whitespace.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614882-10bf1280-393c-11ea-9938-641d5b3acbe6.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90671952-1415d600-e25e-11ea-8e5b-0f37f8d5b975.gif]] |
 
 *** Compact mode
 Implement a /hacky/ solution for responsive design, a.k.a 'compact mode'.
@@ -136,7 +135,7 @@ Implement a /hacky/ solution for responsive design, a.k.a 'compact mode'.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614359-c5f0cb00-393a-11ea-8f22-b4447d3a3978.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672875-7ae7bf00-e25f-11ea-873c-815ed888eeb0.gif]] |
 
 **** Compact mode breakpoint
 Defines the maximum window width in which compact mode will be active.
@@ -191,7 +190,10 @@ Shows a thinner, unified height header in all drawers.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | 🚧 under maintenance |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90671989-20019800-e25e-11ea-927f-229daff02e00.gif]] |
+
+#+BEGIN_COMMENT
+// Currently not maintained
 
 *** Thin scrollbars in Firefox
 Displays thin scrollbars, similar to the ones in the Chromium-based browsers.
@@ -205,6 +207,7 @@ Displays thin scrollbars, similar to the ones in the Chromium-based browsers.
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72622519-0a389700-394c-11ea-84c1-ae843838d722.gif]] |
+#+END_COMMENT
 
 *** Rounded corners for menus
 Defines the ~border-radius~ of the chat window and context menus.
@@ -215,7 +218,7 @@ Defines the ~border-radius~ of the chat window and context menus.
 | Type    | Text Input                                                                                               |
 | Default | ~4px~                                                                                                    |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614116-1c113e80-393a-11ea-8ccb-aed7f8549837.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672143-5a6b3500-e25e-11ea-8f37-a290b7772230.gif]] |
 
 *** Rounded corners for input fields
 Defines the ~border-radius~ of the input areas.
@@ -235,7 +238,7 @@ Defines the ~border-radius~ of the avatars.
 | Type    | Range Input (Slider)                                                                                     |
 | Default | ~50%~                                                                                                    |
 | Range   | Between ~0%~ to ~50%~                                                                                    |
-| Preview | [[https://user-images.githubusercontent.com/20738487/74605188-623ef680-50ce-11ea-8122-86ea667085ed.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672184-6c4cd800-e25e-11ea-9ded-8334651c7b02.gif]] |
 
 *** App background image
 Allows you to choose an app background between:
@@ -252,7 +255,7 @@ Allows you to choose an app background between:
 | Type    | Option Select (Dropdown)                                                                                 |
 | Default | ~Theme 12px blur~                                                                                        |
 | Options | ~Theme 12px blur~ ~Theme 6px blur~ ~Theme without blur~ ~Custom~ ~Default~ ~None~                        |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614409-e3be3000-393a-11ea-8fe4-58b5001a6191.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672294-93a3a500-e25e-11ea-89d2-bce91029e27b.gif]] |
 
 **** App background image link
 Defines the background image URL of the app in the format of ~url('[URL]')~.
@@ -469,7 +472,7 @@ Blur the contacts/groups in the left drawer by default.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72616106-dd31b780-393e-11ea-810f-9c0f8b42f207.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672871-7a4f2880-e25f-11ea-9199-a007b31d6e33.gif]] |
 
 *** Blurred images/videos/gifs
 View the images/videos/gifs in the chat as blurred.
@@ -480,7 +483,7 @@ View the images/videos/gifs in the chat as blurred.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72616224-1ec26280-393f-11ea-9325-e549fc8749eb.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672877-7c18ec00-e25f-11ea-93d2-e70836071f5e.gif]] |
 
 **** Blurred images/videos/gifs hover-on delay
 Defines the minimum ~mouseenter~ time to undo its blurred state.
@@ -516,19 +519,18 @@ Removes the ~invisible-space~ class from messages containing RTL content.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | 🚧 under maintenance |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672318-9dc5a380-e25e-11ea-99af-28bb91a81f9d.gif]] |
 
 **** Fix formatting for message content
 Fixes [[https://faq.whatsapp.com/general/chats/how-to-format-your-messages][text formatting]]
 [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]
-from messages containing RTL content.
+for messages containing RTL content.
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~Off~                                                                                                    |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | 🚧 under maintenance |
 
 *** Chat background image
 Allows you to choose whether to show a custom chat background and how
@@ -632,7 +634,7 @@ Shows a unified size of emojis so that they appear the same in all cases.
 | Type    | Option Select (Dropdown)                                                                                 |
 | Default | ~Default~                                                                                                |
 | Options | ~Default~ ~Medium~ ~Normal~ ~Small~                                                                      |
-| Preview | 🚧 under maintenance |
+| Preview | [[https://user-images.githubusercontent.com/20738487/90672362-b0d87380-e25e-11ea-9d71-7f1072dff7aa.gif]] |
 
 *[[#table-of-contents][⬆ back to top]]*
 
