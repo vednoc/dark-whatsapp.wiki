@@ -647,22 +647,22 @@ please visit [[https://github.com/openstyles/stylus/wiki/Colorpicker#colorpicker
 page on Stylus wiki.
 
 *** Color-scheme
-Allows you to choose between various predefined colors:
+Allows you to choose between the following predefined colors:
 
 - ~Dark blue~: hard-coded (v1) color-scheme
 - ~Dark gray~: hard-coded (v2) color-scheme
-- ~Custom colors~: choose your own colors, using an automated color shades generator
-  consisting of 3 base colors: [[#base-background-color][Background]], [[#base-foreground-color][Foreground]],
-  and [[#base-accent-color][Accent]] colors.
- - This option uses the base color to create a 5-tones palette of the base color
-   for use in different areas of the application.
- - The default base colors fits the original ~Dark blue~ theme.
+- ~Custom colors~: make your own color-scheme
+  - Customize base [[#base-background-color][Background]], [[#base-foreground-color][Foreground]], and [[#base-accent-color][Accent]] colors
+  - 5 extra tones for all base colors will be procedurally generated for use in
+    different areas of the app
+  - The default base colors are the same ones from ~Dark blue~ color-scheme
+
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
 | Type    | Option Select (Dropdown)                                                                                 |
-| Default | ~Dark Blue (v1)~                                                                                         |
-| Options | ~Dark Blue (v1)~ ~Dark Gray (v2)~ ~Custom Colors~                                                        |
+| Default | ~Custom colors~                                                                                          |
+| Options | ~Dark blue (v1)~ ~Dark gray (v2)~ ~Custom colors~                                                        |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72624621-f8f18980-394f-11ea-9d7e-ab16aa46720c.gif]] |
 
 **** Base background color
