@@ -181,7 +181,7 @@ on the right drawer:
 | Type    | Option Select (Dropdown)                                                                                 |
 | Default | ~Show all~                                                                                               |
 | Options | ~Show all~ @@html:<code>@@Hide "Allow notifications"@@html:</code>@@ ~Hide all~                          |
-| Preview | [[https://user-images.githubusercontent.com/20738487/89737775-80355480-da7c-11ea-818b-7593f94c305d.png]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/91333643-83e40d80-e7d6-11ea-9281-1c93a27270e8.gif]] |
 
 *** Consistent drawer headers
 Shows a thinner, unified height header in all drawers.
@@ -190,7 +190,7 @@ Shows a thinner, unified height header in all drawers.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/90671989-20019800-e25e-11ea-927f-229daff02e00.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/91333648-847ca400-e7d6-11ea-98f0-4ff576bfcf13.gif]] |
 
 #+BEGIN_COMMENT
 // Currently not maintained
@@ -228,7 +228,7 @@ Defines the ~border-radius~ of the input areas.
 | Type    | Text Input                                                                                               |
 | Default | ~4px~                                                                                                    |
 | Example | ~12pt~ ~16px~ ~1em~ ~1rem~ ~1%~                                                                          |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72614193-4e22a080-393a-11ea-8514-3cc18694c945.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/91333649-847ca400-e7d6-11ea-8988-d9d69ff0e4cd.gif]] |
 
 *** Rounded corners for avatars
 Defines the ~border-radius~ of the avatars.
@@ -390,7 +390,7 @@ Hides timestamps for all messages except the very last one in each message group
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | 🚧 under maintenance |
+| Preview | [[https://user-images.githubusercontent.com/20738487/91333650-85153a80-e7d6-11ea-824c-b169ab0fb0f1.gif]] |
 
 *** Incoming message bubble
 This section refers to settings that affect the messages received from others.
@@ -544,7 +544,7 @@ Shows the chat background image.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72620383-d8253600-3947-11ea-8bc2-5b8c1068015e.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/91333653-85153a80-e7d6-11ea-869d-b32c1fbab996.gif]] |
 
 **** Chat background image link
 Defines the chat background image URL in the format of ~url('[URL]')~.
@@ -663,7 +663,7 @@ Allows you to choose between the following predefined colors:
 | Type    | Option Select (Dropdown)                                                                                 |
 | Default | ~Custom colors~                                                                                          |
 | Options | ~Dark blue (v1)~ ~Dark gray (v2)~ ~Custom colors~                                                        |
-| Preview | [[https://user-images.githubusercontent.com/20738487/72624621-f8f18980-394f-11ea-9d7e-ab16aa46720c.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/91334461-acb8d280-e7d7-11ea-9309-79ccf996bc3b.gif]] |
 
 **** Base background color
 Used as a base background-color for the entire application windows, including menus, drawers,
