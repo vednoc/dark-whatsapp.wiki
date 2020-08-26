@@ -33,7 +33,7 @@
       - [[#override-incoming-message-bubble-color][Override deafult color]]
       - [[#incoming-message-bubble-color][Color]]
       - [[#swap-sides-for-incoming-message-bubbles][Position]]
-    - [[#outgoing-message-bubbles][Outgoing message bubbles]]
+    - [[#outgoing-message-bubble][Outgoing message bubble]]
       - [[#override-outgoing-message-bubble-color][Override deafult color]]
       - [[#outgoing-message-bubble-color][Color]]
       - [[#swap-sides-for-outgoing-message-bubbles][Position]]
@@ -127,7 +127,7 @@ Maximize the chat area by removing all the whitespace.
 | Preview | [[https://user-images.githubusercontent.com/20738487/90671952-1415d600-e25e-11ea-8e5b-0f37f8d5b975.gif]] |
 
 *** Compact mode
-Implement a /hacky/ solution for responsive design, a.k.a 'compact mode'.
+Implement a /hacky/ solution that shrinks the left drawer for responsive design, a.k.a 'compact mode'.
 - Hover over the left drawer for it to expand.
 
 | Setting | Description                                                                                              |
@@ -172,8 +172,8 @@ Defines the minimum ~mouseleave~ time for the left drawer to shrink.
 Allows you to choose the notifications that will appear at the top of the app
 on the right drawer:
 - ~Show all~: Show all types of alerts.
-- @@html:<code>@@Hide "Allow notifications"@@html:</code>@@: Hide "Turn on
-  desktop notifications" alert while showing others.
+- @@html:<code>@@Hide "Allow notifications"@@html:</code>@@: Hide "Get notified
+  of new messages" alert while showing others.
 - ~Hide all~: Hide all types of alerts.
 
 | Setting | Description                                                                                              |
@@ -427,7 +427,7 @@ Defines the side on which other people's messages appear.
 | Options | ~On~ ~Off~                                                                                               |
 | Preview | [[https://user-images.githubusercontent.com/20738487/72620378-d6f40900-3947-11ea-8109-649b50e6b620.gif]] |
 
-*** Outgoing message bubbles
+*** Outgoing message bubble
 This section refers to settings that affect the messages sent by you.
 
 **** Override outgoing message bubble color
@@ -544,7 +544,7 @@ Shows the chat background image.
 | Type    | Checkbox (Toggle Switch)                                                                                 |
 | Default | ~On~                                                                                                     |
 | Options | ~On~ ~Off~                                                                                               |
-| Preview | [[https://user-images.githubusercontent.com/20738487/91333653-85153a80-e7d6-11ea-869d-b32c1fbab996.gif]] |
+| Preview | [[https://user-images.githubusercontent.com/20738487/91334644-f0abd780-e7d7-11ea-988c-c9509433a87e.gif]] |
 
 **** Chat background image link
 Defines the chat background image URL in the format of ~url('[URL]')~.
@@ -627,7 +627,8 @@ Defines the default opacity percentage of the emoji images.
 | Range   | Between ~0~ to ~1~   |
 
 **** Reduce big emoji size
-Shows a unified size of emojis so that they appear the same in all cases.
+Shows a unified size of emojis so that they appear the same in all cases
+(messages consisting of 1, 2, or 3 emojis).
 
 | Setting | Description                                                                                              |
 |---------+----------------------------------------------------------------------------------------------------------|
