@@ -14,7 +14,7 @@
       - [[#is-it-only-used-as-a-dark-theme][Is it only used as a dark theme?]]
   - *How to*
     - [[#how-to-install-the-usercss][How to install the UserCSS?]]
-    - [[#how-to-convert-stylus-lang-to-css][How to convert stylus-lang to CSS?]]
+    - [[#how-to-compile-stylus-lang-to-css][How to compile Stylus-lang to CSS?]]
   - *Issues*
     - [[#why-cant-i-see-the-customization-options][Why can't I see the customization options?]]
     - [[#why-cant-i-click-on-the-link-under-keep-your-phone-connected][Why can't I click on the link under "Keep your phone connected"?]]
@@ -68,9 +68,39 @@ If you are not using another third-party extension or want to use the theme for 
 ** How to install the UserCSS?
 See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation page]].
 
-** How to convert stylus-lang to CSS?
-1. You need to have [[https://nodejs.org/][Node.js]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and [[https://www.npmjs.com/][NPM]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (or [[https://yarnpkg.com/][Yarn]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]) installed in order to get the [[https://github.com/stylus/stylus][stylus-lang]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] package.
-2. Clone this repository and replace the entire ~UserStyle~ metadata block in ~wa.user.styl~ like so:
+** How to compile Stylus-lang to CSS?
+1. You need to have [[https://nodejs.org/][Node.js]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] and [[https://www.npmjs.com/][NPM]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (or [[https://yarnpkg.com/][Yarn]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]) installed in order to get the [[https://github.com/stylus/stylus][stylus-lang]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] package. You will also need a POSIX =sh= compliant shell; in most cases =bash= will do.
+2. Edit the UserCSS options found in the [[https://github.com/vednoc/dark-whatsapp/blob/master/metadata.styl][metadata.styl]] file.
+2. Navigate to ~dark-whatsapp~ directory in your shell. The following is the output of a =Bash= shell:
+   ```shell
+   $ pwd
+   /path/to/dark-whatsapp
+
+   # Make the script executable.
+   $ chmod +x whatsapp.sh
+
+   # Print help/usage info.
+   # You may also use: (sh|zsh|bash|dash) whatsapp.sh -h
+   $ ./whatsapp -h
+
+   # Compile custom wa.user.styl to custom.user.css userstyle.
+   $ ./whatsapp.sh -c
+
+   # Compile custom wa.user.styl to wa.user.css userstyle.
+   $ ./whatsapp.sh -cu
+
+   # Compile wa.user.styl to wa.user.css and convert a copy of it to
+   # darkmode.css for use in Ferdi/Franz/etc.
+   $ ./whatsapp.sh -cuf
+
+   # Remove generated files.
+   $ ./whatsapp.sh -r
+   ```
+
+#+HTML:<details>
+#+HTML:<summary>Manual pre <b>v3.0.0</b> way, now no longer needed.</summary>
+
+- Clone this repository and replace the entire ~UserStyle~ metadata block in ~wa.user.styl~ like so:
    * *NOTE:* This is an example code of ~Dark-WhatsApp Lite v2.3.3~
    @@html:<details>@@
    @@html:<summary>@@Show code@@html:</summary>@@
@@ -153,7 +183,7 @@ See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation pa
    ```
    @@html:</details>@@
    This converts [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][UserCSS settings]] to stylus-lang variables.
-3. navigate to ~dark-whatsapp~ directory in your shell and run ~stylus~ command to compile stylus-lang to CSS. The following is the output of Bash shell:
+- Navigate to ~dark-whatsapp~ directory in your shell and run ~stylus~ command to compile stylus-lang to CSS. The following is the output of Bash shell:
    ```shell
    $ pwd
    /path/to/dark-whatsapp
@@ -163,7 +193,9 @@ See [[https://github.com/vednoc/dark-whatsapp/wiki/Installation][installation pa
    $ chmod +x whatsapp.sh
    $ ./whatsapp.sh
    ```
-That's it! This way you can customize the stylus-lang vars and produce a customized build of Dark-WhatsApp. If you don't want to install Node.js, you can skip to the last two lines to just convert the ~wa.user.css~ file that is provided in all updates.
+
+That's it! This way you can customize the Stylus-lang vars and produce a customized build of Dark-WhatsApp. If you don't want to install Node.js, you can skip to the last two lines to just convert the ~wa.user.css~ file that is provided in all updates.
+@@html:</details>@@
 
 ** What are the different options for customization and how to use it?
 See [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration page]].
