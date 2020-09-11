@@ -1,5 +1,5 @@
 * Installation
-First, you need a UserStyle manager that supports installing UserCSS/UserStyle.
+First, you need a UserStyle manager that supports installing UserCSS userstyle.
   * Stylus for [[https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne][Google Chrome]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]],
     [[https://addons.mozilla.org/en-US/firefox/addon/styl-us/][Mozilla Firefox]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] or [[https://addons.opera.com/en/extensions/details/stylus/][Opera]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] (recommended).
 Then, to install the Dark-WhatsApp UserStyle, click on the button below:\\
@@ -16,7 +16,7 @@ Once the raw ~wa.user.styl~ file is open in the browser, Stylus will open a new 
       * Check this box if you want the style to automatically update.
   * Review the remaining information as desired.
 
-if the installation is successful, it will be followed by the text “Style Installed”.
+If the installation is successful, it will be followed by the text “Style Installed”.
 Once installed, you will be redirected to Stylus' editor page with the newly
 installed/updated UserStyle loaded. Close this if you don't want or need to
 modify the style.
@@ -25,7 +25,7 @@ modify the style.
 Similar to the full version, only with no
 [[https://github.com/vednoc/dark-whatsapp/wiki/Configuration][configuration]] options.
 
-This is only meant to be used with extensions that don't have support for ~stylus-lang~
+This is only meant to be used with extensions that don't support Stylus-lang
 and/or external projects. As such, its purpose is to provide you with the core
 functionality of Dark-WhatsApp without the need to compile it on your own.
 
@@ -42,6 +42,11 @@ functionality of Dark-WhatsApp without the need to compile it on your own.
 *** Installing in /[[https://meetfranz.com/][Franz]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/ or /[[https://getferdi.com/][Ferdi]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]]/
 - A port of this theme is available in the [[https://github.com/dcferreira/franz-themes][dcferreira/franz-themes]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] repository.
   - If you want to install it manually, check [[https://github.com/dcferreira/franz-themes/issues/1][dcferreira/franz-themes/#1]] [[https://user-images.githubusercontent.com/136959/44433186-de548e80-a56a-11e8-8947-d3331bd6d7a1.png]] for more info.
+  - See the section below if you'd like to compile your own.
+
+** Custom-compiled version
+
+Check the info provided in [[https://github.com/vednoc/dark-whatsapp/wiki/FAQ#how-to-compile-stylus-lang-to-css][How to compile Stylus-lang to CSS]] on FAQ page for how to use [[https://github.com/vednoc/dark-whatsapp/blob/master/whatsapp.sh][whatsapp.sh]] tool.
 
 * What now?
 You're done, unless you want to customize colors and/or other features of Dark-WhatsApp.
