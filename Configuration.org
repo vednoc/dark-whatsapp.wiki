@@ -1,7 +1,7 @@
 #+TITLE: Configuring Dark-WhatsApp
 #+STARTUP: nofold
 *NOTE:* This page is updated only when [[https://github.com/vednoc/dark-whatsapp/wiki/Changelog][changes]] are applied to the configuration settings.
-- Last update: Dark-WhatsApp ~v3.0.0-rc.6~.
+- Last update: Dark-WhatsApp ~v3.1.0~.
 ** Table of Contents :TOC_5:
   - [[#how-do-i-customize-userstyle][How do I customize UserStyle?]]
   - [[#global-settings][Global settings]]
@@ -54,7 +54,8 @@
       - [[#chat-background-image-repeat][Repeat]]
     - [[#emojis][Emojis]]
       - [[#default-opacity][Default opacity]]
-      - [[#Reduce-big-emoji-size][Reduce big emoji size]]
+      - [[#reduce-big-emoji-size][Reduce big emoji size]]
+      - [[#animate-emojis][Animate emojis]]
   - [[#color-settings][Color settings]]
     - [[#color-scheme][Color-scheme]]
     - [[#tertiary-colors][Tertiary colors]]
@@ -636,6 +637,18 @@ Shows a unified size of emojis so that they appear the same in all cases
 | Default | ~Default~                                                                                                |
 | Options | ~Default~ ~Medium~ ~Normal~ ~Small~                                                                      |
 | Preview | [[https://user-images.githubusercontent.com/20738487/90672362-b0d87380-e25e-11ea-9d71-7f1072dff7aa.gif]] |
+
+**** Animate emojis
+Animates chat emojis when sent in the chat.
+- Works when sent as a single — big — emoji. E.g.: ❤️
+- Currently supports the following emojis: 🤩, 😍, ☺️,❣️, ♥️, ❤️, 💋
+
+| Setting | Description                                                                                              |
+|---------+----------------------------------------------------------------------------------------------------------|
+| Type    | Checkbox (Toggle Switch)                                                                                 |
+| Default | ~On~                                                                                                     |
+| Options | ~On~ ~Off~                                                                                               |
+| Preview | [[https://user-images.githubusercontent.com/20738487/96257808-b551ac00-0fc3-11eb-9ac1-872a9557719a.gif]] |
 
 *[[#table-of-contents][⬆ back to top]]*
 
